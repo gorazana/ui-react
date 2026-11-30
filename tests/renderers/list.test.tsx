@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, waitFor, within } from '@testing-library/react'
+import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 import { Component, type ReactNode } from 'react'
 import { describe, expect, it, vi } from 'vitest'
 import { ConfirmProvider } from '../../src/components/ConfirmDialog'
@@ -36,14 +36,16 @@ class Boundary extends Component<{ children: ReactNode }, { error: string | null
   render() { return this.state.error ? <p role="alert">{this.state.error}</p> : this.props.children }
 }
 
-function mount({ adapter, embedded = false, edit, paging }: {
+function mount({ adapter, embedded = false, edit, editList, paging }: {
   adapter?: Partial<Adapter>
   embedded?: boolean
   edit?: (next: ListResponse) => void
+  editList?: (list: wire.ListPage) => void
   paging?: wire.PagingMode
 } = {}) {
   const schema = wire.decodePageSchema(JSON.stringify(fixture.schema))
   if (schema.page.kind !== 'list') throw new Error('Expected list fixture')
+  editList?.(schema.page.list)
   const initial = response()
   if (paging) {
     schema.page.list.paging = paging
@@ -52,7 +54,7 @@ function mount({ adapter, embedded = false, edit, paging }: {
   if (paging !== 'page_number') initial.data.state.pagination.nextCursor = 'cursor:2'
   edit?.(initial)
   const rawSchema = wire.encodePageSchema(schema)
-  const execute = vi.fn<RendererHost['execute']>(async () => ({ kind: 'download' }))
+  const execute = vi.fn<RendererHost['execute']>(async ({ action }) => ({ kind: action.type.id === 'react.action.export' ? 'download' : 'navigation' }))
   const query = vi.fn<Adapter['query']>(async (query, _, ticket) => rawForTicket(query, ticket))
   const runtime = new RendererRuntime(registry, {
     decodeSchema: wire.decodePageSchema, decodeResponse: wire.decodeFixtureListResponse,
@@ -131,6 +133,28 @@ describe('described list boundary', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent('List response violates its server paging contract')
   })
 
+  it('retains view and column controls for a list without a search binding', () => {
+    mount({ editList(list) { delete list.search } })
+    expect(screen.queryByRole('searchbox')).toBeNull()
+    expect(screen.getByText('Columns', { exact: true })).toBeVisible()
+    expect(screen.getByText('Saved views', { exact: true })).toBeVisible()
+    expect(screen.getByRole('combobox', { name: 'Record status' })).toBeEnabled()
+  })
+
+  it('rejects a search term on a list without a search binding', async () => {
+    mount({ editList(list) { delete list.search }, edit(next) { next.data.query.search = 'Unsupported' } })
+    expect(await screen.findByRole('alert')).toHaveTextContent('List response violates its server paging contract')
+  })
+
+  it('shows a setup action on a populated list when its contract allows it', () => {
+    mount({ edit(next) {
+      const [action] = fixture.emptyResponse.controls.page
+      next.controls.page.push(wire.decodeActionControl(JSON.stringify({ ...action, options: { emptyOnly: false } })))
+    } })
+    expect(screen.getByRole('link', { name: 'Set up a record' })).toBeVisible()
+    expect(screen.getByRole('rowheader', { name: 'Ari Morgan' })).toBeVisible()
+  })
+
   it('keeps export on an embedded list and supplies only displayed columns and selected row keys', async () => {
     const { execute } = mount({ embedded: true })
     fireEvent.click(screen.getByText('Columns', { exact: true }))
@@ -144,6 +168,35 @@ describe('described list boundary', () => {
     await waitFor(() => expect(execute).toHaveBeenCalledTimes(2))
     expect(execute.mock.calls[1][0]).toMatchObject({ export: { columns, keys: ['rec_02'] } })
     expect(execute.mock.calls[1][0].keys).toBeUndefined()
+  })
+
+  it.each(['selected record is removed', 'resolved target changes'])('discards an open bulk confirmation when the %s', async change => {
+    const { execute, session } = mount()
+    fireEvent.click(screen.getByRole('checkbox', { name: 'Select record rec_01' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Archive selected' }))
+    const dialog = await screen.findByRole('dialog')
+    const ticket = session.runtime.transport.begin(session.instance)
+    const next = response()
+    next.controls.context = { ...ticket.context }
+    if (change === 'selected record is removed') {
+      next.controls.records = next.controls.records.filter(row => row.key !== 'rec_01')
+      next.data.rows = next.data.rows!.filter(row => row.key !== 'rec_01')
+    } else {
+      next.controls.bulk[0].target!.parameters = [{ name: 'batch', value: 'replacement' }]
+    }
+    act(() => { expect(session.runtime.transport.accept(ticket, next)).toBe('accepted') })
+    await act(async () => { fireEvent.click(within(dialog).getByRole('button', { name: 'Archive selected' })) })
+    expect(execute).not.toHaveBeenCalled()
+    expect(dialog).not.toBeVisible()
+  })
+
+  it('executes a confirmed bulk action with its original response and selection', async () => {
+    const { execute } = mount()
+    fireEvent.click(screen.getByRole('checkbox', { name: 'Select record rec_01' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Archive selected' }))
+    expect(execute).not.toHaveBeenCalled()
+    fireEvent.click(within(await screen.findByRole('dialog')).getByRole('button', { name: 'Archive selected' }))
+    await waitFor(() => expect(execute).toHaveBeenCalledWith(expect.objectContaining({ keys: ['rec_01'] })))
   })
 
   it('deletes the currently selected saved view through the host adapter', async () => {

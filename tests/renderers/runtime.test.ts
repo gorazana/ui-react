@@ -233,6 +233,24 @@ describe('renderer control replacement and scope changes', () => {
     expect(openDrawer).not.toHaveBeenCalled()
   })
 
+  it('discards an approved destination when the authoritative response replaces its resolved target', async () => {
+    const decision = deferred<boolean>()
+    const openDrawer = vi.fn<NonNullable<RendererHost['openDrawer']>>(async (_, __, ticket) => rawForTicket('detail', ticket))
+    const { runtime } = setup({ openDrawer, list: listAdapter(async (_, __, ticket) => {
+      const next = wire.decodeFixtureListResponse(rawForTicket('list', ticket).response)
+      next.controls.records[0].actions[0].target!.parameters = [{ name: 'record', value: 'rec_02' }]
+      return JSON.stringify(next)
+    }) })
+    const page = runtime.acceptDocument(rawDocument('list'))
+    const row = page.requireDocument().response.controls.records[0]
+    page.setGuard(() => decision.promise)
+    const open = page.execute(row.actions[0], { recordKey: row.key })
+    expect(await page.query(listQuery)).toBe(true)
+    decision.resolve(true)
+    expect(await open).toBeNull()
+    expect(openDrawer).not.toHaveBeenCalled()
+  })
+
   it('revokes named actions on the next workspace response', async () => {
     const execute = vi.fn<RendererHost['execute']>(async ({ ticket }) => {
       const next = wire.decodeFixtureSchedulingResponse(rawForTicket('scheduling', ticket).response)

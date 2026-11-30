@@ -289,13 +289,15 @@ export class RendererSession {
 
   async execute(action: ActionControl, invocation: ActionInvocation = {}): Promise<ActionOutcome | null> {
     if (this.snapshot.pending.includes('action')) return null
+    const document = this.snapshot.document
     const current = this.currentAction(action, invocation)
-    if (!current?.enabled || !current.target) return null
-    if (current.destination && !await this.runtime.permitNavigation()) return null
-    // The guard may have awaited user input while a response revoked the action.
+    if (!document || !current?.enabled || !current.target) return null
+    if (current.destination) {
+      const permitted = await this.runtime.permitNavigation()
+      if (!permitted || this.snapshot.document !== document || this.snapshot.pending.includes('action')) return null
+    }
     const latest = this.currentAction(current, invocation)
     if (!latest?.enabled || !latest.target) return null
-    const document = this.requireDocument()
     const endpoint = this.runtime.host.resolveRoute(latest.target)
     safeLocalURL(endpoint.url)
     if (invocation.keys) {

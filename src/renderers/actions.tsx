@@ -20,10 +20,12 @@ export function useActionInvoker() {
     const options = registry.options<CommandOptions>('action', current.type, current.options)
     const command = current.type.id === 'react.action.command'
     if ((command && options.destructive) || invocation.keys) {
+      const document = session.getSnapshot().document
       const message = command && options.confirmation.key
         ? translate(options.confirmation) : translate({ key: 'Apply this action to the selected records?' })
       if (!await confirm({ title: translate(current.label), message, confirmLabel: translate(current.label),
         intent: command && options.destructive ? 'danger' : 'brand' })) return null
+      if (session.getSnapshot().document !== document) return null
     }
     const latest = session.currentAction(current, invocation)
     if (!latest?.enabled) return null

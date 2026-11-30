@@ -12,7 +12,7 @@ import { readBinding, readModel, record, rowKey } from './bindings'
 import { useRenderer } from './context'
 import { SectionRenderer } from './Content'
 import { WidgetNode } from './widgets'
-import type { Operator } from './generated/wire'
+import type { Operator, SetupOptions } from './generated/wire'
 import type { ListPresentation, ListQuery, RendererPage } from './types'
 
 type ListSpec = Extract<RendererPage, { kind: 'list' }>['list']
@@ -31,7 +31,8 @@ function validatePresentation(spec: ListSpec, presentation: ListPresentation, ro
   const filters = spec.filters ?? []
   const maximum = Math.min(spec.pageSize, 1000)
   const validQuery = (value: ListQuery) => validCount(value.page, 1) && validCount(value.limit, 1, maximum) &&
-    typeof value.search === 'string' && (value.cursor === undefined || (spec.paging === 'cursor' && typeof value.cursor === 'string' && value.cursor.length > 0)) &&
+    typeof value.search === 'string' && (value.search === '' || Boolean(spec.search)) &&
+    (value.cursor === undefined || (spec.paging === 'cursor' && typeof value.cursor === 'string' && value.cursor.length > 0)) &&
     new Set(value.columns).size === value.columns.length && value.columns.every(id => columns.some(column => column.id === id)) &&
     new Set(value.sort.map(item => item.column)).size === value.sort.length && value.sort.every(item =>
       (item.direction === 'asc' || item.direction === 'desc') && columns.some(column => column.id === item.column && column.sortable)) &&
@@ -119,8 +120,10 @@ export function ListRenderer({ embedded = false }: { embedded?: boolean }) {
     return accepted
   }
   const resetQuery = (next: ListQuery) => commit({ ...next, page: 1, cursor: undefined }, [])
-  const pageActions = document.response.controls.page.filter(action => action.type.id !== 'react.action.setup' && (action.type.id !== 'react.action.export' || visible.length > 0))
-  const setupActions = document.response.controls.page.filter(action => action.type.id === 'react.action.setup')
+  const controls = document.response.controls.page
+  const setupActions = controls.filter(action => action.type.id === 'react.action.setup' &&
+    registry.options<SetupOptions>('action', action.type, action.options).emptyOnly)
+  const pageActions = controls.filter(action => !setupActions.includes(action) && (action.type.id !== 'react.action.export' || visible.length > 0))
   const exportAction = pageActions.find(action => action.type.id === 'react.action.export' && action.enabled && action.target)
   const listActions = <div className="ui-renderer-actions">{pageActions.map(action => <ActionButton key={action.id} action={action}
     invocation={action.type.id === 'react.action.export' ? { export: { columns: visible } } : undefined} />)}</div>
@@ -135,41 +138,42 @@ export function ListRenderer({ embedded = false }: { embedded?: boolean }) {
     {(item.widgets ?? []).map(widget => <WidgetNode key={widget.id} widget={widget} />)}
     {item.section && <SectionRenderer section={item.section} />}
   </div>)
+  const menus = <>
+    {spec.columnPicker && <details className="ui-menu ui-renderer-picker"><summary className="ui-button">{translate({ key: 'Columns' })}</summary>
+      <fieldset className="ui-menu-panel"><legend>{translate({ key: 'Visible columns' })}</legend>
+        {columns.map(column => <label key={column.id} className="ui-renderer-check"><input type="checkbox" checked={visible.includes(column.id)}
+          disabled={visible.length === 1 && visible.includes(column.id)} onChange={event => {
+            const chosen = event.target.checked ? [...visible, column.id] : visible.filter(key => key !== column.id)
+            setQuery(current => ({ ...current, columns: chosen }))
+          }} />{translate(column.label)}</label>)}
+      </fieldset></details>}
+    {spec.savedViews && <details className="ui-menu ui-renderer-views"><summary className="ui-button">{translate({ key: 'Saved views' })}</summary>
+      <div className="ui-menu-panel">
+        <Select id={`${id}-view`} name="view" label={translate({ key: 'View' })} value={selectedView?.id ?? ''} disabled={pendingView}
+          options={[{ value: '', label: translate({ key: 'Choose a view' }) }, ...presentation.views.map(saved => ({ value: saved.id, label: saved.name }))]}
+          onChange={event => {
+            const saved = presentation.views.find(candidate => candidate.id === event.target.value)
+            if (!saved) setView('')
+            else void resetQuery(structuredClone(saved.query)).then(applied => { if (applied) setView(saved.id) })
+          }} />
+        {adapter.saveView && <form onSubmit={event => { event.preventDefault(); void session.saveView(viewName, query).then(saved => { if (saved) setViewName('') }) }}>
+          <Field id={`${id}-view-name`} name="view_name" label={translate({ key: 'View name' })} value={viewName} maxLength={80} required onChange={event => setViewName(event.target.value)} />
+          <Button type="submit" label={translate({ key: 'Save view' })} disabled={!viewName.trim() || pendingView || pendingQuery} />
+        </form>}
+        {adapter.deleteView && <Button label={translate({ key: 'Delete view' })} disabled={!selectedView || pendingView || pendingQuery}
+          onClick={() => { if (selectedView) void session.deleteView(selectedView.id).then(deleted => { if (deleted) setView('') }) }} />}
+      </div></details>}
+  </>
   return <div className="ui-renderer-list" data-renderer-kind="list">
     {embedded ? pageActions.length > 0 && listActions : <PageHeading actions={listActions} />}
     {accessories('summary')}
     <div className="ui-panel ui-renderer-table-panel">
-      <DataToolbar form={`${id}-search`} search={query.search} clearable busy={pendingQuery}
+      {spec.search ? <DataToolbar form={`${id}-search`} search={query.search} clearable busy={pendingQuery}
         label={translate({ key: 'Search records' })} placeholder={translate({ key: 'Search records' })}
         onSearchChange={search => setQuery(current => ({ ...current, search }))}
         onSearch={search => void resetQuery({ ...query, search })}
         onSubmitSearch={event => { event.preventDefault(); void resetQuery(query) }}
-        menus={<>
-          {spec.columnPicker && <details className="ui-menu ui-renderer-picker"><summary className="ui-button">{translate({ key: 'Columns' })}</summary>
-            <fieldset className="ui-menu-panel"><legend>{translate({ key: 'Visible columns' })}</legend>
-              {columns.map(column => <label key={column.id} className="ui-renderer-check"><input type="checkbox" checked={visible.includes(column.id)}
-                disabled={visible.length === 1 && visible.includes(column.id)} onChange={event => {
-                  const chosen = event.target.checked ? [...visible, column.id] : visible.filter(key => key !== column.id)
-                  setQuery(current => ({ ...current, columns: chosen }))
-                }} />{translate(column.label)}</label>)}
-            </fieldset></details>}
-          {spec.savedViews && <details className="ui-menu ui-renderer-views"><summary className="ui-button">{translate({ key: 'Saved views' })}</summary>
-            <div className="ui-menu-panel">
-              <Select id={`${id}-view`} name="view" label={translate({ key: 'View' })} value={selectedView?.id ?? ''} disabled={pendingView}
-                options={[{ value: '', label: translate({ key: 'Choose a view' }) }, ...presentation.views.map(saved => ({ value: saved.id, label: saved.name }))]}
-                onChange={event => {
-                  const saved = presentation.views.find(candidate => candidate.id === event.target.value)
-                  if (!saved) setView('')
-                  else void resetQuery(structuredClone(saved.query)).then(applied => { if (applied) setView(saved.id) })
-                }} />
-              {adapter.saveView && <form onSubmit={event => { event.preventDefault(); void session.saveView(viewName, query).then(saved => { if (saved) setViewName('') }) }}>
-                <Field id={`${id}-view-name`} name="view_name" label={translate({ key: 'View name' })} value={viewName} maxLength={80} required onChange={event => setViewName(event.target.value)} />
-                <Button type="submit" label={translate({ key: 'Save view' })} disabled={!viewName.trim() || pendingView || pendingQuery} />
-              </form>}
-              {adapter.deleteView && <Button label={translate({ key: 'Delete view' })} disabled={!selectedView || pendingView || pendingQuery}
-                onClick={() => { if (selectedView) void session.deleteView(selectedView.id).then(deleted => { if (deleted) setView('') }) }} />}
-            </div></details>}
-        </>} />
+        menus={menus} /> : (spec.columnPicker || spec.savedViews) && <div className="ui-toolbar"><div className="ui-toolbar-actions">{menus}</div></div>}
       {(spec.filters?.length ?? 0) > 0 && <div className="ui-renderer-filters">
         {(spec.filters ?? []).map(filter => {
           const value = query.filters.find(item => item.id === filter.id)
