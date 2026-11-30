@@ -13,9 +13,8 @@ import { WidgetNode } from './widgets'
 function RelatedListContent({ heading, label }: { heading: string; label: string }) {
   const { document, snapshot } = useRenderer()
   if (!document) return null
-  const actions = document.response.controls.page.filter(action => action.type.id !== 'react.action.setup')
   return <>
-    <PanelHeader title={label} titleId={heading} actions={actions.length > 0 && <ActionBar actions={actions} />} />
+    <PanelHeader title={label} titleId={heading} />
     {snapshot.error && <p className="ui-renderer-error" role="alert">{snapshot.error}</p>}
     <ListRenderer embedded />
   </>
