@@ -19,7 +19,11 @@ function run(command, args, cwd = kit) {
   return result.stdout.trim()
 }
 
-const revision = run('git', ['rev-parse', '--verify', '--end-of-options', (process.argv[2] ?? 'HEAD') + '^{commit}'])
+const args = process.argv.slice(2)
+const fromRemote = args.includes('--remote')
+const revisions = args.filter(arg => arg !== '--remote')
+assert.ok(revisions.length <= 1 && !revisions.some(arg => arg.startsWith('-')), 'Usage: verify-git-install.mjs [revision] [--remote]')
+const revision = run('git', ['rev-parse', '--verify', '--end-of-options', (revisions[0] ?? 'HEAD') + '^{commit}'])
 assert.match(revision, /^[0-9a-f]{40}$/)
 assert.equal(run('git', ['ls-tree', '-r', revision, '--', 'dist', 'node_modules']), '', 'The candidate must prepare from sources alone')
 const candidate = JSON.parse(run('git', ['show', revision + ':package.json']))
@@ -28,13 +32,24 @@ assert.ok(candidate.scripts?.prepare, 'The candidate needs a prepare lifecycle')
 
 const scratch = await mkdtemp(join(tmpdir(), 'gorazana-git-install-'))
 try {
-  const remote = join(scratch, 'kit.git')
+  const checkout = join(scratch, 'kit.git')
   const consumer = join(scratch, 'consumer')
-  // --no-local forces a Git transport copy and avoids sharing worktree files or
-  // object hardlinks. Each run uses a fresh URL and an exact Git object ID.
-  run('git', ['clone', '--bare', '--no-local', kit, remote])
-  run('git', ['cat-file', '-e', revision + '^{commit}'], remote)
-  const dependencySource = 'git+' + pathToFileURL(remote).href + '#' + revision
+  let source
+  if (fromRemote) {
+    source = new URL(candidate.repository.url)
+    assert.ok(source.protocol === 'https:' && !source.username && !source.password && !source.search && !source.hash,
+      'The published package must declare a plain HTTPS Git repository URL')
+    run('git', ['init', '--bare', checkout])
+    run('git', ['fetch', '--depth=1', '--no-tags', source.href, revision], checkout)
+    assert.equal(run('git', ['rev-parse', 'FETCH_HEAD'], checkout), revision)
+  } else {
+    // A transport copy avoids sharing files and object hardlinks with the
+    // candidate worktree. This mode also works with cached npm dependencies.
+    run('git', ['clone', '--bare', '--no-local', kit, checkout])
+    run('git', ['cat-file', '-e', revision + '^{commit}'], checkout)
+    source = pathToFileURL(checkout)
+  }
+  const dependencySource = 'git+' + source.href + '#' + revision
   await mkdir(consumer)
   await writeFile(join(consumer, 'package.json'), JSON.stringify({
     private: true,
@@ -45,12 +60,18 @@ try {
     },
     devDependencies: Object.fromEntries(['@types/react', '@types/react-dom', 'typescript', 'vite'].map(name => [name, candidate.devDependencies[name]])),
   }, null, 2) + '\n')
-  run(npm, ['install', '--no-audit', '--no-fund', '--foreground-scripts'], consumer)
+  // A fresh cache in remote mode forces npm to acquire and prepare the
+  // published source. Normal Git configuration owns authentication.
+  const cache = fromRemote ? ['--cache', join(scratch, 'npm-cache')] : []
+  run(npm, ['install', '--no-audit', '--no-fund', '--foreground-scripts', ...cache], consumer)
 
   const lock = JSON.parse(await readFile(join(consumer, 'package-lock.json'), 'utf8'))
   assert.equal(lock.packages[''].dependencies[packageName], dependencySource)
-  assert.match(lock.packages['node_modules/' + packageName]?.resolved ?? '', /^git\+file:/)
-  assert.ok(lock.packages['node_modules/' + packageName].resolved.endsWith('#' + revision), 'npm lock must resolve the candidate commit')
+  const resolved = new URL(lock.packages['node_modules/' + packageName].resolved)
+  assert.ok(fromRemote ? ['git+https:', 'git+ssh:'].includes(resolved.protocol) : resolved.protocol === 'git+file:')
+  assert.equal(resolved.hostname, source.hostname, 'npm must lock the selected Git host')
+  assert.equal(resolved.pathname, source.pathname, 'npm must lock the selected Git repository')
+  assert.equal(resolved.hash, '#' + revision, 'npm must resolve the candidate commit')
 
   const installed = join(consumer, 'node_modules', packageName)
   const { readInstallManifest, workspaceShim } = await import(pathToFileURL(join(installed, 'install/vite.mjs')).href)
@@ -77,17 +98,21 @@ try {
   await copyFile(join(installed, 'install/templates/app.tsx'), join(consumer, entry))
   await mkdir(join(consumer, 'ui/generated'), { recursive: true })
   await writeFile(join(consumer, 'ui/generated/application.ts'), `
+import { createElement } from 'react'
 import { Button } from '@gorazana/ui-react'
-import { createDescribedPage } from '@gorazana/ui-react/renderers'
-import type { WorkspaceLoader } from 'virtual:gorazana/react-specials'
+import { createDescribedPage, createReactRegistry, RendererSurface, type RendererHost, type RendererSession } from '@gorazana/ui-react/renderers'
+import type * as Specials from 'virtual:gorazana/react-specials'
 
 export function startReactKit({ workspaceLoaders, specialPages }: {
-  workspaceLoaders: Readonly<Record<string, WorkspaceLoader | undefined>>
-  specialPages: Readonly<Record<string, { readonly load: WorkspaceLoader } | undefined>>
+  workspaceLoaders: typeof Specials.workspaceLoaders
+  specialPages: typeof Specials.specialPages
 }) {
   const board = specialPages['${modulePath}/admin/Board']
   if (!board) throw Error('The declared module workspace was not discovered')
-  Object.assign(globalThis, { proof: { Button, createDescribedPage, workspaceLoaders, board } })
+  const registry = createReactRegistry({ workspaceLoaders })
+  const describedPage = (host: RendererHost) => createDescribedPage({ registry, host })
+  const renderSession = (session: RendererSession) => createElement(RendererSurface, { session, withLayout: false })
+  Object.assign(globalThis, { proof: { Button, describedPage, renderSession, board } })
 }
 `)
   await writeFile(join(consumer, 'ui/generated/vite-env.d.ts'), '/// <reference types="@gorazana/ui-react/vite-client" />\n')
@@ -123,10 +148,14 @@ export default {
 
   console.log(JSON.stringify({
     result: 'pass',
-    scope: 'pristine local Git remote installed by npm and compiled by Vite',
+    scope: fromRemote ? 'published Git remote fetched and installed by npm with a fresh cache, then compiled by Vite'
+      : 'pristine local Git remote installed by npm and compiled by Vite',
+    ...(fromRemote ? { repository: source.href } : {}),
     revision, node: process.version, npm: run(npm, ['--version']),
     package: packageName, version: install.version, contractDigest: install.clientContractDigest,
     entry, workspaceChunks: install.plugins.length,
+    checks: ['Git prepare from source', 'exact revision in npm lock', 'installed manifest',
+      'strict public registry and virtual loader composition', 'Core app entry and CSS', 'lazy workspace chunks'],
   }, null, 2))
 } finally {
   await rm(scratch, { recursive: true, force: true })

@@ -129,7 +129,7 @@ function WizardPage({ wizard, fields }: { wizard: Definition; fields: FieldDescr
           else if (primary?.enabled) void invoke(primary, {}, form.submit)
         }}>
         <button hidden type="submit" disabled={form.busy || (last && !primary?.enabled)}>{last && primary ? translate(primary.label) : nextLabel}</button>
-        <Wizard label={translate(document.schema.page.title)} current={current} busy={form.busy} onStepChange={changeStep}
+        <Wizard label={translate(document.schema.page.title)} headingLevel={2} current={current} busy={form.busy} onStepChange={changeStep}
           nextLabel={nextLabel} backLabel={translate({ key: 'Back' })}
           steps={steps.map((step, index) => ({
             id: step.id, label: translate(step.title), content: <>

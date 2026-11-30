@@ -50,7 +50,7 @@ describe('described wizard', () => {
     const name = await screen.findByRole('textbox', { name: 'Name' })
     change(name, 'Jo Nguyen')
     fireEvent.submit(screen.getByRole('form'))
-    expect(screen.getByRole('heading', { name: 'Preferences' })).toBeVisible()
+    expect(screen.getByRole('heading', { name: 'Preferences', level: 2 })).toBeVisible()
     expect(name).toBeInTheDocument()
     expect(name).not.toBeVisible()
     fireEvent.click(screen.getByRole('switch', { name: 'Enable record' }))
@@ -98,7 +98,7 @@ describe('described wizard', () => {
     expect(email).toHaveAccessibleDescription((email as HTMLInputElement).validationMessage)
     change(email, 'jo@example.test')
     next()
-    expect(screen.getByRole('heading', { name: 'Preferences' })).toBeVisible()
+    expect(screen.getByRole('heading', { name: 'Preferences', level: 2 })).toBeVisible()
     expect(execute).not.toHaveBeenCalled()
   })
 

@@ -43,7 +43,7 @@ const decoders: Readonly<Record<string, (raw: string) => unknown>> = {
   'react.action.setup': wire.decodeSetupOptions,
 }
 export type WorkspaceLoader = () => Promise<{ default: ComponentType<WorkspaceRenderProps> }>
-export type WorkspaceLoaders = Readonly<Record<string, WorkspaceLoader>>
+export type WorkspaceLoaders = Readonly<Record<string, WorkspaceLoader | undefined>>
 
 export function createReactRegistry(options: {
   manifest?: RendererManifest
