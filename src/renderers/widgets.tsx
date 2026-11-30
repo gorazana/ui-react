@@ -68,22 +68,28 @@ export function WidgetRenderer({ widget, options, data, label }: WidgetRenderPro
       const spec = options as ChartOptions
       const items = rows()
       if (items.length > spec.maxPoints) throw new Error('Chart exceeds its declared point bound')
-      const points = items.map(item => ({ label: displayValue(bound(spec.label, item)), value: Number(bound(spec.value, item)) }))
-      if (points.some(point => !Number.isFinite(point.value))) throw new Error('Chart values must be finite')
+      const points = items.map(item => {
+        const value = bound(spec.value, item)
+        if (typeof value !== 'number' || !Number.isSafeInteger(value)) throw new Error('Chart values must be safe integers')
+        return { label: displayValue(bound(spec.label, item)), value }
+      })
       const max = Math.max(1, ...points.map(point => point.value)), min = Math.min(0, ...points.map(point => point.value))
       const height = 140, width = 540, unit = width / Math.max(1, points.length)
       const y = (value: number) => 12 + (max - value) / (max - min) * height
       const xy = points.map((point, index) => [30 + unit * (index + .5), y(point.value)])
       return <Panel aria-labelledby={id}><PanelHeader title={label} titleId={id} />
         {!points.length ? <p className="ui-panel-empty">{translate({ key: 'No chart data yet' })}</p> : <>
-          <svg className="ui-renderer-chart" viewBox="0 0 600 190" role="img" aria-labelledby={`${id}-chart-title ${id}-chart-description`}>
+          <svg className="ui-renderer-chart" viewBox="0 0 600 160" role="img" aria-labelledby={`${id}-chart-title ${id}-chart-description`}>
             <title id={`${id}-chart-title`}>{label}</title><desc id={`${id}-chart-description`}>{translate({ key: 'Values are available in the data table below.' })}</desc>
             <line x1="30" x2="570" y1={y(0)} y2={y(0)} className="ui-renderer-chart-axis" />
             {spec.kind === 'line' ? <polyline points={xy.map(pair => pair.join(',')).join(' ')} className="ui-renderer-chart-line" />
               : points.map((point, index) => <rect key={index} x={30 + unit * index + unit * .15} y={Math.min(y(point.value), y(0))}
                 width={unit * .7} height={Math.max(1, Math.abs(y(point.value) - y(0)))} rx="2" />)}
-            {points.map((point, index) => index % Math.max(1, Math.ceil(points.length / 6)) === 0 ? <text key={index} x={xy[index][0]} y="178" textAnchor="middle">{point.label}</text> : null)}
           </svg>
+          <ol className="ui-renderer-chart-labels" aria-label={translate({ key: 'Categories in chart order' })}>
+            {points.map((point, index) => index % Math.ceil(points.length / 6) === 0
+              ? <li key={index} value={index + 1}>{point.label}</li> : null)}
+          </ol>
           <details className="ui-renderer-chart-data"><summary>{translate({ key: 'View chart data' })}</summary>
             <table className="ui-data-table"><caption>{label}</caption><thead><tr><th scope="col">{translate({ key: 'Label' })}</th><th scope="col">{translate({ key: 'Value' })}</th></tr></thead>
               <tbody>{points.map((point, index) => <tr key={index}><th scope="row">{point.label}</th><td>{new Intl.NumberFormat(host.locale ?? 'en').format(point.value)}</td></tr>)}</tbody></table>

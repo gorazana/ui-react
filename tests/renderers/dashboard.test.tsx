@@ -38,6 +38,10 @@ describe('described dashboard', () => {
     expect(screen.getByText('Active')).toHaveAttribute('data-tone', 'success')
     const chart = within(screen.getByRole('region', { name: 'Activity volume' }))
     expect(chart.getByRole('img', { name: /Activity volume/ })).toBeVisible()
+    const legend = chart.getByRole('list', { name: 'Categories in chart order' })
+    expect(within(legend).getAllByRole('listitem').map(item => item.textContent)).toEqual([
+      'Profile updated', 'Assignment added', 'Record created',
+    ])
     fireEvent.click(chart.getByText('View chart data'))
     const table = within(chart.getByRole('table', { name: 'Activity volume' }))
     expect(within(table.getByRole('row', { name: 'Profile updated 8' })).getByRole('cell', { name: '8' })).toBeVisible()
@@ -46,6 +50,21 @@ describe('described dashboard', () => {
     expect(updates.getByText('Contact information verified')).toBeVisible()
     const timeline = within(screen.getByRole('region', { name: 'Recent activity' }))
     expect(timeline.getByText('Profile updated').closest('li')?.querySelector('time')).toHaveAttribute('datetime', '2026-11-28T16:00:00Z')
+  })
+
+  it('displays the complete safe integer value in the accessible chart table', () => {
+    mount((_page, initial) => { initial.data.events![0].count = Number.MAX_SAFE_INTEGER })
+    const chart = within(screen.getByRole('region', { name: 'Activity volume' }))
+    fireEvent.click(chart.getByText('View chart data'))
+    expect(chart.getByRole('cell', { name: '9,007,199,254,740,991' })).toBeVisible()
+  })
+
+  it('rejects a string source that violates the chart integer binding', () => {
+    expect(() => mount(page => {
+      for (const widget of page.dashboard.widgets ?? []) {
+        if (wire.isWidgetReactWidgetChartV1(widget)) widget.options.value.property = 'description'
+      }
+    })).toThrow('Chart values must be safe integers')
   })
 
   it('renders a dashboard empty state when the description contains no widgets', () => {

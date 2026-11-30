@@ -15,7 +15,9 @@
 .ui-renderer-views form { display: grid; gap: .75rem; }
 .ui-renderer-cell-text { overflow-wrap: anywhere; }
 .ui-renderer-chart { width: 100%; height: auto; color: var(--ui-chart-mark); fill: currentColor; }
-.ui-renderer-chart text { fill: var(--ui-ink); font: inherit; font-size: 12px; }
+.ui-renderer-chart-labels { display: flex; flex-wrap: wrap; gap: var(--ui-space-2) var(--ui-space-4); margin: 0;
+  padding: var(--ui-space-2) var(--ui-space-4); list-style: decimal inside; color: var(--ui-ink); font-size: var(--ui-text-body); }
+.ui-renderer-chart-labels li { min-width: 0; overflow-wrap: anywhere; }
 .ui-renderer-chart-line { fill: none; stroke: currentColor; stroke-width: 3; }
 .ui-renderer-chart-axis { stroke: currentColor; stroke-width: 1; opacity: .5; }
 .ui-renderer-chart-data { padding: .75rem 1rem; }
