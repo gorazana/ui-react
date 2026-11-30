@@ -52,6 +52,32 @@ jobs:
 
   renderers:
     runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.3'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Install browser
+        run: npx playwright install --with-deps chromium
+      - name: Verify every described kind and workspace, strict CSP, axe and million-row budgets
+        run: npm run test:renderers
+      - name: Verify the complete initial list JavaScript closure
+        run: npm run verify:renderer-budget
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: ui-react-renderer-verification
+          path: test-results/renderers/
+          if-no-files-found: error
+          retention-days: 14
+
+  installation:
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
       GH_TOKEN: ${{ secrets.GORAZANA_CI_TOKEN || secrets.GORAZANA_READ_TOKEN }}
@@ -65,10 +91,29 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
-      - name: Configure private dependency access
+      - name: Record candidate identity
         run: |
-          test -n "$GH_TOKEN" || { echo 'GORAZANA_CI_TOKEN or GORAZANA_READ_TOKEN is required for private kit and Core verification.' >&2; exit 1; }
+          mkdir -p test-results/install
+          printf '{"kitCommit":"%s","runId":"%s"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > test-results/install/candidate.json
+      - name: Configure private dependency access with read-token fallback
+        env:
+          GORAZANA_CI_TOKEN: ${{ secrets.GORAZANA_CI_TOKEN }}
+          GORAZANA_READ_TOKEN: ${{ secrets.GORAZANA_READ_TOKEN }}
+        run: |
+          test -n "$GH_TOKEN" || { echo 'GORAZANA_CI_TOKEN or GORAZANA_READ_TOKEN is required for private dependency verification.' >&2; exit 1; }
           gh auth setup-git --hostname github.com
+          for candidate_token in "$GORAZANA_CI_TOKEN" "$GORAZANA_READ_TOKEN"; do
+            test -n "$candidate_token" || continue
+            export GH_TOKEN="$candidate_token"
+            if git ls-remote --exit-code https://github.com/gorazana/core.git HEAD >/dev/null 2>&1 && git ls-remote --exit-code https://github.com/gorazana/ui-react.git HEAD >/dev/null 2>&1; then
+              printf 'GH_TOKEN=%s\n' "$GH_TOKEN" >> "$GITHUB_ENV"
+              printf '{"privateGitAccess":"pass"}\n' > test-results/install/authentication.json
+              exit 0
+            fi
+          done
+          printf '{"privateGitAccess":"fail","reason":"Neither configured Gorazana token can read both core and ui-react over Git HTTPS."}\n' > test-results/install/authentication.json
+          echo 'Private Git authentication failed: repair GORAZANA_CI_TOKEN or GORAZANA_READ_TOKEN with read access to gorazana/core and gorazana/ui-react.' >&2
+          exit 1
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
         with:
           go-version: '1.26.11'
@@ -83,26 +128,18 @@ jobs:
           go vet ./...
           go run ./cmd/generate-contract --check
       - name: Verify the described module against this published kit revision
+        env:
+          GORAZANA_UI_REACT_CLIENT_MANIFEST: ${{ github.workspace }}/dist/renderers/generated/manifest.json
         run: |
-          mkdir -p test-results/install
           go -C fixtures/described-module get github.com/gorazana/ui-react@"$GITHUB_SHA"
           go -C fixtures/described-module test -count=1 ./...
           go -C fixtures/described-module list -m -json github.com/gorazana/ui-react > test-results/install/go-kit.json
       - name: Verify private Git installation and prepared package composition
         run: node scripts/verify-git-install.mjs HEAD --remote > test-results/install/git-install.json
-      - name: Install browser
-        run: npx playwright install --with-deps chromium
-      - name: Verify every described kind and workspace, strict CSP, axe and million-row budgets
-        run: npm run test:renderers
-      - name: Verify the complete initial list JavaScript closure
-        run: npm run verify:renderer-budget
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: ui-react-renderer-verification
-          path: |
-            test-results/renderers/
-            test-results/install/
-            docs/phase3/evidence/
+          name: ui-react-installation-verification
+          path: test-results/install/
           if-no-files-found: error
           retention-days: 14
