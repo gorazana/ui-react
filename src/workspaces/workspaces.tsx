@@ -53,9 +53,13 @@ export function WorkspaceRenderer({ kind, options, label }: WorkspaceRenderProps
   if (typeof title !== 'string' || (raw !== null && !Array.isArray(raw)) || (Array.isArray(raw) && raw.length > 500)) throw new Error('Workspace requires bounded typed items')
   const items = (raw ?? []).map((item: unknown) => decodeWorkspaceItem(JSON.stringify(item)))
   if (new Set(items.map(item => item.key)).size !== items.length) throw new Error('Duplicate workspace item keys')
-  const shown = items.filter(item => !filter || item.status === filter)
-  const selected = shown.find(item => item.key === selectedKey) ?? shown[0]
   const statuses = [...new Set(items.map(item => item.status))]
+  // A refreshed authoritative snapshot can remove an available status. Do not
+  // retain an invisible selection that hides every current item.
+  const currentFilter = statuses.includes(filter) ? filter : ''
+  if (filter !== currentFilter) setFilter(currentFilter)
+  const shown = items.filter(item => !currentFilter || item.status === currentFilter)
+  const selected = shown.find(item => item.key === selectedKey) ?? shown[0]
   const choose = (item: WorkspaceItem) => <button className="ui-renderer-workspace-item" type="button"
     aria-pressed={selected?.key === item.key} onClick={() => setSelectedKey(item.key)}>
     <strong>{item.title}</strong><p className="ui-help">{item.description}</p><Status status={item.status} />
@@ -65,10 +69,10 @@ export function WorkspaceRenderer({ kind, options, label }: WorkspaceRenderProps
     { key: 'description', label: translate({ key: kind === 'timetable' ? 'Session plan' : 'Description' }) },
     { key: 'status', label: translate({ key: 'Status' }), render: (item: WorkspaceItem) => <Status status={item.status} /> },
   ]
-  const list = <DataTable name={`workspace-${kind}`} label={label} columns={columns.filter(column => kind !== 'report' || reportColumns.includes(column.key))} rows={shown} rowKey="key" />
+  const list = <DataTable name={`workspace-${kind}`} label={translate({ key: 'Workspace items' })} columns={columns.filter(column => kind !== 'report' || reportColumns.includes(column.key))} rows={shown} rowKey="key" />
   const preview = (() => {
     if (!shown.length) return <EmptyState title={translate({ key: 'No items to display' })} body={translate({ key: 'Change the status filter or use an available action to get started.' })} />
-    if (kind === 'task_board') return <div className="ui-renderer-board">{statuses.filter(status => !filter || status === filter).map(status => <section key={status} className="ui-renderer-board-column" aria-label={status}>
+    if (kind === 'task_board') return <div className="ui-renderer-board">{statuses.filter(status => !currentFilter || status === currentFilter).map(status => <section key={status} className="ui-renderer-board-column" aria-label={status}>
       <h2><Status status={status} /></h2><RecordList rows={shown.filter(item => item.status === status)} rowKey={item => item.key} renderRow={choose} />
     </section>)}</div>
     if (kind === 'scheduling') return <RecordList rows={shown} rowKey={item => item.key} ordered className="ui-renderer-timeline" renderRow={choose} />
@@ -76,7 +80,7 @@ export function WorkspaceRenderer({ kind, options, label }: WorkspaceRenderProps
     if (kind === 'branding') return <div className="ui-renderer-brand-preview">
       <img src="/brand/identity/mark.svg" width="96" height="96" alt="" />
       <h2>{selected?.title}</h2><p>{selected?.description}</p>
-      <div className="ui-renderer-brand-roles" aria-label={translate({ key: 'Brand roles' })}>
+      <div className="ui-renderer-brand-roles" role="group" aria-label={translate({ key: 'Brand roles' })}>
         <span data-role="brand">{translate({ key: 'Brand' })}</span><span data-role="surface">{translate({ key: 'Surface' })}</span><span data-role="ink">{translate({ key: 'Text' })}</span>
       </div>
     </div>
@@ -92,7 +96,7 @@ export function WorkspaceRenderer({ kind, options, label }: WorkspaceRenderProps
         key={`${item.slot}:${item.key ?? ''}`} action={item.action} invocation={{ namedSlot: item.slot, recordKey: item.key }} />)}
     </div>} />
     <div className="ui-renderer-workspace-toolbar">
-      <Select name="workspace_status" id={`${id}-status`} label={translate({ key: 'Status filter' })} value={filter}
+      <Select name="workspace_status" id={`${id}-status`} label={translate({ key: 'Status filter' })} value={currentFilter}
         options={[{ value: '', label: translate({ key: 'All statuses' }) }, ...statuses.map(status => ({ value: status, label: status.replace(/_/g, ' ') }))]}
         onChange={event => setFilter(event.target.value)} />
       {kind === 'report' && <fieldset><legend>{translate({ key: 'Report columns' })}</legend>{columns.map(column => <label key={column.key} className="ui-renderer-check">
