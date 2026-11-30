@@ -369,3 +369,37 @@ describe('renderer contracts', () => {
     } })).toThrow(/unselected renderer contract/i)
   })
 })
+
+describe('list exports and saved views', () => {
+  it('uses the current page export with a validated visible projection and selection', async () => {
+    const execute = vi.fn<RendererHost['execute']>(async () => ({ kind: 'download' }))
+    const { runtime } = setup({ execute })
+    const page = runtime.acceptDocument(rawDocument('list'))
+    const document = page.requireDocument()
+    if (document.schema.page.kind !== 'list') throw Error('Expected list')
+    const action = document.response.controls.page.find(action => action.type.id === 'react.action.export')!
+    const columns = [document.schema.page.list.columns![0].id]
+    const keys = [document.response.controls.records[0].key]
+    expect(await page.execute(action, { export: { columns, keys } })).toEqual({ kind: 'download' })
+    expect(execute.mock.calls[0][0]).toMatchObject({ export: { columns, keys } })
+    expect(execute.mock.calls[0][0].keys).toBeUndefined()
+    await expect(page.execute(action, { export: { columns: ['unlisted'] } })).rejects.toThrow('Invalid export columns')
+    await expect(page.execute(action, { export: { columns, keys: ['not-current'] } })).rejects.toThrow('Invalid export selection')
+    await expect(page.execute(action, { export: { columns: [...columns, ...columns] } })).rejects.toThrow('Invalid export columns')
+    expect(execute).toHaveBeenCalledTimes(1)
+  })
+
+  it('deletes only a current saved view through a correlated replacement', async () => {
+    const deleteView = vi.fn<NonNullable<NonNullable<RendererHost['list']>['deleteView']>>(async (_, __, ticket) => rawForTicket('list', ticket).response)
+    const adapter = listAdapter(async (_, __, ticket) => rawForTicket('list', ticket).response)
+    adapter.state = () => ({ query: listQuery, pagination: { mode: 'cursor', limit: 25 }, views: [{ id: 'mine', name: 'Mine', query: listQuery }] })
+    adapter.deleteView = deleteView
+    const { runtime } = setup({ list: adapter })
+    const page = runtime.acceptDocument(rawDocument('list'))
+    await expect(page.deleteView('missing')).rejects.toThrow('Saved view is unavailable')
+    expect(deleteView).not.toHaveBeenCalled()
+    expect(await page.deleteView('mine')).toBe(true)
+    expect(deleteView.mock.calls[0][0]).toBe('mine')
+    expect(page.getSnapshot()).toMatchObject({ pending: [], error: null })
+  })
+})

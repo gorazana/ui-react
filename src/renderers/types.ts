@@ -64,6 +64,9 @@ export interface ListPresentation {
 export interface ActionInvocation {
   recordKey?: string
   keys?: readonly string[]
+  /** Projection for an authorized page export. Omit keys to export the
+   * committed server query; selected keys stay separate from bulk commands. */
+  export?: { columns: readonly string[]; keys?: readonly string[] }
   input?: InputSubmission
   namedSlot?: string
 }

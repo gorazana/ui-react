@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gorazana React module workspace binding v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "kit", "pages"],
+  "properties": {
+    "schema": { "const": 1 },
+    "kit": { "const": "react" },
+    "pages": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[A-Za-z][A-Za-z0-9_-]*(/[A-Za-z][A-Za-z0-9_-]*)*$" },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["plugin", "version", "type", "entry", "contractDigest"],
+        "properties": {
+          "plugin": { "type": "string", "pattern": "^react\\.workspace\\.(branding|cms|document|report|scheduling|task_board|timetable)$" },
+          "version": { "const": 1 },
+          "type": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "version"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^react\\.workspace\\.(branding|cms|document|report|scheduling|task_board|timetable)$" },
+              "version": { "const": 1 }
+            }
+          },
+          "entry": { "type": "string", "pattern": "^@gorazana/ui-react/workspaces/(branding|cms|document|report|scheduling|task_board|timetable)$" },
+          "contractDigest": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+        }
+      }
+    }
+  }
+}

@@ -9,7 +9,12 @@ export default defineConfig({
   css: { postcss: { plugins: [mediaTokens()] } },
   build: {
     cssMinify: false,
-    lib: { entry: 'src/index.ts', formats: ['es'], fileName: 'index', cssFileName: 'ui-react' },
+    lib: { entry: {
+      index: 'src/index.ts',
+      'renderers/index': 'src/renderers/index.ts',
+      ...Object.fromEntries(['scheduling', 'timetable', 'task_board', 'cms', 'document', 'report', 'branding']
+        .map(name => [`workspaces/${name}`, `src/workspaces/${name}.tsx`])),
+    }, formats: ['es'], fileName: (_, name) => `${name}.js`, cssFileName: 'ui-react' },
     rollupOptions: {
       external: (id) => /^(react|react-dom|@inertiajs\/react|@inertiajs\/core)(\/|$)/.test(id),
     },

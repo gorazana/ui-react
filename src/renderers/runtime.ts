@@ -264,6 +264,18 @@ export class RendererSession {
     finally { this.runtime.transport.finish(ticket); this.update({ pending: this.snapshot.pending.filter(key => key !== 'view') }) }
   }
 
+  async deleteView(id: string): Promise<boolean> {
+    const adapter = this.runtime.host.list
+    const document = this.requireDocument()
+    if (!adapter?.deleteView || !adapter.state(document).views.some(view => view.id === id)) throw new Error('Saved view is unavailable')
+    if (this.snapshot.pending.includes('view')) return false
+    const ticket = this.runtime.transport.begin(this.instance)
+    this.update({ pending: [...this.snapshot.pending, 'view'], error: null })
+    try { return this.adopt(ticket, await adapter.deleteView(id, document, ticket)) }
+    catch (error) { this.failure(error, ticket); return false }
+    finally { this.runtime.transport.finish(ticket); this.update({ pending: this.snapshot.pending.filter(key => key !== 'view') }) }
+  }
+
   currentAction(action: ActionControl, invocation: ActionInvocation = {}): ActionControl | undefined {
     const document = this.snapshot.document
     if (!document) return undefined
@@ -290,6 +302,18 @@ export class RendererSession {
       const keys = new Set(invocation.keys)
       const visible = new Set(document.response.controls.records.map(row => row.key))
       if (!keys.size || keys.size !== invocation.keys.length || keys.size > (latest.maxIds ?? 0) || [...keys].some(key => !visible.has(key))) throw new Error('Invalid bulk selection')
+    }
+    if (invocation.export) {
+      if (latest.type.id !== 'react.action.export' || document.schema.page.kind !== 'list' || invocation.keys || invocation.recordKey || invocation.namedSlot) throw new Error('Invalid export invocation')
+      const allowed = new Set((document.schema.page.list.columns ?? []).map(column => column.id))
+      const columns = new Set(invocation.export.columns)
+      if (!columns.size || columns.size !== invocation.export.columns.length || [...columns].some(column => !allowed.has(column))) throw new Error('Invalid export columns')
+      if (invocation.export.keys) {
+        const keys = new Set(invocation.export.keys)
+        const visible = new Set(document.response.controls.records.map(row => row.key))
+        if (!keys.size || keys.size > 1000 || keys.size !== invocation.export.keys.length || [...keys].some(key => !visible.has(key))) throw new Error('Invalid export selection')
+      }
+      invocation = { ...invocation, export: { columns: [...columns], ...(invocation.export.keys ? { keys: [...invocation.export.keys] } : {}) } }
     }
     if (invocation.input) {
       const fields = pageFields(this.schema)

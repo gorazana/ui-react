@@ -53,8 +53,11 @@ export function ActionButton({ action, invocation = {}, onInvoke }: ActionButton
   const intent = current.type.id === 'react.action.command' ? options.intent : 'neutral'
   const emphasis = current.placement === 'page_primary' ? 'primary' : 'secondary'
   return <span className="ui-renderer-action">
-    {href && !disabled ? <a href={href} className="ui-button" data-emphasis={emphasis}
-      onClick={event => { if (!event.metaKey && !event.ctrlKey && !event.shiftKey && event.button === 0) { event.preventDefault(); void click() } }}>{label}</a>
+    {href && current.enabled ? <a href={href} className="ui-button" data-emphasis={emphasis} aria-disabled={disabled || undefined} aria-busy={waiting || undefined}
+      onClick={event => {
+        if (disabled) { event.preventDefault(); return }
+        if (!event.metaKey && !event.ctrlKey && !event.shiftKey && event.button === 0) { event.preventDefault(); void click() }
+      }}>{label}</a>
       : <Button type="button" label={label} intent={intent} emphasis={emphasis}
         disabled={disabled} isBusy={waiting || snapshot.pending.includes('action')}
         onClick={() => { void click() }} />}

@@ -11,8 +11,9 @@ Plan: `docs/phase3/PLAN.md`.
   routes because the neutral Core schema intentionally does not define them.
 - Ruling: special workspaces initially expose typed previews and authorized named
   actions; full draft submission awaits a Core special-page input contract.
-- C1 handoff pending exact spec. No existing C1 branch/PR/issue or direct agent
-  channel was found. B2 has overlapping installer changes on `b2/app-upgrade`.
+- C1’s active CLI lane is `cli/modern-command-surface`; delivery is tracked in
+  https://github.com/gorazana/ui-react/issues/1. Its installer will preserve the
+  app’s recorded npm or pnpm manager. Coordinate B2 ownership before Core edits.
 
 ## Published checkpoints
 
@@ -21,6 +22,12 @@ Plan: `docs/phase3/PLAN.md`.
 | Accepted Phase 2 | `9e0a0a289577f636e0ad33469afa48ee86a3587a` | Full CI success | `main` |
 | Authorized phase plan | `ab17e4f610b798df40489a64c80990fe5239fc0e` | Source/contract audit | `a1/ui-phase3-4` |
 | Typed catalogue | `cfce4e09611b845bdfb322c82bd76cc4a1593b31` | Go tests/vet/drift; 16 strict decoder tests; independent review pass | `a1/ui-phase3-4` |
+
+| Form | `cc86b63795f82e186582d08f6ecd52ecc184d1a0` | 13 form + 9 adjacent tests | `a1/ui-phase3-4` |
+| Detail | `ce3ec0f2d669ec1e081e912ef16a469629a966f0` | 5 detail + 19 runtime tests | `a1/ui-phase3-4` |
+| Dashboard | `9b4af4ed20b3494350c87973ffb940cbd7825b3a` | 5 dashboard tests | `a1/ui-phase3-4` |
+| Settings | `f10ef213b308ed684d94ececfb186932647e0185` | 4 settings tests + typecheck | `a1/ui-phase3-4` |
+| Wizard | `d538ffbc81cc8a45999825e485bb3c015a9b5641` | 6 wizard tests + typecheck | `a1/ui-phase3-4` |
 
 ## Renderer checkpoints in progress
 
