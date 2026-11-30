@@ -1,0 +1,4700 @@
+[
+  {
+    "project": "phone-light",
+    "title": "native modal keeps keyboard focus and background isolation, including busy state",
+    "state": "axe-modal-busy",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=modal",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_-description"
+        ],
+        "html": "<p id=\"_r_1_-description\">The modal owns focus until the task closes.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "native modal keeps keyboard focus and background isolation, including busy state",
+    "state": "axe-modal-busy",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=modal",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_-description"
+        ],
+        "html": "<p id=\"_r_1_-description\">The modal owns focus until the task closes.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "floating help, menu positioning and responsive hierarchy remain inside owned geometry",
+    "state": "axe-hierarchy-zoomed",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=hierarchy-chart",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_-children-1 > li:nth-child(1) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "li:nth-child(2) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#_r_1_-children-2 > li > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">RC</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".gallery-stack > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "floating help, menu positioning and responsive hierarchy remain inside owned geometry",
+    "state": "axe-hierarchy-zoomed",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=hierarchy-chart",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_-children-1 > li:nth-child(1) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "li:nth-child(2) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#_r_1_-children-2 > li > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">RC</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".gallery-stack > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "floating help, menu positioning and responsive hierarchy remain inside owned geometry",
+    "state": "axe-hierarchy-phone-expanded",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=hierarchy-chart",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_-children-1 > li:nth-child(1) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "li:nth-child(2) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".gallery-stack > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "floating help, menu positioning and responsive hierarchy remain inside owned geometry",
+    "state": "axe-hierarchy-phone-expanded",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=hierarchy-chart",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_-children-1 > li:nth-child(1) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "li:nth-child(2) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".gallery-stack > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "palette and Help search expose real fetched results and usable keyboard focus",
+    "state": "axe-palette-results",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=command-palette",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "kbd:nth-child(1)"
+        ],
+        "html": "<kbd>\u2191</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      },
+      {
+        "target": [
+          "kbd:nth-child(2)"
+        ],
+        "html": "<kbd>\u2193</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "palette and Help search expose real fetched results and usable keyboard focus",
+    "state": "axe-palette-results",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=command-palette",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "kbd:nth-child(1)"
+        ],
+        "html": "<kbd>\u2191</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      },
+      {
+        "target": [
+          "kbd:nth-child(2)"
+        ],
+        "html": "<kbd>\u2193</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "palette and Help search expose real fetched results and usable keyboard focus",
+    "state": "axe-palette-results",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=command-palette",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "kbd:nth-child(1)"
+        ],
+        "html": "<kbd>\u2191</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      },
+      {
+        "target": [
+          "kbd:nth-child(2)"
+        ],
+        "html": "<kbd>\u2193</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "palette and Help search expose real fetched results and usable keyboard focus",
+    "state": "axe-palette-results",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=command-palette",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "kbd:nth-child(1)"
+        ],
+        "html": "<kbd>\u2191</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      },
+      {
+        "target": [
+          "kbd:nth-child(2)"
+        ],
+        "html": "<kbd>\u2193</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "avatar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-avatar-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=avatar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-size=\"md\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"md\" data-shape=\"round\" data-tone=\"purple\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-size=\"sm\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"secondary\" aria-hidden=\"true\">RC</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-tone=\"teal\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" data-shape=\"square\" data-tone=\"teal\" aria-hidden=\"true\">OP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "avatar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-avatar-avatar-fallback",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=avatar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-size=\"md\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"md\" data-shape=\"round\" data-tone=\"purple\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-size=\"sm\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"secondary\" aria-hidden=\"true\">RC</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-tone=\"teal\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" data-shape=\"square\" data-tone=\"teal\" aria-hidden=\"true\">OP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "div[data-gallery-avatar=\"fallback\"] > .ui-avatar[data-size=\"lg\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">IF</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "avatar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-avatar-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=avatar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-size=\"md\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"md\" data-shape=\"round\" data-tone=\"purple\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-size=\"sm\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"secondary\" aria-hidden=\"true\">RC</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-tone=\"teal\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" data-shape=\"square\" data-tone=\"teal\" aria-hidden=\"true\">OP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "avatar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-avatar-avatar-fallback",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=avatar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-size=\"md\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"md\" data-shape=\"round\" data-tone=\"purple\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-size=\"sm\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"secondary\" aria-hidden=\"true\">RC</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-tone=\"teal\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" data-shape=\"square\" data-tone=\"teal\" aria-hidden=\"true\">OP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "div[data-gallery-avatar=\"fallback\"] > .ui-avatar[data-size=\"lg\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">IF</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "avatar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-avatar-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=avatar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-size=\"md\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"md\" data-shape=\"round\" data-tone=\"purple\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-size=\"sm\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"secondary\" aria-hidden=\"true\">RC</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-tone=\"teal\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" data-shape=\"square\" data-tone=\"teal\" aria-hidden=\"true\">OP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "avatar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-avatar-avatar-fallback",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=avatar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-size=\"md\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"md\" data-shape=\"round\" data-tone=\"purple\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-size=\"sm\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"secondary\" aria-hidden=\"true\">RC</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-tone=\"teal\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" data-shape=\"square\" data-tone=\"teal\" aria-hidden=\"true\">OP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "div[data-gallery-avatar=\"fallback\"] > .ui-avatar[data-size=\"lg\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">IF</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "avatar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-avatar-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=avatar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-size=\"md\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"md\" data-shape=\"round\" data-tone=\"purple\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-size=\"sm\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"secondary\" aria-hidden=\"true\">RC</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-tone=\"teal\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" data-shape=\"square\" data-tone=\"teal\" aria-hidden=\"true\">OP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "avatar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-avatar-avatar-fallback",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=avatar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-size=\"md\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"md\" data-shape=\"round\" data-tone=\"purple\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-size=\"sm\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"secondary\" aria-hidden=\"true\">RC</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-tone=\"teal\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" data-shape=\"square\" data-tone=\"teal\" aria-hidden=\"true\">OP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "div[data-gallery-avatar=\"fallback\"] > .ui-avatar[data-size=\"lg\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">IF</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "data-head: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-head-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=data-head",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-avatar"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-record-kicker"
+        ],
+        "html": "<p class=\"ui-record-kicker\">Team member</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "#header-record"
+        ],
+        "html": "<h1 id=\"header-record\">Nora Patel</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-record-motto"
+        ],
+        "html": "<p class=\"ui-record-motto\">Operations lead</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-status"
+        ],
+        "html": "<span class=\"ui-status\" data-tone=\"success\">Active</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-record-actions > button > span[data-submit-label=\"true\"]"
+        ],
+        "html": "<span data-submit-label=\"true\">Edit member</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(1) > dt"
+        ],
+        "html": "<dt>Team</dt>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(1) > dd"
+        ],
+        "html": "<dd>Operations</dd>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(2) > dt"
+        ],
+        "html": "<dt>Joined</dt>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(2) > dd"
+        ],
+        "html": "<dd>30 November 2026</dd>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "data-head: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-head-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=data-head",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary"
+        ],
+        "html": "<summary aria-label=\"Help: Member access\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "data-head: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-head-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=data-head",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-avatar"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-record-kicker"
+        ],
+        "html": "<p class=\"ui-record-kicker\">Team member</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "#header-record"
+        ],
+        "html": "<h1 id=\"header-record\">Nora Patel</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-record-motto"
+        ],
+        "html": "<p class=\"ui-record-motto\">Operations lead</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-status"
+        ],
+        "html": "<span class=\"ui-status\" data-tone=\"success\">Active</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-record-actions > button > span[data-submit-label=\"true\"]"
+        ],
+        "html": "<span data-submit-label=\"true\">Edit member</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(1) > dt"
+        ],
+        "html": "<dt>Team</dt>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(1) > dd"
+        ],
+        "html": "<dd>Operations</dd>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(2) > dt"
+        ],
+        "html": "<dt>Joined</dt>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(2) > dd"
+        ],
+        "html": "<dd>30 November 2026</dd>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "data-head: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-head-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=data-head",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary"
+        ],
+        "html": "<summary aria-label=\"Help: Member access\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "data-head: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-head-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=data-head",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-avatar"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-record-kicker"
+        ],
+        "html": "<p class=\"ui-record-kicker\">Team member</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "#header-record"
+        ],
+        "html": "<h1 id=\"header-record\">Nora Patel</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-record-motto"
+        ],
+        "html": "<p class=\"ui-record-motto\">Operations lead</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-status"
+        ],
+        "html": "<span class=\"ui-status\" data-tone=\"success\">Active</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-record-actions > button > span[data-submit-label=\"true\"]"
+        ],
+        "html": "<span data-submit-label=\"true\">Edit member</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(1) > dt"
+        ],
+        "html": "<dt>Team</dt>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(1) > dd"
+        ],
+        "html": "<dd>Operations</dd>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(2) > dt"
+        ],
+        "html": "<dt>Joined</dt>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(2) > dd"
+        ],
+        "html": "<dd>30 November 2026</dd>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "data-head: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-head-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=data-head",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary"
+        ],
+        "html": "<summary aria-label=\"Help: Member access\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "data-head: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-head-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=data-head",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-avatar"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-record-kicker"
+        ],
+        "html": "<p class=\"ui-record-kicker\">Team member</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "#header-record"
+        ],
+        "html": "<h1 id=\"header-record\">Nora Patel</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-record-motto"
+        ],
+        "html": "<p class=\"ui-record-motto\">Operations lead</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-status"
+        ],
+        "html": "<span class=\"ui-status\" data-tone=\"success\">Active</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-record-actions > button > span[data-submit-label=\"true\"]"
+        ],
+        "html": "<span data-submit-label=\"true\">Edit member</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(1) > dt"
+        ],
+        "html": "<dt>Team</dt>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(1) > dd"
+        ],
+        "html": "<dd>Operations</dd>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(2) > dt"
+        ],
+        "html": "<dt>Joined</dt>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "div:nth-child(2) > dd"
+        ],
+        "html": "<dd>30 November 2026</dd>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "data-head: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-head-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=data-head",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary"
+        ],
+        "html": "<summary aria-label=\"Help: Member access\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "panel: production rendering, axe, CSP and declared interactions",
+    "state": "axe-panel-panel-menu",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=panel",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-panel-subtitle"
+        ],
+        "html": "<p class=\"ui-panel-subtitle\">A subtitle supplies context without changing the surface.</p>",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "panel: production rendering, axe, CSP and declared interactions",
+    "state": "axe-panel-panel-menu",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=panel",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-panel-subtitle"
+        ],
+        "html": "<p class=\"ui-panel-subtitle\">A subtitle supplies context without changing the surface.</p>",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "panel: production rendering, axe, CSP and declared interactions",
+    "state": "axe-panel-panel-menu",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=panel",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-menu-panel > .ui-panel-copy"
+        ],
+        "html": "<p class=\"ui-panel-copy\">The menu surface belongs to its disclosure trigger.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      },
+      {
+        "target": [
+          ".ui-panel-subtitle"
+        ],
+        "html": "<p class=\"ui-panel-subtitle\">A subtitle supplies context without changing the surface.</p>",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "panel: production rendering, axe, CSP and declared interactions",
+    "state": "axe-panel-panel-menu",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=panel",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-menu-panel > .ui-panel-copy"
+        ],
+        "html": "<p class=\"ui-panel-copy\">The menu surface belongs to its disclosure trigger.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      },
+      {
+        "target": [
+          ".ui-panel-subtitle"
+        ],
+        "html": "<p class=\"ui-panel-subtitle\">A subtitle supplies context without changing the surface.</p>",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "hierarchy-chart: production rendering, axe, CSP and declared interactions",
+    "state": "axe-hierarchy-chart-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=hierarchy-chart",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_-children-1 > li:nth-child(1) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "li:nth-child(2) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#_r_1_-children-2 > li > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">RC</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".gallery-stack > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "hierarchy-chart: production rendering, axe, CSP and declared interactions",
+    "state": "axe-hierarchy-chart-hierarchy-empty",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=hierarchy-chart",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-avatar"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "hierarchy-chart: production rendering, axe, CSP and declared interactions",
+    "state": "axe-hierarchy-chart-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=hierarchy-chart",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_-children-1 > li:nth-child(1) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "li:nth-child(2) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#_r_1_-children-2 > li > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">RC</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".gallery-stack > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "hierarchy-chart: production rendering, axe, CSP and declared interactions",
+    "state": "axe-hierarchy-chart-hierarchy-empty",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=hierarchy-chart",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-avatar"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "hierarchy-chart: production rendering, axe, CSP and declared interactions",
+    "state": "axe-hierarchy-chart-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=hierarchy-chart",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_-children-1 > li:nth-child(1) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "li:nth-child(2) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".gallery-stack > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "hierarchy-chart: production rendering, axe, CSP and declared interactions",
+    "state": "axe-hierarchy-chart-hierarchy-empty",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=hierarchy-chart",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-avatar"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "hierarchy-chart: production rendering, axe, CSP and declared interactions",
+    "state": "axe-hierarchy-chart-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=hierarchy-chart",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_-children-1 > li:nth-child(1) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "li:nth-child(2) > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">EB</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".gallery-stack > .ui-hierarchy-card > .ui-hierarchy-card-head > .ui-hierarchy-icon > .ui-avatar[data-size=\"sm\"][aria-hidden=\"true\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "hierarchy-chart: production rendering, axe, CSP and declared interactions",
+    "state": "axe-hierarchy-chart-hierarchy-empty",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=hierarchy-chart",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-avatar"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "data-table: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-table-table-menu",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=data-table",
+    "rule": "aria-valid-attr-value",
+    "nodes": [
+      {
+        "target": [
+          "button[aria-label=\"Actions for Elena Brooks\"]"
+        ],
+        "html": "<button type=\"button\" class=\"ui-menu-trigger\" aria-label=\"Actions for Elena Brooks\" data-tip-align=\"end\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_3_\"><span class=\"ui-glyph\" data-glyph=\"more\" aria-hidden=\"true\"></span></button>",
+        "messages": [
+          "Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"_r_3_\""
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "data-table: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-table-table-menu",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=data-table",
+    "rule": "aria-valid-attr-value",
+    "nodes": [
+      {
+        "target": [
+          "button[aria-label=\"Actions for Elena Brooks\"]"
+        ],
+        "html": "<button type=\"button\" class=\"ui-menu-trigger\" aria-label=\"Actions for Elena Brooks\" data-tip-align=\"end\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_3_\"><span class=\"ui-glyph\" data-glyph=\"more\" aria-hidden=\"true\"></span></button>",
+        "messages": [
+          "Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"_r_3_\""
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "data-table: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-table-table-menu",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=data-table",
+    "rule": "aria-valid-attr-value",
+    "nodes": [
+      {
+        "target": [
+          "button[aria-label=\"Actions for Elena Brooks\"]"
+        ],
+        "html": "<button type=\"button\" class=\"ui-menu-trigger\" aria-label=\"Actions for Elena Brooks\" data-tip-align=\"end\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_3_\"><span class=\"ui-glyph\" data-glyph=\"more\" aria-hidden=\"true\"></span></button>",
+        "messages": [
+          "Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"_r_3_\""
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "data-table: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-table-table-menu",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=data-table",
+    "rule": "aria-valid-attr-value",
+    "nodes": [
+      {
+        "target": [
+          "button[aria-label=\"Actions for Elena Brooks\"]"
+        ],
+        "html": "<button type=\"button\" class=\"ui-menu-trigger\" aria-label=\"Actions for Elena Brooks\" data-tip-align=\"end\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_3_\"><span class=\"ui-glyph\" data-glyph=\"more\" aria-hidden=\"true\"></span></button>",
+        "messages": [
+          "Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"_r_3_\""
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "data-toolbar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-toolbar-toolbar-filter",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=data-toolbar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "section[aria-labelledby=\"_r_0_\"] > .gallery-stack > .ui-filter-chips > .ui-muted"
+        ],
+        "html": "<span class=\"ui-muted\">Filtered by</span>",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      },
+      {
+        "target": [
+          "a[aria-label=\"Remove filter Team: operations\"]"
+        ],
+        "html": "<a class=\"ui-filter-chip\" aria-label=\"Remove filter Team: operations\" href=\"/?fixture=data-toolbar\">Team: operations<span class=\"ui-glyph\" data-glyph=\"close\" aria-hidden=\"true\"></span></a>",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "data-toolbar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-data-toolbar-toolbar-filter",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=data-toolbar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "section[aria-labelledby=\"_r_0_\"] > .gallery-stack > .ui-filter-chips > .ui-muted"
+        ],
+        "html": "<span class=\"ui-muted\">Filtered by</span>",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      },
+      {
+        "target": [
+          "a[aria-label=\"Remove filter Team: operations\"]"
+        ],
+        "html": "<a class=\"ui-filter-chip\" aria-label=\"Remove filter Team: operations\" href=\"/?fixture=data-toolbar\">Team: operations<span class=\"ui-glyph\" data-glyph=\"close\" aria-hidden=\"true\"></span></a>",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "bulk-bar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-bulk-bar-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=bulk-bar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-bulk-count=\"true\"]"
+        ],
+        "html": "<span data-bulk-count=\"true\">2 members selected</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "summary > span:nth-child(2)"
+        ],
+        "html": "<span>Set status</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-bulkbar-action:nth-child(3) > span:nth-child(2)"
+        ],
+        "html": "<span>Export selected</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "bulk-bar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-bulk-bar-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=bulk-bar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-bulk-count=\"true\"]"
+        ],
+        "html": "<span data-bulk-count=\"true\">2 members selected</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "summary > span:nth-child(2)"
+        ],
+        "html": "<span>Set status</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-bulkbar-action:nth-child(3) > span:nth-child(2)"
+        ],
+        "html": "<span>Export selected</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "bulk-bar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-bulk-bar-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=bulk-bar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-bulk-count=\"true\"]"
+        ],
+        "html": "<span data-bulk-count=\"true\">2 members selected</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "summary > span:nth-child(2)"
+        ],
+        "html": "<span>Set status</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-bulkbar-action:nth-child(3) > span:nth-child(2)"
+        ],
+        "html": "<span>Export selected</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "bulk-bar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-bulk-bar-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=bulk-bar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-bulk-count=\"true\"]"
+        ],
+        "html": "<span data-bulk-count=\"true\">2 members selected</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "summary > span:nth-child(2)"
+        ],
+        "html": "<span>Set status</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-bulkbar-action:nth-child(3) > span:nth-child(2)"
+        ],
+        "html": "<span>Export selected</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "row-menu: production rendering, axe, CSP and declared interactions",
+    "state": "axe-row-menu-row-menu-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=row-menu",
+    "rule": "aria-valid-attr-value",
+    "nodes": [
+      {
+        "target": [
+          ".ui-menu-trigger"
+        ],
+        "html": "<button type=\"button\" class=\"ui-menu-trigger\" aria-label=\"Actions for Nora Patel\" data-tip-align=\"end\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_1_\"><span class=\"ui-glyph\" data-glyph=\"more\" aria-hidden=\"true\"></span></button>",
+        "messages": [
+          "Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"_r_1_\""
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "row-menu: production rendering, axe, CSP and declared interactions",
+    "state": "axe-row-menu-row-menu-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=row-menu",
+    "rule": "aria-valid-attr-value",
+    "nodes": [
+      {
+        "target": [
+          ".ui-menu-trigger"
+        ],
+        "html": "<button type=\"button\" class=\"ui-menu-trigger\" aria-label=\"Actions for Nora Patel\" data-tip-align=\"end\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_1_\"><span class=\"ui-glyph\" data-glyph=\"more\" aria-hidden=\"true\"></span></button>",
+        "messages": [
+          "Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"_r_1_\""
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "row-menu: production rendering, axe, CSP and declared interactions",
+    "state": "axe-row-menu-row-menu-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=row-menu",
+    "rule": "aria-valid-attr-value",
+    "nodes": [
+      {
+        "target": [
+          ".ui-menu-trigger"
+        ],
+        "html": "<button type=\"button\" class=\"ui-menu-trigger\" aria-label=\"Actions for Nora Patel\" data-tip-align=\"end\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_1_\"><span class=\"ui-glyph\" data-glyph=\"more\" aria-hidden=\"true\"></span></button>",
+        "messages": [
+          "Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"_r_1_\""
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "row-menu: production rendering, axe, CSP and declared interactions",
+    "state": "axe-row-menu-row-menu-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=row-menu",
+    "rule": "aria-valid-attr-value",
+    "nodes": [
+      {
+        "target": [
+          ".ui-menu-trigger"
+        ],
+        "html": "<button type=\"button\" class=\"ui-menu-trigger\" aria-label=\"Actions for Nora Patel\" data-tip-align=\"end\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_1_\"><span class=\"ui-glyph\" data-glyph=\"more\" aria-hidden=\"true\"></span></button>",
+        "messages": [
+          "Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"_r_1_\""
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "confirm-dialog: production rendering, axe, CSP and declared interactions",
+    "state": "axe-confirm-dialog-confirm-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=confirm-dialog",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#confirm-title-_r_1_"
+        ],
+        "html": "<h2 id=\"confirm-title-_r_1_\">Archive the Operations team?</h2>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      },
+      {
+        "target": [
+          "#confirm-message-_r_1_"
+        ],
+        "html": "<p id=\"confirm-message-_r_1_\" data-confirm-message=\"true\">The gallery records your decision locally; it does not change any repository or account.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "confirm-dialog: production rendering, axe, CSP and declared interactions",
+    "state": "axe-confirm-dialog-confirm-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=confirm-dialog",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#confirm-title-_r_1_"
+        ],
+        "html": "<h2 id=\"confirm-title-_r_1_\">Archive the Operations team?</h2>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      },
+      {
+        "target": [
+          "#confirm-message-_r_1_"
+        ],
+        "html": "<p id=\"confirm-message-_r_1_\" data-confirm-message=\"true\">The gallery records your decision locally; it does not change any repository or account.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "modal: production rendering, axe, CSP and declared interactions",
+    "state": "axe-modal-modal-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=modal",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_-description"
+        ],
+        "html": "<p id=\"_r_1_-description\">The modal owns focus until the task closes.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "modal: production rendering, axe, CSP and declared interactions",
+    "state": "axe-modal-modal-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=modal",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_-description"
+        ],
+        "html": "<p id=\"_r_1_-description\">The modal owns focus until the task closes.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=drawer",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_"
+        ],
+        "html": "<h2 id=\"_r_1_\" tabindex=\"-1\" data-drawer-title=\"\">Edit Nora Patel</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-drawer-heading > p"
+        ],
+        "html": "<p>Operations team</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-nested",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=drawer",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_2_"
+        ],
+        "html": "<h2 id=\"_r_2_\" tabindex=\"-1\" data-drawer-title=\"\">Choose a team</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "dialog[aria-labelledby=\"_r_2_\"] > .ui-drawer-head > .ui-drawer-heading > p"
+        ],
+        "html": "<p>Nested record task</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-menu",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=drawer",
+    "rule": "aria-valid-attr-value",
+    "nodes": [
+      {
+        "target": [
+          ".ui-menu-trigger"
+        ],
+        "html": "<button type=\"button\" class=\"ui-menu-trigger\" aria-label=\"Editor actions\" data-tip-align=\"end\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_3_\"><span class=\"ui-glyph\" data-glyph=\"more\" aria-hidden=\"true\"></span></button>",
+        "messages": [
+          "Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"_r_3_\""
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-menu",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=drawer",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_"
+        ],
+        "html": "<h2 id=\"_r_1_\" tabindex=\"-1\" data-drawer-title=\"\">Edit Nora Patel</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-drawer-heading > p"
+        ],
+        "html": "<p>Operations team</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#drawer-member-name"
+        ],
+        "html": "<input id=\"drawer-member-name\" aria-describedby=\"drawer-member-name-error\" data-slot=\"input\" class=\"min-w-0 font-body placeholder:text-faint selection:bg-selection selection:text-ink ui-field\" type=\"text\" value=\"Nora Patel\" name=\"name\">",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=drawer",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_"
+        ],
+        "html": "<h2 id=\"_r_1_\" tabindex=\"-1\" data-drawer-title=\"\">Edit Nora Patel</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-drawer-heading > p"
+        ],
+        "html": "<p>Operations team</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-nested",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=drawer",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_2_"
+        ],
+        "html": "<h2 id=\"_r_2_\" tabindex=\"-1\" data-drawer-title=\"\">Choose a team</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "dialog[aria-labelledby=\"_r_2_\"] > .ui-drawer-head > .ui-drawer-heading > p"
+        ],
+        "html": "<p>Nested record task</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-menu",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=drawer",
+    "rule": "aria-valid-attr-value",
+    "nodes": [
+      {
+        "target": [
+          ".ui-menu-trigger"
+        ],
+        "html": "<button type=\"button\" class=\"ui-menu-trigger\" aria-label=\"Editor actions\" data-tip-align=\"end\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_3_\"><span class=\"ui-glyph\" data-glyph=\"more\" aria-hidden=\"true\"></span></button>",
+        "messages": [
+          "Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"_r_3_\""
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-menu",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=drawer",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_"
+        ],
+        "html": "<h2 id=\"_r_1_\" tabindex=\"-1\" data-drawer-title=\"\">Edit Nora Patel</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-drawer-heading > p"
+        ],
+        "html": "<p>Operations team</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#drawer-member-name"
+        ],
+        "html": "<input id=\"drawer-member-name\" aria-describedby=\"drawer-member-name-error\" data-slot=\"input\" class=\"min-w-0 font-body placeholder:text-faint selection:bg-selection selection:text-ink ui-field\" type=\"text\" value=\"Nora Patel\" name=\"name\">",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=drawer",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_"
+        ],
+        "html": "<h2 id=\"_r_1_\" tabindex=\"-1\" data-drawer-title=\"\">Edit Nora Patel</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-drawer-heading > p"
+        ],
+        "html": "<p>Operations team</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-nested",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=drawer",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_2_"
+        ],
+        "html": "<h2 id=\"_r_2_\" tabindex=\"-1\" data-drawer-title=\"\">Choose a team</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "dialog[aria-labelledby=\"_r_2_\"] > .ui-drawer-head > .ui-drawer-heading > p"
+        ],
+        "html": "<p>Nested record task</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "dialog[aria-labelledby=\"_r_2_\"] > .ui-drawer-body > section > p"
+        ],
+        "html": "<p>The parent member draft remains mounted behind this drawer.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-menu",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=drawer",
+    "rule": "aria-valid-attr-value",
+    "nodes": [
+      {
+        "target": [
+          ".ui-menu-trigger"
+        ],
+        "html": "<button type=\"button\" class=\"ui-menu-trigger\" aria-label=\"Editor actions\" data-tip-align=\"end\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_3_\"><span class=\"ui-glyph\" data-glyph=\"more\" aria-hidden=\"true\"></span></button>",
+        "messages": [
+          "Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"_r_3_\""
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-menu",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=drawer",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_"
+        ],
+        "html": "<h2 id=\"_r_1_\" tabindex=\"-1\" data-drawer-title=\"\">Edit Nora Patel</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-drawer-heading > p"
+        ],
+        "html": "<p>Operations team</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#drawer-member-name"
+        ],
+        "html": "<input id=\"drawer-member-name\" aria-describedby=\"drawer-member-name-error\" data-slot=\"input\" class=\"min-w-0 font-body placeholder:text-faint selection:bg-selection selection:text-ink ui-field\" type=\"text\" value=\"Nora Patel\" name=\"name\">",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=drawer",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_"
+        ],
+        "html": "<h2 id=\"_r_1_\" tabindex=\"-1\" data-drawer-title=\"\">Edit Nora Patel</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-drawer-heading > p"
+        ],
+        "html": "<p>Operations team</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-nested",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=drawer",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_2_"
+        ],
+        "html": "<h2 id=\"_r_2_\" tabindex=\"-1\" data-drawer-title=\"\">Choose a team</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "dialog[aria-labelledby=\"_r_2_\"] > .ui-drawer-head > .ui-drawer-heading > p"
+        ],
+        "html": "<p>Nested record task</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "dialog[aria-labelledby=\"_r_2_\"] > .ui-drawer-body > section > p"
+        ],
+        "html": "<p>The parent member draft remains mounted behind this drawer.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-menu",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=drawer",
+    "rule": "aria-valid-attr-value",
+    "nodes": [
+      {
+        "target": [
+          ".ui-menu-trigger"
+        ],
+        "html": "<button type=\"button\" class=\"ui-menu-trigger\" aria-label=\"Editor actions\" data-tip-align=\"end\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_3_\"><span class=\"ui-glyph\" data-glyph=\"more\" aria-hidden=\"true\"></span></button>",
+        "messages": [
+          "Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"_r_3_\""
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "drawer: production rendering, axe, CSP and declared interactions",
+    "state": "axe-drawer-drawer-menu",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=drawer",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_1_"
+        ],
+        "html": "<h2 id=\"_r_1_\" tabindex=\"-1\" data-drawer-title=\"\">Edit Nora Patel</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-drawer-heading > p"
+        ],
+        "html": "<p>Operations team</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#drawer-member-name"
+        ],
+        "html": "<input id=\"drawer-member-name\" aria-describedby=\"drawer-member-name-error\" data-slot=\"input\" class=\"min-w-0 font-body placeholder:text-faint selection:bg-selection selection:text-ink ui-field\" type=\"text\" value=\"Nora Patel\" name=\"name\">",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "help-tip: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-tip-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=help-tip",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary[aria-label=\"Help: Member access\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Member access\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      },
+      {
+        "target": [
+          "summary[aria-label=\"Help: Before you continue\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Before you continue\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "help-tip: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-tip-help-tip-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=help-tip",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "div[data-ui-helptip=\"_r_1_\"] > p:nth-child(2)"
+        ],
+        "html": "<p>Only the active workspace\u2019s authorized roles are offered.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      },
+      {
+        "target": [
+          "#help-tip-details"
+        ],
+        "html": "<p id=\"help-tip-details\">The disclosure can link to more detailed guidance without replacing the current task.</p>",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "help-tip: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-tip-help-tip-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=help-tip",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary[aria-label=\"Help: Member access\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Member access\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      },
+      {
+        "target": [
+          "summary[aria-label=\"Help: Before you continue\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Before you continue\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "help-tip: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-tip-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=help-tip",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary[aria-label=\"Help: Member access\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Member access\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      },
+      {
+        "target": [
+          "summary[aria-label=\"Help: Before you continue\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Before you continue\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "help-tip: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-tip-help-tip-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=help-tip",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "div[data-ui-helptip=\"_r_1_\"] > p:nth-child(2)"
+        ],
+        "html": "<p>Only the active workspace\u2019s authorized roles are offered.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      },
+      {
+        "target": [
+          "#help-tip-details"
+        ],
+        "html": "<p id=\"help-tip-details\">The disclosure can link to more detailed guidance without replacing the current task.</p>",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "help-tip: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-tip-help-tip-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=help-tip",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary[aria-label=\"Help: Member access\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Member access\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      },
+      {
+        "target": [
+          "summary[aria-label=\"Help: Before you continue\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Before you continue\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "help-tip: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-tip-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=help-tip",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary[aria-label=\"Help: Member access\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Member access\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      },
+      {
+        "target": [
+          "summary[aria-label=\"Help: Before you continue\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Before you continue\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "help-tip: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-tip-help-tip-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=help-tip",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "div[data-ui-helptip=\"_r_1_\"] > p:nth-child(2)"
+        ],
+        "html": "<p>Only the active workspace\u2019s authorized roles are offered.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      },
+      {
+        "target": [
+          "#help-tip-details"
+        ],
+        "html": "<p id=\"help-tip-details\">The disclosure can link to more detailed guidance without replacing the current task.</p>",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "help-tip: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-tip-help-tip-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=help-tip",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary[aria-label=\"Help: Member access\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Member access\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      },
+      {
+        "target": [
+          "summary[aria-label=\"Help: Before you continue\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Before you continue\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "help-tip: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-tip-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=help-tip",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary[aria-label=\"Help: Member access\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Member access\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      },
+      {
+        "target": [
+          "summary[aria-label=\"Help: Before you continue\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Before you continue\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "help-tip: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-tip-help-tip-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=help-tip",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "div[data-ui-helptip=\"_r_1_\"] > p:nth-child(2)"
+        ],
+        "html": "<p>Only the active workspace\u2019s authorized roles are offered.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      },
+      {
+        "target": [
+          "#help-tip-details"
+        ],
+        "html": "<p id=\"help-tip-details\">The disclosure can link to more detailed guidance without replacing the current task.</p>",
+        "messages": [
+          "Element's background color could not be determined because it is overlapped by another element"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "help-tip: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-tip-help-tip-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=help-tip",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary[aria-label=\"Help: Member access\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Member access\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      },
+      {
+        "target": [
+          "summary[aria-label=\"Help: Before you continue\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Before you continue\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "stepper: production rendering, axe, CSP and declared interactions",
+    "state": "axe-stepper-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=stepper",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "li[data-state=\"done\"] > span[aria-hidden=\"true\"]"
+        ],
+        "html": "<span aria-hidden=\"true\">\u2713</span>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "stepper: production rendering, axe, CSP and declared interactions",
+    "state": "axe-stepper-stepper-next",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=stepper",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "li[data-state=\"done\"]:nth-child(1) > span[aria-hidden=\"true\"]"
+        ],
+        "html": "<span aria-hidden=\"true\">\u2713</span>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      },
+      {
+        "target": [
+          "li[data-state=\"done\"]:nth-child(2) > span[aria-hidden=\"true\"]"
+        ],
+        "html": "<span aria-hidden=\"true\">\u2713</span>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "stepper: production rendering, axe, CSP and declared interactions",
+    "state": "axe-stepper-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=stepper",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "li[data-state=\"done\"] > span[aria-hidden=\"true\"]"
+        ],
+        "html": "<span aria-hidden=\"true\">\u2713</span>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "stepper: production rendering, axe, CSP and declared interactions",
+    "state": "axe-stepper-stepper-next",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=stepper",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "li[data-state=\"done\"]:nth-child(1) > span[aria-hidden=\"true\"]"
+        ],
+        "html": "<span aria-hidden=\"true\">\u2713</span>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      },
+      {
+        "target": [
+          "li[data-state=\"done\"]:nth-child(2) > span[aria-hidden=\"true\"]"
+        ],
+        "html": "<span aria-hidden=\"true\">\u2713</span>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "help-provider: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-provider-provider-panel",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=help-provider",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_4_"
+        ],
+        "html": "<h2 id=\"_r_4_\" tabindex=\"-1\" data-drawer-title=\"\">Help</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "help-provider: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-provider-provider-panel",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=help-provider",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_4_"
+        ],
+        "html": "<h2 id=\"_r_4_\" tabindex=\"-1\" data-drawer-title=\"\">Help</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "help-provider: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-provider-provider-panel",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=help-provider",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_4_"
+        ],
+        "html": "<h2 id=\"_r_4_\" tabindex=\"-1\" data-drawer-title=\"\">Help</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "section[aria-labelledby=\"_r_5_\"] > ol > li[data-ui-task=\"gallery.profile\"][data-done=\"true\"] > .ui-step-text.ui-help-task > p:nth-child(2)"
+        ],
+        "html": "<p>Your name and regional preferences are ready.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      },
+      {
+        "target": [
+          "section[aria-labelledby=\"_r_5_\"] > ol > li[data-ui-task=\"gallery.workspace\"] > .ui-step-text.ui-help-task > p:nth-child(2)"
+        ],
+        "html": "<p>Find the shared tools and a helpful keyboard shortcut.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "help-provider: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-provider-provider-panel",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=help-provider",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_4_"
+        ],
+        "html": "<h2 id=\"_r_4_\" tabindex=\"-1\" data-drawer-title=\"\">Help</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "section[aria-labelledby=\"_r_5_\"] > ol > li[data-ui-task=\"gallery.profile\"][data-done=\"true\"] > .ui-step-text.ui-help-task > p:nth-child(2)"
+        ],
+        "html": "<p>Your name and regional preferences are ready.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      },
+      {
+        "target": [
+          "section[aria-labelledby=\"_r_5_\"] > ol > li[data-ui-task=\"gallery.workspace\"] > .ui-step-text.ui-help-task > p:nth-child(2)"
+        ],
+        "html": "<p>Find the shared tools and a helpful keyboard shortcut.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "help-panel: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-panel-help-panel-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=help-panel",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_3_"
+        ],
+        "html": "<h2 id=\"_r_3_\" tabindex=\"-1\" data-drawer-title=\"\">Help</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "help-panel: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-panel-help-panel-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=help-panel",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_3_"
+        ],
+        "html": "<h2 id=\"_r_3_\" tabindex=\"-1\" data-drawer-title=\"\">Help</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "help-panel: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-panel-help-panel-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=help-panel",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_3_"
+        ],
+        "html": "<h2 id=\"_r_3_\" tabindex=\"-1\" data-drawer-title=\"\">Help</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "li[data-ui-task=\"gallery.profile\"] > .ui-step-text.ui-help-task > p:nth-child(2)"
+        ],
+        "html": "<p>Your name and regional preferences are ready.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      },
+      {
+        "target": [
+          "li[data-ui-task=\"gallery.workspace\"] > .ui-step-text.ui-help-task > p:nth-child(2)"
+        ],
+        "html": "<p>Find the shared tools and a helpful keyboard shortcut.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "help-panel: production rendering, axe, CSP and declared interactions",
+    "state": "axe-help-panel-help-panel-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=help-panel",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_3_"
+        ],
+        "html": "<h2 id=\"_r_3_\" tabindex=\"-1\" data-drawer-title=\"\">Help</h2>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "li[data-ui-task=\"gallery.profile\"] > .ui-step-text.ui-help-task > p:nth-child(2)"
+        ],
+        "html": "<p>Your name and regional preferences are ready.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      },
+      {
+        "target": [
+          "li[data-ui-task=\"gallery.workspace\"] > .ui-step-text.ui-help-task > p:nth-child(2)"
+        ],
+        "html": "<p>Find the shared tools and a helpful keyboard shortcut.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "welcome-dialog: production rendering, axe, CSP and declared interactions",
+    "state": "axe-welcome-dialog-welcome-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=welcome-dialog",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_3_"
+        ],
+        "html": "<h2 id=\"_r_3_\">Welcome to Gorazana</h2>",
+        "messages": [
+          "Element's background color could not be determined because it's partially obscured by another element"
+        ]
+      },
+      {
+        "target": [
+          "#_r_4_"
+        ],
+        "html": "<p id=\"_r_4_\">A few short tasks set up Gorazana for you and your team. Start now, or come back to them whenever you like.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "welcome-dialog: production rendering, axe, CSP and declared interactions",
+    "state": "axe-welcome-dialog-welcome-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=welcome-dialog",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "#_r_3_"
+        ],
+        "html": "<h2 id=\"_r_3_\">Welcome to Gorazana</h2>",
+        "messages": [
+          "Element's background color could not be determined because it's partially obscured by another element"
+        ]
+      },
+      {
+        "target": [
+          "#_r_4_"
+        ],
+        "html": "<p id=\"_r_4_\">A few short tasks set up Gorazana for you and your team. Start now, or come back to them whenever you like.</p>",
+        "messages": [
+          "Element's background color could not be determined because it partially overlaps other elements"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "workspace-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-workspace-layout-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=workspace-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#page-title"
+        ],
+        "html": "<h1 id=\"page-title\">People and teams</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-data-title > div > p"
+        ],
+        "html": "<p>Shared navigation and a focused workspace canvas.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">People</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">128</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Teams</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">12</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Invitations</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">4</strong>",
+        "messages": [
+          "Element content is too short to determine if it is actual text content"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "workspace-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-workspace-layout-workspace-inbox",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=workspace-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#page-title"
+        ],
+        "html": "<h1 id=\"page-title\">People and teams</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-data-title > div > p"
+        ],
+        "html": "<p>Shared navigation and a focused workspace canvas.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">People</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">128</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Teams</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">12</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Invitations</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">4</strong>",
+        "messages": [
+          "Element content is too short to determine if it is actual text content"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "workspace-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-workspace-layout-workspace-account",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=workspace-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-size=\"lg\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#page-title"
+        ],
+        "html": "<h1 id=\"page-title\">People and teams</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-data-title > div > p"
+        ],
+        "html": "<p>Shared navigation and a focused workspace canvas.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">People</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">128</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Teams</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">12</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Invitations</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">4</strong>",
+        "messages": [
+          "Element content is too short to determine if it is actual text content"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "workspace-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-workspace-layout-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=workspace-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#page-title"
+        ],
+        "html": "<h1 id=\"page-title\">People and teams</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-data-title > div > p"
+        ],
+        "html": "<p>Shared navigation and a focused workspace canvas.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">People</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">128</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Teams</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">12</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Invitations</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">4</strong>",
+        "messages": [
+          "Element content is too short to determine if it is actual text content"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "workspace-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-workspace-layout-workspace-inbox",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=workspace-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#page-title"
+        ],
+        "html": "<h1 id=\"page-title\">People and teams</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-data-title > div > p"
+        ],
+        "html": "<p>Shared navigation and a focused workspace canvas.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">People</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">128</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Teams</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">12</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Invitations</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">4</strong>",
+        "messages": [
+          "Element content is too short to determine if it is actual text content"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "workspace-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-workspace-layout-workspace-account",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=workspace-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-size=\"lg\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#page-title"
+        ],
+        "html": "<h1 id=\"page-title\">People and teams</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-data-title > div > p"
+        ],
+        "html": "<p>Shared navigation and a focused workspace canvas.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">People</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">128</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Teams</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">12</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Invitations</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">4</strong>",
+        "messages": [
+          "Element content is too short to determine if it is actual text content"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "workspace-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-workspace-layout-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=workspace-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#page-title"
+        ],
+        "html": "<h1 id=\"page-title\">People and teams</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-data-title > div > p"
+        ],
+        "html": "<p>Shared navigation and a focused workspace canvas.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">People</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">128</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Teams</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">12</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Invitations</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">4</strong>",
+        "messages": [
+          "Element content is too short to determine if it is actual text content"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "workspace-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-workspace-layout-workspace-inbox",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=workspace-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#page-title"
+        ],
+        "html": "<h1 id=\"page-title\">People and teams</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-data-title > div > p"
+        ],
+        "html": "<p>Shared navigation and a focused workspace canvas.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">People</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">128</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Teams</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">12</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Invitations</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">4</strong>",
+        "messages": [
+          "Element content is too short to determine if it is actual text content"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "workspace-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-workspace-layout-workspace-account",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=workspace-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-size=\"lg\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#page-title"
+        ],
+        "html": "<h1 id=\"page-title\">People and teams</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-data-title > div > p"
+        ],
+        "html": "<p>Shared navigation and a focused workspace canvas.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">People</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">128</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Teams</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">12</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Invitations</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">4</strong>",
+        "messages": [
+          "Element content is too short to determine if it is actual text content"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "workspace-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-workspace-layout-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=workspace-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#page-title"
+        ],
+        "html": "<h1 id=\"page-title\">People and teams</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-data-title > div > p"
+        ],
+        "html": "<p>Shared navigation and a focused workspace canvas.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">People</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">128</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Teams</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">12</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Invitations</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">4</strong>",
+        "messages": [
+          "Element content is too short to determine if it is actual text content"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "workspace-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-workspace-layout-workspace-inbox",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=workspace-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#page-title"
+        ],
+        "html": "<h1 id=\"page-title\">People and teams</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-data-title > div > p"
+        ],
+        "html": "<p>Shared navigation and a focused workspace canvas.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">People</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">128</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Teams</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">12</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Invitations</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">4</strong>",
+        "messages": [
+          "Element content is too short to determine if it is actual text content"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "workspace-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-workspace-layout-workspace-account",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=workspace-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "span[data-size=\"lg\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          "#page-title"
+        ],
+        "html": "<h1 id=\"page-title\">People and teams</h1>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-data-title > div > p"
+        ],
+        "html": "<p>Shared navigation and a focused workspace canvas.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">People</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(1) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">128</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Teams</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(2) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">12</strong>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > .ui-stat-label"
+        ],
+        "html": "<span class=\"ui-stat-label\">Invitations</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      },
+      {
+        "target": [
+          ".ui-stat:nth-child(3) > strong"
+        ],
+        "html": "<strong class=\"ui-stat-value\">4</strong>",
+        "messages": [
+          "Element content is too short to determine if it is actual text content"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "public-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-public-layout-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=public-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-auth-wordmark > span"
+        ],
+        "html": "<span>Gorazana</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-eyebrow"
+        ],
+        "html": "<p class=\"ui-auth-eyebrow\">Welcome back</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "#auth-brand-title"
+        ],
+        "html": "<h2 id=\"auth-brand-title\">Your work.<br><span>One place.</span></h2>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "#auth-brand-title > span"
+        ],
+        "html": "<span>One place.</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-story-copy"
+        ],
+        "html": "<p class=\"ui-auth-story-copy\">People, teams and everyday work in a shared workspace.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-brand-footer > span:nth-child(1)"
+        ],
+        "html": "<span>Gorazana</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-brand-footer > span:nth-child(2)"
+        ],
+        "html": "<span>A place for your work</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-back > span[aria-hidden=\"true\"]"
+        ],
+        "html": "<span aria-hidden=\"true\">\u2190</span>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "public-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-public-layout-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=public-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-auth-wordmark > span"
+        ],
+        "html": "<span>Gorazana</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-eyebrow"
+        ],
+        "html": "<p class=\"ui-auth-eyebrow\">Welcome back</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "#auth-brand-title"
+        ],
+        "html": "<h2 id=\"auth-brand-title\">Your work.<br><span>One place.</span></h2>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "#auth-brand-title > span"
+        ],
+        "html": "<span>One place.</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-story-copy"
+        ],
+        "html": "<p class=\"ui-auth-story-copy\">People, teams and everyday work in a shared workspace.</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-brand-footer > span:nth-child(1)"
+        ],
+        "html": "<span>Gorazana</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-brand-footer > span:nth-child(2)"
+        ],
+        "html": "<span>A place for your work</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-back > span[aria-hidden=\"true\"]"
+        ],
+        "html": "<span aria-hidden=\"true\">\u2190</span>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "public-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-public-layout-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=public-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-auth-wordmark > span"
+        ],
+        "html": "<span>Gorazana</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-eyebrow"
+        ],
+        "html": "<p class=\"ui-auth-eyebrow\">Welcome back</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "#auth-brand-title"
+        ],
+        "html": "<h2 id=\"auth-brand-title\">Your work.<br><span>One place.</span></h2>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "#auth-brand-title > span"
+        ],
+        "html": "<span>One place.</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-back > span[aria-hidden=\"true\"]"
+        ],
+        "html": "<span aria-hidden=\"true\">\u2190</span>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "public-layout: production rendering, axe, CSP and declared interactions",
+    "state": "axe-public-layout-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=public-layout",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          ".ui-auth-wordmark > span"
+        ],
+        "html": "<span>Gorazana</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-eyebrow"
+        ],
+        "html": "<p class=\"ui-auth-eyebrow\">Welcome back</p>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "#auth-brand-title"
+        ],
+        "html": "<h2 id=\"auth-brand-title\">Your work.<br><span>One place.</span></h2>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          "#auth-brand-title > span"
+        ],
+        "html": "<span>One place.</span>",
+        "messages": [
+          "Element's background color could not be determined due to a pseudo element"
+        ]
+      },
+      {
+        "target": [
+          ".ui-auth-back > span[aria-hidden=\"true\"]"
+        ],
+        "html": "<span aria-hidden=\"true\">\u2190</span>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "top-bar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-top-bar-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=top-bar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "top-bar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-top-bar-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=top-bar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "top-bar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-top-bar-mounted",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=top-bar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "top-bar: production rendering, axe, CSP and declared interactions",
+    "state": "axe-top-bar-mounted",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=top-bar",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-shape=\"square\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"sm\" data-shape=\"square\" data-tone=\"primary\" aria-hidden=\"true\">NS</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "tenant-switcher: production rendering, axe, CSP and declared interactions",
+    "state": "axe-tenant-switcher-tenant-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=tenant-switcher",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary[aria-label=\"Help: Switch Organisation\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Switch Organisation\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "tenant-switcher: production rendering, axe, CSP and declared interactions",
+    "state": "axe-tenant-switcher-tenant-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=tenant-switcher",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary[aria-label=\"Help: Switch Organisation\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Switch Organisation\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "tenant-switcher: production rendering, axe, CSP and declared interactions",
+    "state": "axe-tenant-switcher-tenant-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=tenant-switcher",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary[aria-label=\"Help: Switch Organisation\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Switch Organisation\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "tenant-switcher: production rendering, axe, CSP and declared interactions",
+    "state": "axe-tenant-switcher-tenant-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=tenant-switcher",
+    "rule": "label-content-name-mismatch",
+    "nodes": [
+      {
+        "target": [
+          "summary[aria-label=\"Help: Switch Organisation\"]"
+        ],
+        "html": "<summary aria-label=\"Help: Switch Organisation\" data-tip=\"Help\">?</summary>",
+        "messages": [
+          "Unable to determine if the visible text is part of the accessible name"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "account-menu: production rendering, axe, CSP and declared interactions",
+    "state": "axe-account-menu-account-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=account-menu",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-size=\"lg\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "account-menu: production rendering, axe, CSP and declared interactions",
+    "state": "axe-account-menu-account-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=account-menu",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-size=\"lg\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "account-menu: production rendering, axe, CSP and declared interactions",
+    "state": "axe-account-menu-account-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=account-menu",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-size=\"lg\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "account-menu: production rendering, axe, CSP and declared interactions",
+    "state": "axe-account-menu-account-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=account-menu",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "span[data-size=\"lg\"]"
+        ],
+        "html": "<span class=\"ui-avatar\" data-size=\"lg\" aria-hidden=\"true\">NP</span>",
+        "messages": [
+          "Element's background color could not be determined due to a background gradient"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-light",
+    "title": "command-palette: production rendering, axe, CSP and declared interactions",
+    "state": "axe-command-palette-palette-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=desktop&fixture=command-palette",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "kbd:nth-child(1)"
+        ],
+        "html": "<kbd>\u2191</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      },
+      {
+        "target": [
+          "kbd:nth-child(2)"
+        ],
+        "html": "<kbd>\u2193</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "desktop-dark",
+    "title": "command-palette: production rendering, axe, CSP and declared interactions",
+    "state": "axe-command-palette-palette-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=desktop&fixture=command-palette",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "kbd:nth-child(1)"
+        ],
+        "html": "<kbd>\u2191</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      },
+      {
+        "target": [
+          "kbd:nth-child(2)"
+        ],
+        "html": "<kbd>\u2193</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-light",
+    "title": "command-palette: production rendering, axe, CSP and declared interactions",
+    "state": "axe-command-palette-palette-open",
+    "url": "http://127.0.0.1:4173/?theme=light&viewport=phone&fixture=command-palette",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "kbd:nth-child(1)"
+        ],
+        "html": "<kbd>\u2191</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      },
+      {
+        "target": [
+          "kbd:nth-child(2)"
+        ],
+        "html": "<kbd>\u2193</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  },
+  {
+    "project": "phone-dark",
+    "title": "command-palette: production rendering, axe, CSP and declared interactions",
+    "state": "axe-command-palette-palette-open",
+    "url": "http://127.0.0.1:4173/?theme=dark&viewport=phone&fixture=command-palette",
+    "rule": "color-contrast",
+    "nodes": [
+      {
+        "target": [
+          "kbd:nth-child(1)"
+        ],
+        "html": "<kbd>\u2191</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      },
+      {
+        "target": [
+          "kbd:nth-child(2)"
+        ],
+        "html": "<kbd>\u2193</kbd>",
+        "messages": [
+          "Element content contains only non-text characters"
+        ]
+      }
+    ]
+  }
+]

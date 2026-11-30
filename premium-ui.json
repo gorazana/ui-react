@@ -1,0 +1,21 @@
+{
+  "profile": "product-admin",
+  "canonicalMap": "UX-CONTRACT.md",
+  "sourceRoots": ["src", "gallery"],
+  "requiredCapabilities": ["Table Selection", "Select/Listbox", "Date", "Form", "Scrollbar", "Toast", "CRUD"],
+  "ownership": {
+    "Select/Listbox": "native",
+    "Date": "native"
+  },
+  "requiredCommands": ["build", "unit", "browser", "inventory", "package"],
+  "commands": {
+    "build": "npm run build",
+    "unit": "npm test",
+    "browser": "npm run test:browser",
+    "inventory": "npm run verify:inventory",
+    "package": "npm run verify:package"
+  },
+  "evidence": {
+    "failurePaths": "tests/browser/behavior.spec.ts"
+  }
+}

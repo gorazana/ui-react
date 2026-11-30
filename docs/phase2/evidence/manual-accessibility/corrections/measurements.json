@@ -1,0 +1,5144 @@
+{
+  "generatedAt": "2026-11-30T14:29:22.525Z",
+  "browser": "158.0.8127.0",
+  "scans": [
+    {
+      "variant": "desktop-light",
+      "fixture": "button",
+      "state": "mounted",
+      "url": "http://127.0.0.1:4174/?fixture=button&theme=light&viewport=desktop",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".gallery-specimen-head > span",
+          "index": 0,
+          "id": "measure-galleryspecimenheadspan-0",
+          "text": "light · 1366 px viewport",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 400,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 1198,
+              "y": 26,
+              "width": 25.6875,
+              "height": 16
+            },
+            {
+              "x": 1223.6875,
+              "y": 26,
+              "width": 12.453125,
+              "height": 16
+            },
+            {
+              "x": 1236.140625,
+              "y": 26,
+              "width": 31.15625,
+              "height": 16
+            },
+            {
+              "x": 1267.296875,
+              "y": 26,
+              "width": 74.703125,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "SPAN",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 1862,
+            "paintedCount": 720,
+            "paintedMinimum": 7.242510935504382,
+            "paintedMinimumBackground": [
+              248,
+              250,
+              252
+            ],
+            "minimum": 7.242510935504382,
+            "maximum": 7.242510935504382,
+            "minimumBackground": [
+              248,
+              250,
+              252
+            ],
+            "maximumBackground": [
+              248,
+              250,
+              252
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "button": {
+        "inputType": "password",
+        "pressed": "false",
+        "label": "Show example secret",
+        "containingBlock": "ui-auth-password",
+        "overlapsHeader": false
+      },
+      "backgroundCapture": {
+        "file": "desktop-light-button-mounted-background.png",
+        "sha256": "8780b4e6562ab763691adf4ae5c833a5329499d3116dc23a9f913d7f5e9a9971",
+        "width": 1366,
+        "height": 900
+      }
+    },
+    {
+      "variant": "desktop-light",
+      "fixture": "button",
+      "state": "reveal",
+      "url": "http://127.0.0.1:4174/?fixture=button&theme=light&viewport=desktop",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".gallery-specimen-head > span",
+          "index": 0,
+          "id": "measure-galleryspecimenheadspan-0",
+          "text": "light · 1366 px viewport",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 400,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 1198,
+              "y": 26,
+              "width": 25.6875,
+              "height": 16
+            },
+            {
+              "x": 1223.6875,
+              "y": 26,
+              "width": 12.453125,
+              "height": 16
+            },
+            {
+              "x": 1236.140625,
+              "y": 26,
+              "width": 31.15625,
+              "height": 16
+            },
+            {
+              "x": 1267.296875,
+              "y": 26,
+              "width": 74.703125,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "SPAN",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 1862,
+            "paintedCount": 720,
+            "paintedMinimum": 7.242510935504382,
+            "paintedMinimumBackground": [
+              248,
+              250,
+              252
+            ],
+            "minimum": 7.242510935504382,
+            "maximum": 7.242510935504382,
+            "minimumBackground": [
+              248,
+              250,
+              252
+            ],
+            "maximumBackground": [
+              248,
+              250,
+              252
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "button": {
+        "inputType": "text",
+        "pressed": "true",
+        "label": "Hide example secret",
+        "containingBlock": "ui-auth-password",
+        "overlapsHeader": false
+      },
+      "backgroundCapture": {
+        "file": "desktop-light-button-reveal-background.png",
+        "sha256": "c670f3bbf9a8c7de3b986ffd92d952c243ce3650af694c1bea3d13325cb215e6",
+        "width": 1366,
+        "height": 900
+      }
+    },
+    {
+      "variant": "desktop-light",
+      "fixture": "data-toolbar",
+      "state": "mounted",
+      "url": "http://127.0.0.1:4174/?fixture=data-toolbar&theme=light&viewport=desktop",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".ui-toolbar-count",
+          "index": 0,
+          "id": "measure-uitoolbarcount-0",
+          "text": "1",
+          "visible": true,
+          "foreground": "rgb(255, 255, 255)",
+          "foregroundRGBA": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 600,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 1263.046875,
+              "y": 203.609375,
+              "width": 6.6875,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "SPAN",
+              "className": "ui-toolbar-count",
+              "color": "rgb(11, 112, 94)",
+              "image": "none",
+              "position": "absolute"
+            },
+            {
+              "tag": "SUMMARY",
+              "className": "ui-toolbar-button ui-toolbar-icon",
+              "color": "rgb(209, 250, 238)",
+              "image": "none",
+              "position": "relative"
+            },
+            {
+              "tag": "DIV",
+              "className": "ui-toolbar",
+              "color": "rgb(241, 245, 249)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "SPAN",
+            "className": "ui-toolbar-count",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 33,
+            "paintedCount": 27,
+            "paintedMinimum": 6.011115264860201,
+            "paintedMinimumBackground": [
+              11,
+              112,
+              94
+            ],
+            "minimum": 6.011115264860201,
+            "maximum": 6.011115264860201,
+            "minimumBackground": [
+              11,
+              112,
+              94
+            ],
+            "maximumBackground": [
+              11,
+              112,
+              94
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "backgroundCapture": {
+        "file": "desktop-light-data-toolbar-mounted-background.png",
+        "sha256": "191ed00994f43af55d34ef6310b848b4eb7fc1ed6ee85d09e6950c5102f3bad0",
+        "width": 1366,
+        "height": 978
+      }
+    },
+    {
+      "variant": "desktop-light",
+      "fixture": "pagination",
+      "state": "mounted",
+      "url": "http://127.0.0.1:4174/?fixture=pagination&theme=light&viewport=desktop",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".ui-pager-link[aria-current=\"page\"]",
+          "index": 0,
+          "id": "measure-uipagerlinkariacurrentpage-0",
+          "text": "3",
+          "visible": true,
+          "foreground": "rgb(255, 255, 255)",
+          "foregroundRGBA": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 901.546875,
+              "y": 230,
+              "width": 7.796875,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "BUTTON",
+              "className": "ui-pager-link",
+              "color": "rgb(11, 112, 94)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "BUTTON",
+            "className": "ui-pager-link",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 70,
+            "paintedCount": 35,
+            "paintedMinimum": 6.011115264860201,
+            "paintedMinimumBackground": [
+              11,
+              112,
+              94
+            ],
+            "minimum": 6.011115264860201,
+            "maximum": 6.011115264860201,
+            "minimumBackground": [
+              11,
+              112,
+              94
+            ],
+            "maximumBackground": [
+              11,
+              112,
+              94
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "backgroundCapture": {
+        "file": "desktop-light-pagination-mounted-background.png",
+        "sha256": "b7c20f6620471ac31b174b2853d4fe4758576b34ee741a8f66d0aa63e1d2940e",
+        "width": 1366,
+        "height": 900
+      }
+    },
+    {
+      "variant": "desktop-light",
+      "fixture": "command-palette",
+      "state": "record-results",
+      "url": "http://127.0.0.1:4174/?fixture=command-palette&theme=light&viewport=desktop",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↑</kbd>",
+              "target": [
+                "kbd:nth-child(1)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↓</kbd>",
+              "target": [
+                "kbd:nth-child(2)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 0,
+          "id": "measure-uiwspalettekbd-0",
+          "text": "Esc",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 956.796875,
+              "y": 131.40625,
+              "width": 20.015625,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 187,
+            "paintedCount": 73,
+            "paintedMinimum": 7.577663953533317,
+            "paintedMinimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "minimum": 7.577663953533317,
+            "maximum": 7.577663953533317,
+            "minimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "maximumBackground": [
+              255,
+              255,
+              255
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 1,
+          "id": "measure-uiwspalettekbd-1",
+          "text": "↑",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 389.390625,
+              "y": 315.5,
+              "width": 6,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(241, 245, 249)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 33,
+            "paintedCount": 11,
+            "paintedMinimum": 7.577663953533317,
+            "paintedMinimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "minimum": 7.577663953533317,
+            "maximum": 7.577663953533317,
+            "minimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "maximumBackground": [
+              255,
+              255,
+              255
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 2,
+          "id": "measure-uiwspalettekbd-2",
+          "text": "↓",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 406.1875,
+              "y": 315.5,
+              "width": 6,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(241, 245, 249)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 33,
+            "paintedCount": 12,
+            "paintedMinimum": 7.577663953533317,
+            "paintedMinimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "minimum": 7.577663953533317,
+            "maximum": 7.577663953533317,
+            "minimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "maximumBackground": [
+              255,
+              255,
+              255
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 3,
+          "id": "measure-uiwspalettekbd-3",
+          "text": "Enter",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 484.21875,
+              "y": 315.5,
+              "width": 28.6875,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(241, 245, 249)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 275,
+            "paintedCount": 119,
+            "paintedMinimum": 7.577663953533317,
+            "paintedMinimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "minimum": 7.577663953533317,
+            "maximum": 7.577663953533317,
+            "minimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "maximumBackground": [
+              255,
+              255,
+              255
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 4,
+          "id": "measure-uiwspalettekbd-4",
+          "text": "Esc",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 581.859375,
+              "y": 315.5,
+              "width": 20.015625,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(241, 245, 249)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 187,
+            "paintedCount": 73,
+            "paintedMinimum": 7.577663953533317,
+            "paintedMinimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "minimum": 7.577663953533317,
+            "maximum": 7.577663953533317,
+            "minimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "maximumBackground": [
+              255,
+              255,
+              255
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "palette": {
+        "query": "Nora",
+        "expanded": "true",
+        "listboxes": [
+          {
+            "id": "palette-record-results",
+            "options": 2
+          }
+        ],
+        "controls": "palette-record-results",
+        "active": "palette-option-0",
+        "apps": 0,
+        "records": 2,
+        "status": ""
+      },
+      "backgroundCapture": {
+        "file": "desktop-light-command-palette-record-results-background.png",
+        "sha256": "4d23644938eb8d91dcf711d115a136271dcfd0899dd465795b1d4ae40ad2378b",
+        "width": 1366,
+        "height": 900
+      }
+    },
+    {
+      "variant": "desktop-light",
+      "fixture": "command-palette",
+      "state": "empty-results",
+      "url": "http://127.0.0.1:4174/?fixture=command-palette&theme=light&viewport=desktop",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↑</kbd>",
+              "target": [
+                "kbd:nth-child(1)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↓</kbd>",
+              "target": [
+                "kbd:nth-child(2)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "selector": ".ui-ws-palette-empty",
+          "index": 0,
+          "id": "measure-uiwspaletteempty-0",
+          "text": "No apps match your search.",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 400,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 595.453125,
+              "y": 197,
+              "width": 175.09375,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "P",
+            "className": "ui-ws-palette-empty",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 2408,
+            "paintedCount": 864,
+            "paintedMinimum": 7.577663953533317,
+            "paintedMinimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "minimum": 7.577663953533317,
+            "maximum": 7.577663953533317,
+            "minimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "maximumBackground": [
+              255,
+              255,
+              255
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "palette": {
+        "query": "unmatched",
+        "expanded": "false",
+        "listboxes": [],
+        "controls": null,
+        "active": null,
+        "apps": 0,
+        "records": 0,
+        "noResults": "No apps match your search.",
+        "status": ""
+      },
+      "backgroundCapture": {
+        "file": "desktop-light-command-palette-empty-results-background.png",
+        "sha256": "82a6f67506b099ec2402eef1b0368810b2c72b703e6b09d393917e65f1088b2c",
+        "width": 1366,
+        "height": 900
+      }
+    },
+    {
+      "variant": "phone-light",
+      "fixture": "button",
+      "state": "mounted",
+      "url": "http://127.0.0.1:4174/?fixture=button&theme=light&viewport=phone",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".gallery-specimen-head > span",
+          "index": 0,
+          "id": "measure-galleryspecimenheadspan-0",
+          "text": "light · 390 px viewport",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 400,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 237.796875,
+              "y": 18,
+              "width": 25.6875,
+              "height": 16
+            },
+            {
+              "x": 263.484375,
+              "y": 18,
+              "width": 12.453125,
+              "height": 16
+            },
+            {
+              "x": 275.9375,
+              "y": 18,
+              "width": 23.359375,
+              "height": 16
+            },
+            {
+              "x": 299.296875,
+              "y": 18,
+              "width": 74.703125,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "SPAN",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 1750,
+            "paintedCount": 659,
+            "paintedMinimum": 7.242510935504382,
+            "paintedMinimumBackground": [
+              248,
+              250,
+              252
+            ],
+            "minimum": 7.242510935504382,
+            "maximum": 7.242510935504382,
+            "minimumBackground": [
+              248,
+              250,
+              252
+            ],
+            "maximumBackground": [
+              248,
+              250,
+              252
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "button": {
+        "inputType": "password",
+        "pressed": "false",
+        "label": "Show example secret",
+        "containingBlock": "ui-auth-password",
+        "overlapsHeader": false
+      },
+      "backgroundCapture": {
+        "file": "phone-light-button-mounted-background.png",
+        "sha256": "3222b0fef98a83f849870b4662651d4d31b157be48aad4ad4e0793928a980e67",
+        "width": 390,
+        "height": 1002
+      }
+    },
+    {
+      "variant": "phone-light",
+      "fixture": "button",
+      "state": "reveal",
+      "url": "http://127.0.0.1:4174/?fixture=button&theme=light&viewport=phone",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".gallery-specimen-head > span",
+          "index": 0,
+          "id": "measure-galleryspecimenheadspan-0",
+          "text": "light · 390 px viewport",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 400,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 237.796875,
+              "y": 18,
+              "width": 25.6875,
+              "height": 16
+            },
+            {
+              "x": 263.484375,
+              "y": 18,
+              "width": 12.453125,
+              "height": 16
+            },
+            {
+              "x": 275.9375,
+              "y": 18,
+              "width": 23.359375,
+              "height": 16
+            },
+            {
+              "x": 299.296875,
+              "y": 18,
+              "width": 74.703125,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "SPAN",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 1750,
+            "paintedCount": 659,
+            "paintedMinimum": 7.242510935504382,
+            "paintedMinimumBackground": [
+              248,
+              250,
+              252
+            ],
+            "minimum": 7.242510935504382,
+            "maximum": 7.242510935504382,
+            "minimumBackground": [
+              248,
+              250,
+              252
+            ],
+            "maximumBackground": [
+              248,
+              250,
+              252
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "button": {
+        "inputType": "text",
+        "pressed": "true",
+        "label": "Hide example secret",
+        "containingBlock": "ui-auth-password",
+        "overlapsHeader": false
+      },
+      "backgroundCapture": {
+        "file": "phone-light-button-reveal-background.png",
+        "sha256": "4a7b0ab7afce173c78d970be4a5a301e705d342c89ad2267baf79ff5c77d9c16",
+        "width": 390,
+        "height": 1002
+      }
+    },
+    {
+      "variant": "phone-light",
+      "fixture": "data-toolbar",
+      "state": "mounted",
+      "url": "http://127.0.0.1:4174/?fixture=data-toolbar&theme=light&viewport=phone",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".ui-toolbar-count",
+          "index": 0,
+          "id": "measure-uitoolbarcount-0",
+          "text": "1",
+          "visible": true,
+          "foreground": "rgb(255, 255, 255)",
+          "foregroundRGBA": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 600,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 89.046875,
+              "y": 239.609375,
+              "width": 6.6875,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "SPAN",
+              "className": "ui-toolbar-count",
+              "color": "rgb(11, 112, 94)",
+              "image": "none",
+              "position": "absolute"
+            },
+            {
+              "tag": "SUMMARY",
+              "className": "ui-toolbar-button ui-toolbar-icon",
+              "color": "rgb(209, 250, 238)",
+              "image": "none",
+              "position": "relative"
+            },
+            {
+              "tag": "DIV",
+              "className": "ui-toolbar",
+              "color": "rgb(241, 245, 249)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "SPAN",
+            "className": "ui-toolbar-count",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 33,
+            "paintedCount": 27,
+            "paintedMinimum": 6.011115264860201,
+            "paintedMinimumBackground": [
+              11,
+              112,
+              94
+            ],
+            "minimum": 6.011115264860201,
+            "maximum": 6.011115264860201,
+            "minimumBackground": [
+              11,
+              112,
+              94
+            ],
+            "maximumBackground": [
+              11,
+              112,
+              94
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "backgroundCapture": {
+        "file": "phone-light-data-toolbar-mounted-background.png",
+        "sha256": "a2663c850b1f4099c1010b56d57c753c4313127932e8c3006a6a420afd370ed9",
+        "width": 390,
+        "height": 1155
+      }
+    },
+    {
+      "variant": "phone-light",
+      "fixture": "pagination",
+      "state": "mounted",
+      "url": "http://127.0.0.1:4174/?fixture=pagination&theme=light&viewport=phone",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".ui-pager-link[aria-current=\"page\"]",
+          "index": 0,
+          "id": "measure-uipagerlinkariacurrentpage-0",
+          "text": "3",
+          "visible": false,
+          "foreground": "rgb(255, 255, 255)",
+          "foregroundRGBA": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [],
+          "ancestors": [
+            {
+              "tag": "BUTTON",
+              "className": "ui-pager-link",
+              "color": "rgb(11, 112, 94)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "MAIN",
+            "className": "gallery-specimen",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          }
+        }
+      ],
+      "backgroundCapture": {
+        "file": "phone-light-pagination-mounted-background.png",
+        "sha256": "1b3543df5db871e453032b20c27176551b0699807c53e9324a2c8e6f33fa84e5",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "variant": "phone-light",
+      "fixture": "command-palette",
+      "state": "record-results",
+      "url": "http://127.0.0.1:4174/?fixture=command-palette&theme=light&viewport=phone",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↑</kbd>",
+              "target": [
+                "kbd:nth-child(1)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↓</kbd>",
+              "target": [
+                "kbd:nth-child(2)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 0,
+          "id": "measure-uiwspalettekbd-0",
+          "text": "Esc",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 326.796875,
+              "y": 124.671875,
+              "width": 20.015625,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 187,
+            "paintedCount": 73,
+            "paintedMinimum": 7.577663953533317,
+            "paintedMinimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "minimum": 7.577663953533317,
+            "maximum": 7.577663953533317,
+            "minimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "maximumBackground": [
+              255,
+              255,
+              255
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 1,
+          "id": "measure-uiwspalettekbd-1",
+          "text": "↑",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 43.390625,
+              "y": 308.765625,
+              "width": 6,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(241, 245, 249)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 33,
+            "paintedCount": 11,
+            "paintedMinimum": 7.577663953533317,
+            "paintedMinimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "minimum": 7.577663953533317,
+            "maximum": 7.577663953533317,
+            "minimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "maximumBackground": [
+              255,
+              255,
+              255
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 2,
+          "id": "measure-uiwspalettekbd-2",
+          "text": "↓",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 60.1875,
+              "y": 308.765625,
+              "width": 6,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(241, 245, 249)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 33,
+            "paintedCount": 12,
+            "paintedMinimum": 7.577663953533317,
+            "paintedMinimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "minimum": 7.577663953533317,
+            "maximum": 7.577663953533317,
+            "minimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "maximumBackground": [
+              255,
+              255,
+              255
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 3,
+          "id": "measure-uiwspalettekbd-3",
+          "text": "Enter",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 138.21875,
+              "y": 308.765625,
+              "width": 28.6875,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(241, 245, 249)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 275,
+            "paintedCount": 119,
+            "paintedMinimum": 7.577663953533317,
+            "paintedMinimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "minimum": 7.577663953533317,
+            "maximum": 7.577663953533317,
+            "minimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "maximumBackground": [
+              255,
+              255,
+              255
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 4,
+          "id": "measure-uiwspalettekbd-4",
+          "text": "Esc",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 235.859375,
+              "y": 308.765625,
+              "width": 20.015625,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(241, 245, 249)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 187,
+            "paintedCount": 73,
+            "paintedMinimum": 7.577663953533317,
+            "paintedMinimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "minimum": 7.577663953533317,
+            "maximum": 7.577663953533317,
+            "minimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "maximumBackground": [
+              255,
+              255,
+              255
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "palette": {
+        "query": "Nora",
+        "expanded": "true",
+        "listboxes": [
+          {
+            "id": "palette-record-results",
+            "options": 2
+          }
+        ],
+        "controls": "palette-record-results",
+        "active": "palette-option-0",
+        "apps": 0,
+        "records": 2,
+        "status": ""
+      },
+      "backgroundCapture": {
+        "file": "phone-light-command-palette-record-results-background.png",
+        "sha256": "9a43fc3e7661043440d64e46e73edaf8e3f4d9302fd8d818ea2a0f5fcaafdf2a",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "variant": "phone-light",
+      "fixture": "command-palette",
+      "state": "empty-results",
+      "url": "http://127.0.0.1:4174/?fixture=command-palette&theme=light&viewport=phone",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↑</kbd>",
+              "target": [
+                "kbd:nth-child(1)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↓</kbd>",
+              "target": [
+                "kbd:nth-child(2)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "selector": ".ui-ws-palette-empty",
+          "index": 0,
+          "id": "measure-uiwspaletteempty-0",
+          "text": "No apps match your search.",
+          "visible": true,
+          "foreground": "rgb(71, 85, 105)",
+          "foregroundRGBA": [
+            71,
+            85,
+            105,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 400,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 107.453125,
+              "y": 190.265625,
+              "width": 175.09375,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(255, 255, 255)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(248, 250, 252)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "P",
+            "className": "ui-ws-palette-empty",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#0f172a",
+            "--ui-muted": "#475569",
+            "--ui-canvas": "#f8fafc",
+            "--ui-home-wash-1": "#d6eeec",
+            "--ui-home-wash-2": "#e3e9fb",
+            "--ui-brand-panel": "#134e4a",
+            "--ui-brand-panel-deep": "#042f2e",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#99f6e4",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 2236,
+            "paintedCount": 864,
+            "paintedMinimum": 7.577663953533317,
+            "paintedMinimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "minimum": 7.577663953533317,
+            "maximum": 7.577663953533317,
+            "minimumBackground": [
+              255,
+              255,
+              255
+            ],
+            "maximumBackground": [
+              255,
+              255,
+              255
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "palette": {
+        "query": "unmatched",
+        "expanded": "false",
+        "listboxes": [],
+        "controls": null,
+        "active": null,
+        "apps": 0,
+        "records": 0,
+        "noResults": "No apps match your search.",
+        "status": ""
+      },
+      "backgroundCapture": {
+        "file": "phone-light-command-palette-empty-results-background.png",
+        "sha256": "79db7bcc50511b3975b4878bc19a63d2759e10628c3811e18aedf794868aac4f",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "variant": "desktop-dark",
+      "fixture": "button",
+      "state": "mounted",
+      "url": "http://127.0.0.1:4174/?fixture=button&theme=dark&viewport=desktop",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".gallery-specimen-head > span",
+          "index": 0,
+          "id": "measure-galleryspecimenheadspan-0",
+          "text": "dark · 1366 px viewport",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 400,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 1196.453125,
+              "y": 26,
+              "width": 27.234375,
+              "height": 16
+            },
+            {
+              "x": 1223.6875,
+              "y": 26,
+              "width": 12.453125,
+              "height": 16
+            },
+            {
+              "x": 1236.140625,
+              "y": 26,
+              "width": 31.15625,
+              "height": 16
+            },
+            {
+              "x": 1267.296875,
+              "y": 26,
+              "width": 74.703125,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "SPAN",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 1876,
+            "paintedCount": 699,
+            "paintedMinimum": 12.682401976283487,
+            "paintedMinimumBackground": [
+              11,
+              17,
+              32
+            ],
+            "minimum": 12.682401976283487,
+            "maximum": 12.682401976283487,
+            "minimumBackground": [
+              11,
+              17,
+              32
+            ],
+            "maximumBackground": [
+              11,
+              17,
+              32
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "button": {
+        "inputType": "password",
+        "pressed": "false",
+        "label": "Show example secret",
+        "containingBlock": "ui-auth-password",
+        "overlapsHeader": false
+      },
+      "backgroundCapture": {
+        "file": "desktop-dark-button-mounted-background.png",
+        "sha256": "65e8dbdf698373df79fd267e85536179b29b75885091c5c6cc182e42b9f5c044",
+        "width": 1366,
+        "height": 900
+      }
+    },
+    {
+      "variant": "desktop-dark",
+      "fixture": "button",
+      "state": "reveal",
+      "url": "http://127.0.0.1:4174/?fixture=button&theme=dark&viewport=desktop",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".gallery-specimen-head > span",
+          "index": 0,
+          "id": "measure-galleryspecimenheadspan-0",
+          "text": "dark · 1366 px viewport",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 400,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 1196.453125,
+              "y": 26,
+              "width": 27.234375,
+              "height": 16
+            },
+            {
+              "x": 1223.6875,
+              "y": 26,
+              "width": 12.453125,
+              "height": 16
+            },
+            {
+              "x": 1236.140625,
+              "y": 26,
+              "width": 31.15625,
+              "height": 16
+            },
+            {
+              "x": 1267.296875,
+              "y": 26,
+              "width": 74.703125,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "SPAN",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 1876,
+            "paintedCount": 699,
+            "paintedMinimum": 12.682401976283487,
+            "paintedMinimumBackground": [
+              11,
+              17,
+              32
+            ],
+            "minimum": 12.682401976283487,
+            "maximum": 12.682401976283487,
+            "minimumBackground": [
+              11,
+              17,
+              32
+            ],
+            "maximumBackground": [
+              11,
+              17,
+              32
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "button": {
+        "inputType": "text",
+        "pressed": "true",
+        "label": "Hide example secret",
+        "containingBlock": "ui-auth-password",
+        "overlapsHeader": false
+      },
+      "backgroundCapture": {
+        "file": "desktop-dark-button-reveal-background.png",
+        "sha256": "9185de4616b66a2381263434fa6e099c62b05157aba5c2fcd9bfcfe42fdf2a84",
+        "width": 1366,
+        "height": 900
+      }
+    },
+    {
+      "variant": "desktop-dark",
+      "fixture": "data-toolbar",
+      "state": "mounted",
+      "url": "http://127.0.0.1:4174/?fixture=data-toolbar&theme=dark&viewport=desktop",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".ui-toolbar-count",
+          "index": 0,
+          "id": "measure-uitoolbarcount-0",
+          "text": "1",
+          "visible": true,
+          "foreground": "rgb(255, 255, 255)",
+          "foregroundRGBA": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 600,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 1263.046875,
+              "y": 203.609375,
+              "width": 6.6875,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "SPAN",
+              "className": "ui-toolbar-count",
+              "color": "rgb(11, 112, 94)",
+              "image": "none",
+              "position": "absolute"
+            },
+            {
+              "tag": "SUMMARY",
+              "className": "ui-toolbar-button ui-toolbar-icon",
+              "color": "rgb(13, 59, 51)",
+              "image": "none",
+              "position": "relative"
+            },
+            {
+              "tag": "DIV",
+              "className": "ui-toolbar",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "SPAN",
+            "className": "ui-toolbar-count",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 33,
+            "paintedCount": 27,
+            "paintedMinimum": 6.011115264860201,
+            "paintedMinimumBackground": [
+              11,
+              112,
+              94
+            ],
+            "minimum": 6.011115264860201,
+            "maximum": 6.011115264860201,
+            "minimumBackground": [
+              11,
+              112,
+              94
+            ],
+            "maximumBackground": [
+              11,
+              112,
+              94
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "backgroundCapture": {
+        "file": "desktop-dark-data-toolbar-mounted-background.png",
+        "sha256": "11ffe7b2b4fb09e49881251fc5fa1e5b607197b9eadfbafe433e0cdcccae329f",
+        "width": 1366,
+        "height": 978
+      }
+    },
+    {
+      "variant": "desktop-dark",
+      "fixture": "pagination",
+      "state": "mounted",
+      "url": "http://127.0.0.1:4174/?fixture=pagination&theme=dark&viewport=desktop",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".ui-pager-link[aria-current=\"page\"]",
+          "index": 0,
+          "id": "measure-uipagerlinkariacurrentpage-0",
+          "text": "3",
+          "visible": true,
+          "foreground": "rgb(255, 255, 255)",
+          "foregroundRGBA": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 901.546875,
+              "y": 230,
+              "width": 7.796875,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "BUTTON",
+              "className": "ui-pager-link",
+              "color": "rgb(11, 112, 94)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "BUTTON",
+            "className": "ui-pager-link",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 70,
+            "paintedCount": 35,
+            "paintedMinimum": 6.011115264860201,
+            "paintedMinimumBackground": [
+              11,
+              112,
+              94
+            ],
+            "minimum": 6.011115264860201,
+            "maximum": 6.011115264860201,
+            "minimumBackground": [
+              11,
+              112,
+              94
+            ],
+            "maximumBackground": [
+              11,
+              112,
+              94
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "backgroundCapture": {
+        "file": "desktop-dark-pagination-mounted-background.png",
+        "sha256": "121ee902c8bfbb49332cc6b07f446476a486dad8326143f9f73cf0517881f32a",
+        "width": 1366,
+        "height": 900
+      }
+    },
+    {
+      "variant": "desktop-dark",
+      "fixture": "command-palette",
+      "state": "record-results",
+      "url": "http://127.0.0.1:4174/?fixture=command-palette&theme=dark&viewport=desktop",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↑</kbd>",
+              "target": [
+                "kbd:nth-child(1)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↓</kbd>",
+              "target": [
+                "kbd:nth-child(2)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 0,
+          "id": "measure-uiwspalettekbd-0",
+          "text": "Esc",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 956.796875,
+              "y": 131.40625,
+              "width": 20.015625,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 187,
+            "paintedCount": 73,
+            "paintedMinimum": 11.948333368856327,
+            "paintedMinimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "minimum": 11.948333368856327,
+            "maximum": 11.948333368856327,
+            "minimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "maximumBackground": [
+              17,
+              24,
+              39
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 1,
+          "id": "measure-uiwspalettekbd-1",
+          "text": "↑",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 389.390625,
+              "y": 315.5,
+              "width": 6,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 33,
+            "paintedCount": 11,
+            "paintedMinimum": 11.948333368856327,
+            "paintedMinimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "minimum": 11.948333368856327,
+            "maximum": 11.948333368856327,
+            "minimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "maximumBackground": [
+              17,
+              24,
+              39
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 2,
+          "id": "measure-uiwspalettekbd-2",
+          "text": "↓",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 406.1875,
+              "y": 315.5,
+              "width": 6,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 33,
+            "paintedCount": 12,
+            "paintedMinimum": 11.948333368856327,
+            "paintedMinimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "minimum": 11.948333368856327,
+            "maximum": 11.948333368856327,
+            "minimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "maximumBackground": [
+              17,
+              24,
+              39
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 3,
+          "id": "measure-uiwspalettekbd-3",
+          "text": "Enter",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 484.21875,
+              "y": 315.5,
+              "width": 28.6875,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 275,
+            "paintedCount": 119,
+            "paintedMinimum": 11.948333368856327,
+            "paintedMinimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "minimum": 11.948333368856327,
+            "maximum": 11.948333368856327,
+            "minimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "maximumBackground": [
+              17,
+              24,
+              39
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 4,
+          "id": "measure-uiwspalettekbd-4",
+          "text": "Esc",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 581.859375,
+              "y": 315.5,
+              "width": 20.015625,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 187,
+            "paintedCount": 73,
+            "paintedMinimum": 11.948333368856327,
+            "paintedMinimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "minimum": 11.948333368856327,
+            "maximum": 11.948333368856327,
+            "minimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "maximumBackground": [
+              17,
+              24,
+              39
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "palette": {
+        "query": "Nora",
+        "expanded": "true",
+        "listboxes": [
+          {
+            "id": "palette-record-results",
+            "options": 2
+          }
+        ],
+        "controls": "palette-record-results",
+        "active": "palette-option-0",
+        "apps": 0,
+        "records": 2,
+        "status": ""
+      },
+      "backgroundCapture": {
+        "file": "desktop-dark-command-palette-record-results-background.png",
+        "sha256": "6dc39eace08368ab80066bf40a81c8b2bd3fef3022fa38f05fb00536ed914d15",
+        "width": 1366,
+        "height": 900
+      }
+    },
+    {
+      "variant": "desktop-dark",
+      "fixture": "command-palette",
+      "state": "empty-results",
+      "url": "http://127.0.0.1:4174/?fixture=command-palette&theme=dark&viewport=desktop",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↑</kbd>",
+              "target": [
+                "kbd:nth-child(1)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↓</kbd>",
+              "target": [
+                "kbd:nth-child(2)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "selector": ".ui-ws-palette-empty",
+          "index": 0,
+          "id": "measure-uiwspaletteempty-0",
+          "text": "No apps match your search.",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 400,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 595.453125,
+              "y": 197,
+              "width": 175.09375,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "P",
+            "className": "ui-ws-palette-empty",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 2408,
+            "paintedCount": 874,
+            "paintedMinimum": 11.948333368856327,
+            "paintedMinimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "minimum": 11.948333368856327,
+            "maximum": 11.948333368856327,
+            "minimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "maximumBackground": [
+              17,
+              24,
+              39
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "palette": {
+        "query": "unmatched",
+        "expanded": "false",
+        "listboxes": [],
+        "controls": null,
+        "active": null,
+        "apps": 0,
+        "records": 0,
+        "noResults": "No apps match your search.",
+        "status": ""
+      },
+      "backgroundCapture": {
+        "file": "desktop-dark-command-palette-empty-results-background.png",
+        "sha256": "011b71b84ad038b688f681105045363eb77bde232c78df47e9b44754ea5fdd9a",
+        "width": 1366,
+        "height": 900
+      }
+    },
+    {
+      "variant": "phone-dark",
+      "fixture": "button",
+      "state": "mounted",
+      "url": "http://127.0.0.1:4174/?fixture=button&theme=dark&viewport=phone",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".gallery-specimen-head > span",
+          "index": 0,
+          "id": "measure-galleryspecimenheadspan-0",
+          "text": "dark · 390 px viewport",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 400,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 236.25,
+              "y": 18,
+              "width": 27.234375,
+              "height": 16
+            },
+            {
+              "x": 263.484375,
+              "y": 18,
+              "width": 12.453125,
+              "height": 16
+            },
+            {
+              "x": 275.9375,
+              "y": 18,
+              "width": 23.359375,
+              "height": 16
+            },
+            {
+              "x": 299.296875,
+              "y": 18,
+              "width": 74.703125,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "SPAN",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 1764,
+            "paintedCount": 663,
+            "paintedMinimum": 12.682401976283487,
+            "paintedMinimumBackground": [
+              11,
+              17,
+              32
+            ],
+            "minimum": 12.682401976283487,
+            "maximum": 12.682401976283487,
+            "minimumBackground": [
+              11,
+              17,
+              32
+            ],
+            "maximumBackground": [
+              11,
+              17,
+              32
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "button": {
+        "inputType": "password",
+        "pressed": "false",
+        "label": "Show example secret",
+        "containingBlock": "ui-auth-password",
+        "overlapsHeader": false
+      },
+      "backgroundCapture": {
+        "file": "phone-dark-button-mounted-background.png",
+        "sha256": "7844e0cbd801857ee3c3e61fd0ebecda940b205199f6f9c2e9c2274c1b004485",
+        "width": 390,
+        "height": 1002
+      }
+    },
+    {
+      "variant": "phone-dark",
+      "fixture": "button",
+      "state": "reveal",
+      "url": "http://127.0.0.1:4174/?fixture=button&theme=dark&viewport=phone",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".gallery-specimen-head > span",
+          "index": 0,
+          "id": "measure-galleryspecimenheadspan-0",
+          "text": "dark · 390 px viewport",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 400,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 236.25,
+              "y": 18,
+              "width": 27.234375,
+              "height": 16
+            },
+            {
+              "x": 263.484375,
+              "y": 18,
+              "width": 12.453125,
+              "height": 16
+            },
+            {
+              "x": 275.9375,
+              "y": 18,
+              "width": 23.359375,
+              "height": 16
+            },
+            {
+              "x": 299.296875,
+              "y": 18,
+              "width": 74.703125,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "SPAN",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 1764,
+            "paintedCount": 663,
+            "paintedMinimum": 12.682401976283487,
+            "paintedMinimumBackground": [
+              11,
+              17,
+              32
+            ],
+            "minimum": 12.682401976283487,
+            "maximum": 12.682401976283487,
+            "minimumBackground": [
+              11,
+              17,
+              32
+            ],
+            "maximumBackground": [
+              11,
+              17,
+              32
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "button": {
+        "inputType": "text",
+        "pressed": "true",
+        "label": "Hide example secret",
+        "containingBlock": "ui-auth-password",
+        "overlapsHeader": false
+      },
+      "backgroundCapture": {
+        "file": "phone-dark-button-reveal-background.png",
+        "sha256": "c04ea0f591fb0c881deb0a83089f583b8ecb2041f62e06ab3f08c1b096a7201c",
+        "width": 390,
+        "height": 1002
+      }
+    },
+    {
+      "variant": "phone-dark",
+      "fixture": "data-toolbar",
+      "state": "mounted",
+      "url": "http://127.0.0.1:4174/?fixture=data-toolbar&theme=dark&viewport=phone",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".ui-toolbar-count",
+          "index": 0,
+          "id": "measure-uitoolbarcount-0",
+          "text": "1",
+          "visible": true,
+          "foreground": "rgb(255, 255, 255)",
+          "foregroundRGBA": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 600,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 89.046875,
+              "y": 239.609375,
+              "width": 6.6875,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "SPAN",
+              "className": "ui-toolbar-count",
+              "color": "rgb(11, 112, 94)",
+              "image": "none",
+              "position": "absolute"
+            },
+            {
+              "tag": "SUMMARY",
+              "className": "ui-toolbar-button ui-toolbar-icon",
+              "color": "rgb(13, 59, 51)",
+              "image": "none",
+              "position": "relative"
+            },
+            {
+              "tag": "DIV",
+              "className": "ui-toolbar",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "SPAN",
+            "className": "ui-toolbar-count",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 33,
+            "paintedCount": 27,
+            "paintedMinimum": 6.011115264860201,
+            "paintedMinimumBackground": [
+              11,
+              112,
+              94
+            ],
+            "minimum": 6.011115264860201,
+            "maximum": 6.011115264860201,
+            "minimumBackground": [
+              11,
+              112,
+              94
+            ],
+            "maximumBackground": [
+              11,
+              112,
+              94
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "backgroundCapture": {
+        "file": "phone-dark-data-toolbar-mounted-background.png",
+        "sha256": "d4d32d115af8f76a18019fad18d8f4d7ca2861e38100ab9d3a4901f855cfcae7",
+        "width": 390,
+        "height": 1155
+      }
+    },
+    {
+      "variant": "phone-dark",
+      "fixture": "pagination",
+      "state": "mounted",
+      "url": "http://127.0.0.1:4174/?fixture=pagination&theme=dark&viewport=phone",
+      "violations": [],
+      "incomplete": [],
+      "items": [
+        {
+          "selector": ".ui-pager-link[aria-current=\"page\"]",
+          "index": 0,
+          "id": "measure-uipagerlinkariacurrentpage-0",
+          "text": "3",
+          "visible": false,
+          "foreground": "rgb(255, 255, 255)",
+          "foregroundRGBA": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [],
+          "ancestors": [
+            {
+              "tag": "BUTTON",
+              "className": "ui-pager-link",
+              "color": "rgb(11, 112, 94)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "MAIN",
+            "className": "gallery-specimen",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          }
+        }
+      ],
+      "backgroundCapture": {
+        "file": "phone-dark-pagination-mounted-background.png",
+        "sha256": "dce06e02cfc4942fa845b635e9c353a08be186cff20423c78aaea116e2cdeac4",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "variant": "phone-dark",
+      "fixture": "command-palette",
+      "state": "record-results",
+      "url": "http://127.0.0.1:4174/?fixture=command-palette&theme=dark&viewport=phone",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↑</kbd>",
+              "target": [
+                "kbd:nth-child(1)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↓</kbd>",
+              "target": [
+                "kbd:nth-child(2)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 0,
+          "id": "measure-uiwspalettekbd-0",
+          "text": "Esc",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 326.796875,
+              "y": 124.671875,
+              "width": 20.015625,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 187,
+            "paintedCount": 73,
+            "paintedMinimum": 11.948333368856327,
+            "paintedMinimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "minimum": 11.948333368856327,
+            "maximum": 11.948333368856327,
+            "minimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "maximumBackground": [
+              17,
+              24,
+              39
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 1,
+          "id": "measure-uiwspalettekbd-1",
+          "text": "↑",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 43.390625,
+              "y": 308.765625,
+              "width": 6,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 33,
+            "paintedCount": 11,
+            "paintedMinimum": 11.948333368856327,
+            "paintedMinimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "minimum": 11.948333368856327,
+            "maximum": 11.948333368856327,
+            "minimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "maximumBackground": [
+              17,
+              24,
+              39
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 2,
+          "id": "measure-uiwspalettekbd-2",
+          "text": "↓",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 60.1875,
+              "y": 308.765625,
+              "width": 6,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 33,
+            "paintedCount": 12,
+            "paintedMinimum": 11.948333368856327,
+            "paintedMinimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "minimum": 11.948333368856327,
+            "maximum": 11.948333368856327,
+            "minimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "maximumBackground": [
+              17,
+              24,
+              39
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 3,
+          "id": "measure-uiwspalettekbd-3",
+          "text": "Enter",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 138.21875,
+              "y": 308.765625,
+              "width": 28.6875,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 275,
+            "paintedCount": 119,
+            "paintedMinimum": 11.948333368856327,
+            "paintedMinimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "minimum": 11.948333368856327,
+            "maximum": 11.948333368856327,
+            "minimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "maximumBackground": [
+              17,
+              24,
+              39
+            ],
+            "threshold": 4.5
+          }
+        },
+        {
+          "selector": ".ui-ws-palette kbd",
+          "index": 4,
+          "id": "measure-uiwspalettekbd-4",
+          "text": "Esc",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 12,
+          "fontWeight": 500,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 235.859375,
+              "y": 308.765625,
+              "width": 20.015625,
+              "height": 14
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "KBD",
+              "className": "",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "P",
+              "className": "ui-ws-palette-hint",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "KBD",
+            "className": "",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 187,
+            "paintedCount": 73,
+            "paintedMinimum": 11.948333368856327,
+            "paintedMinimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "minimum": 11.948333368856327,
+            "maximum": 11.948333368856327,
+            "minimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "maximumBackground": [
+              17,
+              24,
+              39
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "palette": {
+        "query": "Nora",
+        "expanded": "true",
+        "listboxes": [
+          {
+            "id": "palette-record-results",
+            "options": 2
+          }
+        ],
+        "controls": "palette-record-results",
+        "active": "palette-option-0",
+        "apps": 0,
+        "records": 2,
+        "status": ""
+      },
+      "backgroundCapture": {
+        "file": "phone-dark-command-palette-record-results-background.png",
+        "sha256": "32b3207c25ef21934c059b591fe777c2ce7d651f1f888f6fe686ce9c77aa69a6",
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "variant": "phone-dark",
+      "fixture": "command-palette",
+      "state": "empty-results",
+      "url": "http://127.0.0.1:4174/?fixture=command-palette&theme=dark&viewport=phone",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↑</kbd>",
+              "target": [
+                "kbd:nth-child(1)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<kbd>↓</kbd>",
+              "target": [
+                "kbd:nth-child(2)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "selector": ".ui-ws-palette-empty",
+          "index": 0,
+          "id": "measure-uiwspaletteempty-0",
+          "text": "No apps match your search.",
+          "visible": true,
+          "foreground": "rgb(203, 213, 225)",
+          "foregroundRGBA": [
+            203,
+            213,
+            225,
+            255
+          ],
+          "fontSize": 14,
+          "fontWeight": 400,
+          "opacity": 1,
+          "textRects": [
+            {
+              "x": 107.453125,
+              "y": 190.265625,
+              "width": 175.09375,
+              "height": 16
+            }
+          ],
+          "ancestors": [
+            {
+              "tag": "DIALOG",
+              "className": "ui-ws-palette",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "fixed"
+            },
+            {
+              "tag": "SECTION",
+              "className": "ui-panel",
+              "color": "rgb(17, 24, 39)",
+              "image": "none",
+              "position": "static"
+            },
+            {
+              "tag": "BODY",
+              "className": "ui-foundation",
+              "color": "rgb(11, 17, 32)",
+              "image": "none",
+              "position": "static"
+            }
+          ],
+          "pseudoBefore": {
+            "background": "none",
+            "color": "rgba(0, 0, 0, 0)"
+          },
+          "centerHit": {
+            "tag": "P",
+            "className": "ui-ws-palette-empty",
+            "sameOrRelated": true
+          },
+          "tokens": {
+            "--ui-ink": "#f1f5f9",
+            "--ui-muted": "#cbd5e1",
+            "--ui-canvas": "#0b1120",
+            "--ui-home-wash-1": "rgb(0 0 0 / 0)",
+            "--ui-home-wash-2": "rgb(0 0 0 / 0)",
+            "--ui-brand-panel": "#162038",
+            "--ui-brand-panel-deep": "#0b1226",
+            "--ui-brand-panel-ink": "#f1f5f9",
+            "--ui-brand-panel-muted": "#a3b0c2",
+            "--ui-brand-panel-highlight": "#6ee3c5",
+            "--ui-palette-primary-600": "#0b8c74",
+            "--ui-palette-primary-800": "#0d594c",
+            "--ui-palette-secondary-100": "#d1faee"
+          },
+          "measurement": {
+            "count": 2236,
+            "paintedCount": 874,
+            "paintedMinimum": 11.948333368856327,
+            "paintedMinimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "minimum": 11.948333368856327,
+            "maximum": 11.948333368856327,
+            "minimumBackground": [
+              17,
+              24,
+              39
+            ],
+            "maximumBackground": [
+              17,
+              24,
+              39
+            ],
+            "threshold": 4.5
+          }
+        }
+      ],
+      "palette": {
+        "query": "unmatched",
+        "expanded": "false",
+        "listboxes": [],
+        "controls": null,
+        "active": null,
+        "apps": 0,
+        "records": 0,
+        "noResults": "No apps match your search.",
+        "status": ""
+      },
+      "backgroundCapture": {
+        "file": "phone-dark-command-palette-empty-results-background.png",
+        "sha256": "fa0135ee3302aa7f27276789c21c862b0533eead401a93d4e5d137daa19e2abb",
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "relationships": [],
+  "errors": []
+}

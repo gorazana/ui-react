@@ -1,0 +1,41 @@
+{
+  "get": {
+    "/api/inbox": { "data": [
+      { "id": "message-1", "title": "Your team invitation is ready", "sender": "Northwind Studio", "created_at": "Today", "open_url": "/inbox/message-1", "read": false },
+      { "id": "message-2", "title": "Weekly workspace summary", "sender": "Workspace updates", "created_at": "Yesterday", "open_url": "/inbox/message-2", "read": true }
+    ] },
+    "/api/search": { "groups": [{
+      "kind": "directory.people", "label": "People", "icon": "members", "total": 2, "unavailable": false,
+      "results": [
+        { "id": "nora", "kind": "directory.people", "title": "Nora Patel", "snippet": "Operations", "url": "/directory/nora" },
+        { "id": "ravi", "kind": "directory.people", "title": "Ravi Chen", "snippet": "Design", "url": "/directory/ravi" }
+      ]
+    }] },
+    "/api/help/checklist": {
+      "audience": "member", "articles": ["gallery.start"],
+      "tasks": [
+        { "key": "gallery.profile", "title": "Review your profile", "body": "Your name and regional preferences are ready.", "href": "/account", "guide": "", "order": 1, "done": true, "error": "" },
+        { "key": "gallery.workspace", "title": "Explore your workspace", "body": "Find the shared tools and a helpful keyboard shortcut.", "href": "/", "guide": "gallery.start", "order": 2, "done": false, "error": "" }
+      ],
+      "guides": [{ "key": "gallery.start", "title": "Explore the workspace", "steps": [{ "key": "welcome", "path": "/", "title": "Name your workspace", "body": "This kit-owned coach keeps the real control reachable. Use Next to finish.", "placement": "bottom", "advance": "next" }] }],
+      "progress": []
+    },
+    "/api/help/guides/gallery.start": {
+      "key": "gallery.start", "title": "Explore the workspace",
+      "steps": [{ "key": "welcome", "path": "/", "title": "Name your workspace", "body": "This kit-owned coach keeps the real control reachable. Use Next to finish.", "placement": "bottom", "advance": "next" }]
+    },
+    "/api/help/articles/gallery.start": {
+      "key": "gallery.start", "title": "Getting started", "summary": "A short introduction to your shared workspace.", "feedback": null,
+      "html": "<h1 id=\"getting-started\">Getting started</h1><p>Open the <strong>directory</strong> to find people and teams.</p><h2 id=\"shortcuts\">Keyboard shortcuts</h2><p>Press <code>Control K</code> to search applications and records.</p>",
+      "toc": [{ "id": "getting-started", "text": "Getting started", "level": 1 }, { "id": "shortcuts", "text": "Keyboard shortcuts", "level": 2 }],
+      "guides": [{ "key": "gallery.start", "title": "Explore the workspace", "steps": [{ "key": "welcome", "path": "/", "title": "Name your workspace", "body": "Choose a name your team recognizes.", "placement": "bottom", "advance": "next" }] }]
+    },
+    "/api/help/search": { "results": [{ "key": "gallery.start", "title": "Getting started", "summary": "Find people, teams, and workspace shortcuts.", "href": "/help/gallery.start" }] }
+  },
+  "postExamples": {
+    "/api/help/progress": {
+      "success": { "status": 200, "body": { "progress": { "kind": "article", "key": "gallery.start", "state": "read", "step": "", "feedback": true, "updatedAt": "2026-11-30T00:00:00Z" } } },
+      "failure": { "whenKey": "gallery.fail", "status": 503, "body": { "error": "Synthetic gallery failure; retry remains available." } }
+    }
+  }
+}

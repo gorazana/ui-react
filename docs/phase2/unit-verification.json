@@ -1,0 +1,10 @@
+{
+  "result": "pass",
+  "command": "npm test",
+  "testFiles": 97,
+  "tests": 735,
+  "failed": 0,
+  "framework": "Vitest 3.2.7",
+  "duration": "36.26s (transform 2.66s, setup 6.86s, collect 16.62s, tests 26.61s, environment 74.64s, prepare 5.21s)",
+  "source": "final Phase 2 kit source; published commit checks provide exact remote identity"
+}

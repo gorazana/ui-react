@@ -1,0 +1,873 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "repository": "gorazana/core",
+    "commit": "784c7511e1cb3638c576a001c7e727b19a134fb8",
+    "tree": "5eeba31330f2cd51c8e42290376d0d84d358f976"
+  },
+  "derivation": "Independently reconciled from the read-only Core source file/export snapshot taken before kit extraction; not generated from the gallery coverage ledger.",
+  "counts": {
+    "files": 211,
+    "renderingExports": 106,
+    "aliases": 1,
+    "namedExports": 107
+  },
+  "exports": [
+    {
+      "name": "AccountMenu",
+      "source": "resources/js/layouts/shell/AccountMenu.tsx",
+      "line": 31,
+      "kind": "rendering"
+    },
+    {
+      "name": "AppLink",
+      "source": "resources/js/components/AppLink/AppLink.tsx",
+      "line": 23,
+      "kind": "rendering"
+    },
+    {
+      "name": "AuthFeedback",
+      "source": "resources/js/components/Callout/Callout.tsx",
+      "line": 124,
+      "kind": "rendering"
+    },
+    {
+      "name": "Avatar",
+      "source": "resources/js/components/Avatar/Avatar.tsx",
+      "line": 15,
+      "kind": "rendering"
+    },
+    {
+      "name": "Badge",
+      "source": "resources/js/components/Badge/Badge.tsx",
+      "line": 7,
+      "kind": "rendering"
+    },
+    {
+      "name": "Breadcrumbs",
+      "source": "resources/js/components/Breadcrumbs/Breadcrumbs.tsx",
+      "line": 10,
+      "kind": "rendering"
+    },
+    {
+      "name": "BulkActionMenu",
+      "source": "resources/js/components/BulkBar/BulkBar.tsx",
+      "line": 121,
+      "kind": "rendering"
+    },
+    {
+      "name": "BulkBar",
+      "source": "resources/js/components/BulkBar/BulkBar.tsx",
+      "line": 24,
+      "kind": "rendering"
+    },
+    {
+      "name": "Button",
+      "source": "resources/js/components/Button/Button.tsx",
+      "line": 38,
+      "kind": "rendering"
+    },
+    {
+      "name": "Callout",
+      "source": "resources/js/components/Callout/Callout.tsx",
+      "line": 64,
+      "kind": "rendering"
+    },
+    {
+      "name": "Checkbox",
+      "source": "resources/js/components/Checkbox/Checkbox.tsx",
+      "line": 15,
+      "kind": "rendering"
+    },
+    {
+      "name": "ChecklistCard",
+      "source": "resources/js/components/Help/ChecklistCard.tsx",
+      "line": 18,
+      "kind": "rendering"
+    },
+    {
+      "name": "ChoiceInput",
+      "source": "resources/js/components/ChoiceInput/ChoiceInput.tsx",
+      "line": 5,
+      "kind": "rendering"
+    },
+    {
+      "name": "CoachMark",
+      "source": "resources/js/components/Help/CoachMark.tsx",
+      "line": 42,
+      "kind": "rendering"
+    },
+    {
+      "name": "CommandPalette",
+      "source": "resources/js/layouts/shell/CommandPalette.tsx",
+      "line": 26,
+      "kind": "rendering"
+    },
+    {
+      "name": "ConfirmDialog",
+      "source": "resources/js/components/ConfirmDialog/ConfirmDialog.tsx",
+      "line": 43,
+      "kind": "rendering"
+    },
+    {
+      "name": "ConfirmProvider",
+      "source": "resources/js/components/ConfirmDialog/ConfirmDialog.tsx",
+      "line": 137,
+      "kind": "rendering"
+    },
+    {
+      "name": "DataHead",
+      "source": "resources/js/components/DataHead/DataHead.tsx",
+      "line": 37,
+      "kind": "rendering"
+    },
+    {
+      "name": "DataTable",
+      "source": "resources/js/components/DataTable/DataTable.tsx",
+      "line": 63,
+      "kind": "rendering"
+    },
+    {
+      "name": "DataToolbar",
+      "source": "resources/js/components/DataToolbar/DataToolbar.tsx",
+      "line": 53,
+      "kind": "rendering"
+    },
+    {
+      "name": "DateTimeField",
+      "source": "resources/js/components/DateTimeField/DateTimeField.tsx",
+      "line": 13,
+      "kind": "rendering"
+    },
+    {
+      "name": "DescriptionList",
+      "source": "resources/js/components/DescriptionList/DescriptionList.tsx",
+      "line": 17,
+      "kind": "rendering"
+    },
+    {
+      "name": "Dock",
+      "source": "resources/js/layouts/shell/Dock.tsx",
+      "line": 20,
+      "kind": "rendering"
+    },
+    {
+      "name": "Drawer",
+      "source": "resources/js/components/Drawer/Drawer.tsx",
+      "line": 34,
+      "kind": "rendering"
+    },
+    {
+      "name": "DrawerActions",
+      "source": "resources/js/components/Drawer/DrawerSection.tsx",
+      "line": 18,
+      "kind": "rendering"
+    },
+    {
+      "name": "DrawerFieldset",
+      "source": "resources/js/components/Drawer/DrawerSection.tsx",
+      "line": 23,
+      "kind": "rendering"
+    },
+    {
+      "name": "DrawerSection",
+      "source": "resources/js/components/Drawer/DrawerSection.tsx",
+      "line": 5,
+      "kind": "rendering"
+    },
+    {
+      "name": "DrawerSectionHeader",
+      "source": "resources/js/components/Drawer/DrawerSection.tsx",
+      "line": 8,
+      "kind": "rendering"
+    },
+    {
+      "name": "EditableDataTable",
+      "source": "resources/js/components/DataTable/EditableDataTable.tsx",
+      "line": 39,
+      "kind": "rendering"
+    },
+    {
+      "name": "EmptyState",
+      "source": "resources/js/components/EmptyState/EmptyState.tsx",
+      "line": 23,
+      "kind": "rendering"
+    },
+    {
+      "name": "Field",
+      "source": "resources/js/components/Field/Field.tsx",
+      "line": 22,
+      "kind": "rendering"
+    },
+    {
+      "name": "FieldEditor",
+      "source": "resources/js/components/CustomFields/FieldEditor.tsx",
+      "line": 71,
+      "kind": "rendering"
+    },
+    {
+      "name": "FileInput",
+      "source": "resources/js/components/FileInput/FileInput.tsx",
+      "line": 27,
+      "kind": "rendering"
+    },
+    {
+      "name": "FilterChips",
+      "source": "resources/js/components/DataToolbar/FilterChips.tsx",
+      "line": 15,
+      "kind": "rendering"
+    },
+    {
+      "name": "FilterMenu",
+      "source": "resources/js/components/DataToolbar/FilterMenu.tsx",
+      "line": 7,
+      "kind": "rendering"
+    },
+    {
+      "name": "FormActions",
+      "source": "resources/js/components/FormLayout/FormLayout.tsx",
+      "line": 13,
+      "kind": "rendering"
+    },
+    {
+      "name": "FormFeedback",
+      "source": "resources/js/components/Callout/Callout.tsx",
+      "line": 110,
+      "kind": "rendering"
+    },
+    {
+      "name": "FormRenderer",
+      "source": "resources/js/components/CustomFields/FormRenderer.tsx",
+      "line": 50,
+      "kind": "rendering"
+    },
+    {
+      "name": "FormRow",
+      "source": "resources/js/components/FormLayout/FormLayout.tsx",
+      "line": 9,
+      "kind": "rendering"
+    },
+    {
+      "name": "FormStack",
+      "source": "resources/js/components/FormLayout/FormLayout.tsx",
+      "line": 4,
+      "kind": "rendering"
+    },
+    {
+      "name": "Glyph",
+      "source": "resources/js/components/Glyph/Glyph.tsx",
+      "line": 6,
+      "kind": "rendering"
+    },
+    {
+      "name": "HelpArticleContent",
+      "source": "resources/js/components/Help/HelpArticleContent.tsx",
+      "line": 15,
+      "kind": "rendering"
+    },
+    {
+      "name": "HelpFeedback",
+      "source": "resources/js/components/Help/HelpFeedback.tsx",
+      "line": 7,
+      "kind": "rendering"
+    },
+    {
+      "name": "HelpLink",
+      "source": "resources/js/components/Help/HelpLink.tsx",
+      "line": 17,
+      "kind": "rendering"
+    },
+    {
+      "name": "HelpPanel",
+      "source": "resources/js/components/Help/HelpPanel.tsx",
+      "line": 19,
+      "kind": "rendering"
+    },
+    {
+      "name": "HelpProgressError",
+      "source": "resources/js/components/Help/ChecklistCard.tsx",
+      "line": 11,
+      "kind": "rendering"
+    },
+    {
+      "name": "HelpProvider",
+      "source": "resources/js/components/Help/HelpProvider.tsx",
+      "line": 97,
+      "kind": "rendering"
+    },
+    {
+      "name": "HelpSearch",
+      "source": "resources/js/components/Help/HelpSearch.tsx",
+      "line": 15,
+      "kind": "rendering"
+    },
+    {
+      "name": "HelpTip",
+      "source": "resources/js/components/HelpTip/HelpTip.tsx",
+      "line": 31,
+      "kind": "rendering"
+    },
+    {
+      "name": "HelpUnavailable",
+      "source": "resources/js/components/Help/ChecklistCard.tsx",
+      "line": 15,
+      "kind": "rendering"
+    },
+    {
+      "name": "HierarchyCard",
+      "source": "resources/js/components/HierarchyChart/HierarchyChart.tsx",
+      "line": 16,
+      "kind": "rendering"
+    },
+    {
+      "name": "HierarchyChart",
+      "source": "resources/js/components/HierarchyChart/HierarchyChart.tsx",
+      "line": 46,
+      "kind": "rendering"
+    },
+    {
+      "name": "InboxBell",
+      "source": "resources/js/layouts/InboxBell.tsx",
+      "line": 37,
+      "kind": "rendering"
+    },
+    {
+      "name": "InlineFeedback",
+      "source": "resources/js/components/Callout/Callout.tsx",
+      "line": 115,
+      "kind": "rendering"
+    },
+    {
+      "name": "LanguageSwitch",
+      "source": "resources/js/components/LanguageSwitch/LanguageSwitch.tsx",
+      "line": 16,
+      "kind": "rendering"
+    },
+    {
+      "name": "ManagedChoice",
+      "source": "resources/js/components/SearchPicker/SearchPicker.tsx",
+      "line": 428,
+      "kind": "rendering"
+    },
+    {
+      "name": "Modal",
+      "source": "resources/js/components/Modal/index.tsx",
+      "line": 20,
+      "kind": "rendering"
+    },
+    {
+      "name": "NavCount",
+      "source": "resources/js/layouts/shell/NavCount.tsx",
+      "line": 7,
+      "kind": "rendering"
+    },
+    {
+      "name": "OneTimeSecret",
+      "source": "resources/js/components/OneTimeSecret/OneTimeSecret.tsx",
+      "line": 24,
+      "kind": "rendering"
+    },
+    {
+      "name": "OptionMenu",
+      "source": "resources/js/components/DataToolbar/OptionMenu.tsx",
+      "line": 29,
+      "kind": "rendering"
+    },
+    {
+      "name": "PageHeader",
+      "source": "resources/js/components/PageHeader/index.ts",
+      "line": 1,
+      "kind": "alias",
+      "aliasOf": "DataHead"
+    },
+    {
+      "name": "Pagination",
+      "source": "resources/js/components/Pagination/Pagination.tsx",
+      "line": 107,
+      "kind": "rendering"
+    },
+    {
+      "name": "Panel",
+      "source": "resources/js/components/Panel/Panel.tsx",
+      "line": 12,
+      "kind": "rendering"
+    },
+    {
+      "name": "PanelForm",
+      "source": "resources/js/components/Panel/Panel.tsx",
+      "line": 41,
+      "kind": "rendering"
+    },
+    {
+      "name": "PanelHeader",
+      "source": "resources/js/components/Panel/Panel.tsx",
+      "line": 27,
+      "kind": "rendering"
+    },
+    {
+      "name": "PanelText",
+      "source": "resources/js/components/Panel/Panel.tsx",
+      "line": 36,
+      "kind": "rendering"
+    },
+    {
+      "name": "PasswordField",
+      "source": "resources/js/components/Field/PasswordField.tsx",
+      "line": 14,
+      "kind": "rendering"
+    },
+    {
+      "name": "PinnedList",
+      "source": "resources/js/layouts/shell/PinnedList.tsx",
+      "line": 18,
+      "kind": "rendering"
+    },
+    {
+      "name": "PreviewWorkspace",
+      "source": "resources/js/components/PreviewWorkspace/PreviewWorkspace.tsx",
+      "line": 5,
+      "kind": "rendering"
+    },
+    {
+      "name": "PrimaryNav",
+      "source": "resources/js/layouts/shell/Sidebar.tsx",
+      "line": 34,
+      "kind": "rendering"
+    },
+    {
+      "name": "Progress",
+      "source": "resources/js/components/Progress/Progress.tsx",
+      "line": 2,
+      "kind": "rendering"
+    },
+    {
+      "name": "PublicLayout",
+      "source": "resources/js/layouts/PublicLayout.tsx",
+      "line": 15,
+      "kind": "rendering"
+    },
+    {
+      "name": "RecordCellTitle",
+      "source": "resources/js/components/RecordCell/RecordCell.tsx",
+      "line": 4,
+      "kind": "rendering"
+    },
+    {
+      "name": "RecordList",
+      "source": "resources/js/components/RecordList/RecordList.tsx",
+      "line": 15,
+      "kind": "rendering"
+    },
+    {
+      "name": "RecordListItem",
+      "source": "resources/js/components/RecordList/RecordList.tsx",
+      "line": 27,
+      "kind": "rendering"
+    },
+    {
+      "name": "RecordMeta",
+      "source": "resources/js/components/RecordCell/RecordCell.tsx",
+      "line": 7,
+      "kind": "rendering"
+    },
+    {
+      "name": "RecordPanel",
+      "source": "resources/js/components/Panel/Panel.tsx",
+      "line": 46,
+      "kind": "rendering"
+    },
+    {
+      "name": "RecordPicker",
+      "source": "resources/js/components/SearchPicker/SearchPicker.tsx",
+      "line": 419,
+      "kind": "rendering"
+    },
+    {
+      "name": "RegionalFields",
+      "source": "resources/js/components/RegionalFields/RegionalFields.tsx",
+      "line": 32,
+      "kind": "rendering"
+    },
+    {
+      "name": "RegisterChips",
+      "source": "resources/js/components/DataToolbar/RegisterFilters.tsx",
+      "line": 55,
+      "kind": "rendering"
+    },
+    {
+      "name": "RegisterFilters",
+      "source": "resources/js/components/DataToolbar/RegisterFilters.tsx",
+      "line": 30,
+      "kind": "rendering"
+    },
+    {
+      "name": "RowMenu",
+      "source": "resources/js/components/RowMenu/RowMenu.tsx",
+      "line": 41,
+      "kind": "rendering"
+    },
+    {
+      "name": "SearchField",
+      "source": "resources/js/components/SearchField/SearchField.tsx",
+      "line": 68,
+      "kind": "rendering"
+    },
+    {
+      "name": "SearchPicker",
+      "source": "resources/js/components/SearchPicker/SearchPicker.tsx",
+      "line": 80,
+      "kind": "rendering"
+    },
+    {
+      "name": "Select",
+      "source": "resources/js/components/Select/Select.tsx",
+      "line": 24,
+      "kind": "rendering"
+    },
+    {
+      "name": "Sidebar",
+      "source": "resources/js/layouts/shell/Sidebar.tsx",
+      "line": 109,
+      "kind": "rendering"
+    },
+    {
+      "name": "Skeleton",
+      "source": "resources/js/components/Skeleton/Skeleton.tsx",
+      "line": 10,
+      "kind": "rendering"
+    },
+    {
+      "name": "Stat",
+      "source": "resources/js/components/Stat/Stat.tsx",
+      "line": 14,
+      "kind": "rendering"
+    },
+    {
+      "name": "StatGroup",
+      "source": "resources/js/components/Stat/Stat.tsx",
+      "line": 56,
+      "kind": "rendering"
+    },
+    {
+      "name": "StaticDataTable",
+      "source": "resources/js/components/DataTable/StaticDataTable.tsx",
+      "line": 37,
+      "kind": "rendering"
+    },
+    {
+      "name": "Status",
+      "source": "resources/js/components/Status/Status.tsx",
+      "line": 10,
+      "kind": "rendering"
+    },
+    {
+      "name": "Stepper",
+      "source": "resources/js/components/Stepper/Stepper.tsx",
+      "line": 13,
+      "kind": "rendering"
+    },
+    {
+      "name": "SupportBanner",
+      "source": "resources/js/layouts/SupportBanner.tsx",
+      "line": 19,
+      "kind": "rendering"
+    },
+    {
+      "name": "SwitchRow",
+      "source": "resources/js/components/ChoiceInput/ChoiceInput.tsx",
+      "line": 17,
+      "kind": "rendering"
+    },
+    {
+      "name": "Tabs",
+      "source": "resources/js/components/Tabs/Tabs.tsx",
+      "line": 17,
+      "kind": "rendering"
+    },
+    {
+      "name": "TenantSwitcher",
+      "source": "resources/js/layouts/shell/TenantSwitcher.tsx",
+      "line": 15,
+      "kind": "rendering"
+    },
+    {
+      "name": "Textarea",
+      "source": "resources/js/components/Textarea/Textarea.tsx",
+      "line": 20,
+      "kind": "rendering"
+    },
+    {
+      "name": "Toaster",
+      "source": "resources/js/components/Toaster/Toaster.tsx",
+      "line": 220,
+      "kind": "rendering"
+    },
+    {
+      "name": "ToolbarForm",
+      "source": "resources/js/components/DataToolbar/ToolbarGroup.tsx",
+      "line": 8,
+      "kind": "rendering"
+    },
+    {
+      "name": "ToolbarGroup",
+      "source": "resources/js/components/DataToolbar/ToolbarGroup.tsx",
+      "line": 4,
+      "kind": "rendering"
+    },
+    {
+      "name": "ToolbarSummary",
+      "source": "resources/js/components/DataToolbar/ToolbarGroup.tsx",
+      "line": 11,
+      "kind": "rendering"
+    },
+    {
+      "name": "TopBar",
+      "source": "resources/js/layouts/shell/TopBar.tsx",
+      "line": 30,
+      "kind": "rendering"
+    },
+    {
+      "name": "WelcomeChip",
+      "source": "resources/js/components/Help/WelcomeDialog.tsx",
+      "line": 85,
+      "kind": "rendering"
+    },
+    {
+      "name": "WelcomeDialog",
+      "source": "resources/js/components/Help/WelcomeDialog.tsx",
+      "line": 18,
+      "kind": "rendering"
+    },
+    {
+      "name": "Wizard",
+      "source": "resources/js/components/Wizard/index.tsx",
+      "line": 21,
+      "kind": "rendering"
+    },
+    {
+      "name": "WorkspaceLayout",
+      "source": "resources/js/layouts/WorkspaceLayout.tsx",
+      "line": 31,
+      "kind": "rendering"
+    },
+    {
+      "name": "WorkspaceLoading",
+      "source": "resources/js/layouts/shell/WorkspaceLoading.tsx",
+      "line": 5,
+      "kind": "rendering"
+    }
+  ],
+  "files": [
+    "resources/js/components/AppLink/AppLink.test.tsx",
+    "resources/js/components/AppLink/AppLink.tsx",
+    "resources/js/components/AppLink/index.ts",
+    "resources/js/components/Avatar/Avatar.css",
+    "resources/js/components/Avatar/Avatar.test.tsx",
+    "resources/js/components/Avatar/Avatar.tsx",
+    "resources/js/components/Avatar/index.ts",
+    "resources/js/components/Badge/Badge.test.tsx",
+    "resources/js/components/Badge/Badge.tsx",
+    "resources/js/components/Badge/index.ts",
+    "resources/js/components/Breadcrumbs/Breadcrumbs.test.tsx",
+    "resources/js/components/Breadcrumbs/Breadcrumbs.tsx",
+    "resources/js/components/Breadcrumbs/index.ts",
+    "resources/js/components/BulkBar/BulkBar.test.tsx",
+    "resources/js/components/BulkBar/BulkBar.tsx",
+    "resources/js/components/BulkBar/index.ts",
+    "resources/js/components/Button/Button.test.tsx",
+    "resources/js/components/Button/Button.tsx",
+    "resources/js/components/Button/index.ts",
+    "resources/js/components/Callout/Callout.test.tsx",
+    "resources/js/components/Callout/Callout.tsx",
+    "resources/js/components/Callout/index.ts",
+    "resources/js/components/Checkbox/Checkbox.test.tsx",
+    "resources/js/components/Checkbox/Checkbox.tsx",
+    "resources/js/components/Checkbox/index.ts",
+    "resources/js/components/ChoiceInput/ChoiceInput.test.tsx",
+    "resources/js/components/ChoiceInput/ChoiceInput.tsx",
+    "resources/js/components/ChoiceInput/index.ts",
+    "resources/js/components/ConfirmDialog/ConfirmDialog.test.tsx",
+    "resources/js/components/ConfirmDialog/ConfirmDialog.tsx",
+    "resources/js/components/ConfirmDialog/index.ts",
+    "resources/js/components/CustomFields/CustomFields.test.tsx",
+    "resources/js/components/CustomFields/FieldEditor.tsx",
+    "resources/js/components/CustomFields/FormRenderer.tsx",
+    "resources/js/components/CustomFields/index.ts",
+    "resources/js/components/CustomFields/types.ts",
+    "resources/js/components/CustomFields/visibility.ts",
+    "resources/js/components/DataHead/DataHead.test.tsx",
+    "resources/js/components/DataHead/DataHead.tsx",
+    "resources/js/components/DataHead/index.ts",
+    "resources/js/components/DataHead/parent.ts",
+    "resources/js/components/DataTable/DataTable.test.tsx",
+    "resources/js/components/DataTable/DataTable.tsx",
+    "resources/js/components/DataTable/EditableDataTable.test.tsx",
+    "resources/js/components/DataTable/EditableDataTable.tsx",
+    "resources/js/components/DataTable/StaticDataTable.test.tsx",
+    "resources/js/components/DataTable/StaticDataTable.tsx",
+    "resources/js/components/DataTable/index.ts",
+    "resources/js/components/DataToolbar/DataToolbar.test.tsx",
+    "resources/js/components/DataToolbar/DataToolbar.tsx",
+    "resources/js/components/DataToolbar/FilterChips.tsx",
+    "resources/js/components/DataToolbar/FilterMenu.test.tsx",
+    "resources/js/components/DataToolbar/FilterMenu.tsx",
+    "resources/js/components/DataToolbar/OptionMenu.tsx",
+    "resources/js/components/DataToolbar/RegisterFilters.tsx",
+    "resources/js/components/DataToolbar/ToolbarGroup.tsx",
+    "resources/js/components/DataToolbar/index.ts",
+    "resources/js/components/DateTimeField/DateTimeField.tsx",
+    "resources/js/components/DateTimeField/index.ts",
+    "resources/js/components/DescriptionList/DescriptionList.test.tsx",
+    "resources/js/components/DescriptionList/DescriptionList.tsx",
+    "resources/js/components/DescriptionList/index.ts",
+    "resources/js/components/Drawer/Drawer.test.tsx",
+    "resources/js/components/Drawer/Drawer.tsx",
+    "resources/js/components/Drawer/DrawerSection.tsx",
+    "resources/js/components/Drawer/index.ts",
+    "resources/js/components/EmptyState/EmptyState.test.tsx",
+    "resources/js/components/EmptyState/EmptyState.tsx",
+    "resources/js/components/EmptyState/index.ts",
+    "resources/js/components/Field/Field.test.tsx",
+    "resources/js/components/Field/Field.tsx",
+    "resources/js/components/Field/PasswordField.tsx",
+    "resources/js/components/Field/index.ts",
+    "resources/js/components/FileInput/FileInput.test.tsx",
+    "resources/js/components/FileInput/FileInput.tsx",
+    "resources/js/components/FileInput/index.ts",
+    "resources/js/components/FormLayout/FormLayout.tsx",
+    "resources/js/components/FormLayout/index.ts",
+    "resources/js/components/Glyph/Glyph.test.tsx",
+    "resources/js/components/Glyph/Glyph.tsx",
+    "resources/js/components/Glyph/index.ts",
+    "resources/js/components/Help/ChecklistCard.tsx",
+    "resources/js/components/Help/CoachMark.test.tsx",
+    "resources/js/components/Help/CoachMark.tsx",
+    "resources/js/components/Help/Help.test.tsx",
+    "resources/js/components/Help/HelpArticleContent.test.tsx",
+    "resources/js/components/Help/HelpArticleContent.tsx",
+    "resources/js/components/Help/HelpContext.test.tsx",
+    "resources/js/components/Help/HelpFeedback.tsx",
+    "resources/js/components/Help/HelpLink.tsx",
+    "resources/js/components/Help/HelpPanel.tsx",
+    "resources/js/components/Help/HelpProvider.test.tsx",
+    "resources/js/components/Help/HelpProvider.tsx",
+    "resources/js/components/Help/HelpSearch.tsx",
+    "resources/js/components/Help/WelcomeDialog.test.tsx",
+    "resources/js/components/Help/WelcomeDialog.tsx",
+    "resources/js/components/Help/engine.test.ts",
+    "resources/js/components/Help/engine.ts",
+    "resources/js/components/Help/index.ts",
+    "resources/js/components/HelpTip/HelpTip.geometry.test.tsx",
+    "resources/js/components/HelpTip/HelpTip.test.tsx",
+    "resources/js/components/HelpTip/HelpTip.tsx",
+    "resources/js/components/HelpTip/index.ts",
+    "resources/js/components/HierarchyChart/HierarchyChart.css",
+    "resources/js/components/HierarchyChart/HierarchyChart.test.tsx",
+    "resources/js/components/HierarchyChart/HierarchyChart.tsx",
+    "resources/js/components/HierarchyChart/index.ts",
+    "resources/js/components/HierarchyChart/model.test.ts",
+    "resources/js/components/HierarchyChart/model.ts",
+    "resources/js/components/LanguageSwitch/LanguageSwitch.test.tsx",
+    "resources/js/components/LanguageSwitch/LanguageSwitch.tsx",
+    "resources/js/components/LanguageSwitch/index.ts",
+    "resources/js/components/Modal/Modal.test.tsx",
+    "resources/js/components/Modal/index.tsx",
+    "resources/js/components/Modal/modal.css",
+    "resources/js/components/OneTimeSecret/OneTimeSecret.test.tsx",
+    "resources/js/components/OneTimeSecret/OneTimeSecret.tsx",
+    "resources/js/components/OneTimeSecret/index.ts",
+    "resources/js/components/PageHeader/index.ts",
+    "resources/js/components/Pagination/Pagination.test.tsx",
+    "resources/js/components/Pagination/Pagination.tsx",
+    "resources/js/components/Pagination/index.ts",
+    "resources/js/components/Panel/Panel.test.tsx",
+    "resources/js/components/Panel/Panel.tsx",
+    "resources/js/components/Panel/index.ts",
+    "resources/js/components/PreviewWorkspace/PreviewWorkspace.tsx",
+    "resources/js/components/PreviewWorkspace/index.ts",
+    "resources/js/components/Progress/Progress.test.tsx",
+    "resources/js/components/Progress/Progress.tsx",
+    "resources/js/components/Progress/index.ts",
+    "resources/js/components/RecordCell/RecordCell.tsx",
+    "resources/js/components/RecordCell/index.ts",
+    "resources/js/components/RecordList/RecordList.test.tsx",
+    "resources/js/components/RecordList/RecordList.tsx",
+    "resources/js/components/RecordList/index.ts",
+    "resources/js/components/RegionalFields/RegionalFields.test.tsx",
+    "resources/js/components/RegionalFields/RegionalFields.tsx",
+    "resources/js/components/RegionalFields/index.ts",
+    "resources/js/components/RowMenu/RowMenu.test.tsx",
+    "resources/js/components/RowMenu/RowMenu.tsx",
+    "resources/js/components/RowMenu/index.ts",
+    "resources/js/components/SearchField/SearchField.test.tsx",
+    "resources/js/components/SearchField/SearchField.tsx",
+    "resources/js/components/SearchField/debounce.ts",
+    "resources/js/components/SearchField/index.ts",
+    "resources/js/components/SearchField/timing.ts",
+    "resources/js/components/SearchPicker/SearchPicker.test.tsx",
+    "resources/js/components/SearchPicker/SearchPicker.tsx",
+    "resources/js/components/SearchPicker/index.ts",
+    "resources/js/components/SearchPicker/sources.ts",
+    "resources/js/components/SearchPicker/useSearchRequest.ts",
+    "resources/js/components/Select/Select.test.tsx",
+    "resources/js/components/Select/Select.tsx",
+    "resources/js/components/Select/index.ts",
+    "resources/js/components/Skeleton/Skeleton.test.tsx",
+    "resources/js/components/Skeleton/Skeleton.tsx",
+    "resources/js/components/Skeleton/index.ts",
+    "resources/js/components/Stat/Stat.test.tsx",
+    "resources/js/components/Stat/Stat.tsx",
+    "resources/js/components/Stat/index.ts",
+    "resources/js/components/Status/Status.test.tsx",
+    "resources/js/components/Status/Status.tsx",
+    "resources/js/components/Status/index.ts",
+    "resources/js/components/Stepper/Stepper.test.tsx",
+    "resources/js/components/Stepper/Stepper.tsx",
+    "resources/js/components/Stepper/index.ts",
+    "resources/js/components/Tabs/Tabs.test.tsx",
+    "resources/js/components/Tabs/Tabs.tsx",
+    "resources/js/components/Tabs/index.ts",
+    "resources/js/components/Textarea/Textarea.test.tsx",
+    "resources/js/components/Textarea/Textarea.tsx",
+    "resources/js/components/Textarea/index.ts",
+    "resources/js/components/Toaster/Toaster.feedback.test.tsx",
+    "resources/js/components/Toaster/Toaster.notice.test.tsx",
+    "resources/js/components/Toaster/Toaster.test.tsx",
+    "resources/js/components/Toaster/Toaster.tsx",
+    "resources/js/components/Toaster/index.ts",
+    "resources/js/components/Wizard/Wizard.test.tsx",
+    "resources/js/components/Wizard/index.tsx",
+    "resources/js/components/Wizard/wizard.css",
+    "resources/js/components/index.ts",
+    "resources/js/layouts/InboxBell.tsx",
+    "resources/js/layouts/PublicLayout.test.tsx",
+    "resources/js/layouts/PublicLayout.tsx",
+    "resources/js/layouts/SupportBanner.test.tsx",
+    "resources/js/layouts/SupportBanner.tsx",
+    "resources/js/layouts/WorkspaceLayout.test.tsx",
+    "resources/js/layouts/WorkspaceLayout.tsx",
+    "resources/js/layouts/shell/AccountMenu.test.tsx",
+    "resources/js/layouts/shell/AccountMenu.tsx",
+    "resources/js/layouts/shell/CommandPalette.test.tsx",
+    "resources/js/layouts/shell/CommandPalette.tsx",
+    "resources/js/layouts/shell/Dock.test.tsx",
+    "resources/js/layouts/shell/Dock.tsx",
+    "resources/js/layouts/shell/NavCount.tsx",
+    "resources/js/layouts/shell/PinnedList.tsx",
+    "resources/js/layouts/shell/Sidebar.test.tsx",
+    "resources/js/layouts/shell/Sidebar.tsx",
+    "resources/js/layouts/shell/TenantSwitcher.test.tsx",
+    "resources/js/layouts/shell/TenantSwitcher.tsx",
+    "resources/js/layouts/shell/TopBar.test.tsx",
+    "resources/js/layouts/shell/TopBar.tsx",
+    "resources/js/layouts/shell/WorkspaceLoading.tsx",
+    "resources/js/layouts/shell/appFilter.ts",
+    "resources/js/layouts/shell/storage.ts",
+    "resources/js/layouts/shell/useDockPosition.test.ts",
+    "resources/js/layouts/shell/useDockPosition.ts",
+    "resources/js/layouts/shell/useNavigationBusy.test.ts",
+    "resources/js/layouts/shell/useNavigationBusy.ts",
+    "resources/js/layouts/shell/usePageCycle.test.ts",
+    "resources/js/layouts/shell/usePageCycle.ts"
+  ]
+}

@@ -1,0 +1,18 @@
+/* A marker in the first-party compiled stylesheet. Runtime numeric geometry
+ * updates this sheet through CSSOM; it never creates inline declarations. */
+.ui-kit-geometry-sentinel { --ui-kit-geometry-ready: 1; }
+
+/* Use owned custom properties so the resting recipe's `inset: auto` cannot
+ * override the measured top/left through selector specificity. */
+.ui-menu-panel[data-floating] {
+  top: var(--ui-menu-top);
+  left: var(--ui-menu-left);
+  max-block-size: var(--ui-menu-max-height);
+  overflow-y: auto;
+}
+.ui-menu-panel[data-floating][data-dialog-menu] { position: absolute; }
+
+table[data-columns-resized="true"] {
+  width: max(100%, var(--ui-table-measured-inline));
+  table-layout: fixed;
+}

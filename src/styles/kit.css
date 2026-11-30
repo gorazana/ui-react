@@ -1,0 +1,43 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "./core.css";
+@import "./workspace.css";
+@import "./auth.css";
+@import "./geometry.css";
+
+@source "../components";
+@source "../layouts";
+@source "../primitives";
+
+/* This adapter contains references only. Values remain in the canonical source. */
+@theme inline {
+  --color-canvas: var(--ui-canvas);
+  --color-surface: var(--ui-surface);
+  --color-ink: var(--ui-ink);
+  --color-muted: var(--ui-muted);
+  --color-faint: var(--ui-faint);
+  --color-brand: var(--ui-brand);
+  --color-on-brand: var(--ui-on-brand);
+  --color-accent: var(--ui-accent);
+  --color-selection: var(--ui-selection);
+  --color-line: var(--ui-line);
+  --color-stroke: var(--ui-stroke);
+  --color-danger: var(--ui-danger);
+  --color-focus: var(--ui-focus);
+  --font-body: var(--ui-font-body);
+  --font-display: var(--ui-font-display);
+  --font-mono: var(--ui-font-mono);
+  --spacing: var(--ui-space-1);
+  --radius-control: var(--ui-radius-control);
+  --radius-panel: var(--ui-radius-panel);
+  --text-body: var(--ui-text-body);
+  --text-caption: var(--ui-text-caption);
+}
+
+/* A native modal supplies background inertness without a scroll-lock stylesheet. */
+dialog.ui-welcome {
+  margin: 0; border: 0; max-inline-size: none; max-block-size: none;
+  inline-size: 100%; block-size: 100%; background: transparent; color: inherit;
+}
+dialog.ui-welcome::backdrop { background: transparent; }
+dialog.ui-welcome:not([open]) { display: none; }

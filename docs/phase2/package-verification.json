@@ -1,0 +1,15 @@
+{
+  "result": "pass",
+  "package": "@gorazana/ui-react",
+  "version": "0.1.0",
+  "files": 265,
+  "bytes": 495364,
+  "unpackedBytes": 2068574,
+  "checks": [
+    "standalone packed consumer",
+    "ES2020 strict declarations",
+    "runtime SSR",
+    "CSS and identity/locale assets",
+    "no source-checkout aliases"
+  ]
+}

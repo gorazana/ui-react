@@ -1,0 +1,1061 @@
+{
+  "repository": "gorazana/core",
+  "commit": "784c7511e1cb3638c576a001c7e727b19a134fb8",
+  "files": [
+    {
+      "source": "resources/js/components/AppLink/AppLink.test.tsx",
+      "target": "src/components/AppLink/AppLink.test.tsx",
+      "sha256": "9b6feb33b826aa868badf98fea64aaebf0a3cb7cc74e5149d5f0614ccdb1f937"
+    },
+    {
+      "source": "resources/js/components/AppLink/AppLink.tsx",
+      "target": "src/components/AppLink/AppLink.tsx",
+      "sha256": "b62e5fd4d8ff4d22e161e7695d93a2079ff750a4d77295200e8f7e9631725cfc"
+    },
+    {
+      "source": "resources/js/components/AppLink/index.ts",
+      "target": "src/components/AppLink/index.ts",
+      "sha256": "bdf5fd49b941dcb88ac5cfa9e9ebfe7ed38e5c7000587d788036ef93d1dd9cb9"
+    },
+    {
+      "source": "resources/js/components/Avatar/Avatar.css",
+      "target": "src/components/Avatar/Avatar.css",
+      "sha256": "9ce26f6b36bb859c100ad6b9836325162c45408d44e06ffacc69a8aacceada4e"
+    },
+    {
+      "source": "resources/js/components/Avatar/Avatar.test.tsx",
+      "target": "src/components/Avatar/Avatar.test.tsx",
+      "sha256": "368f67bc6cfddee2c3e4711b95fdca9131ea77c0b409b4eb37c0afd9aebd41b2"
+    },
+    {
+      "source": "resources/js/components/Avatar/Avatar.tsx",
+      "target": "src/components/Avatar/Avatar.tsx",
+      "sha256": "f7acfb70317c6ddd97449f2d8d78968bfe61ec761e4a93c094acc07d6cd3ca0f"
+    },
+    {
+      "source": "resources/js/components/Avatar/index.ts",
+      "target": "src/components/Avatar/index.ts",
+      "sha256": "63df63b47417d49419f23addb2e140e105c29633592913f1abbb5d20cb680c31"
+    },
+    {
+      "source": "resources/js/components/Badge/Badge.test.tsx",
+      "target": "src/components/Badge/Badge.test.tsx",
+      "sha256": "c307b935058f0d3e85670bc88a4a0ac63acccbfe580d67a3cd91306eeda3f75f"
+    },
+    {
+      "source": "resources/js/components/Badge/Badge.tsx",
+      "target": "src/components/Badge/Badge.tsx",
+      "sha256": "e6a774cdb86c92166701671996427d21c461e35db7999b8fb86415df54266855"
+    },
+    {
+      "source": "resources/js/components/Badge/index.ts",
+      "target": "src/components/Badge/index.ts",
+      "sha256": "8a79ba81c82b9662cde43e837ec012da759d4ca75ddab765b64852c1fed90dad"
+    },
+    {
+      "source": "resources/js/components/Breadcrumbs/Breadcrumbs.test.tsx",
+      "target": "src/components/Breadcrumbs/Breadcrumbs.test.tsx",
+      "sha256": "a88c064c74cabc46cf77152cc61e819c12e9d0328391b5faae13b849aa73eedc"
+    },
+    {
+      "source": "resources/js/components/Breadcrumbs/Breadcrumbs.tsx",
+      "target": "src/components/Breadcrumbs/Breadcrumbs.tsx",
+      "sha256": "c879f63d4b86ded9ab5cae26409b02f4d5d21f76f8d8301484aa00c4e5acb5af"
+    },
+    {
+      "source": "resources/js/components/Breadcrumbs/index.ts",
+      "target": "src/components/Breadcrumbs/index.ts",
+      "sha256": "84d82c0f3d15b6b99e55c1d2aefc6deae55cdc49cec09dc9e74b690f56f5aac9"
+    },
+    {
+      "source": "resources/js/components/BulkBar/BulkBar.test.tsx",
+      "target": "src/components/BulkBar/BulkBar.test.tsx",
+      "sha256": "57759f018926b5a7f501ccdc63fd8941c201e9d53f6725cd7743ed9ab6fdd16b"
+    },
+    {
+      "source": "resources/js/components/BulkBar/BulkBar.tsx",
+      "target": "src/components/BulkBar/BulkBar.tsx",
+      "sha256": "b45efdbca623e7c21f554de80ee810082938e15e92a952e4d6c6053e3ce3dc3e"
+    },
+    {
+      "source": "resources/js/components/BulkBar/index.ts",
+      "target": "src/components/BulkBar/index.ts",
+      "sha256": "e1fb3e09a6b099a69dae18622be1211bfbaa6f5fb9944e3191955f8fa8dd4e78"
+    },
+    {
+      "source": "resources/js/components/Button/Button.test.tsx",
+      "target": "src/components/Button/Button.test.tsx",
+      "sha256": "85a28d33e01c29d00ee4404013e59067bace0c5080c04e3c7fac3cf3d94bf195"
+    },
+    {
+      "source": "resources/js/components/Button/Button.tsx",
+      "target": "src/components/Button/Button.tsx",
+      "sha256": "3b2e13709d93c93a5b50c839234f5fc8f211c20e39eb66ed3681cb5d62dd06cf"
+    },
+    {
+      "source": "resources/js/components/Button/index.ts",
+      "target": "src/components/Button/index.ts",
+      "sha256": "09cba733866a92cbb2bff3b5551f4b5a8f88827c1d682814b63f5d22eedf3ba0"
+    },
+    {
+      "source": "resources/js/components/Callout/Callout.test.tsx",
+      "target": "src/components/Callout/Callout.test.tsx",
+      "sha256": "d1f5b575fa60145b6786568c960367fad888e82101071bd8315b81f73a003241"
+    },
+    {
+      "source": "resources/js/components/Callout/Callout.tsx",
+      "target": "src/components/Callout/Callout.tsx",
+      "sha256": "6e884a146cd567ff7ebf9d528c22b589176d5d9b1ac3aae687595d9d7aa911ba"
+    },
+    {
+      "source": "resources/js/components/Callout/index.ts",
+      "target": "src/components/Callout/index.ts",
+      "sha256": "1cfaf1044346fdace18d56bc188f07c815a948279fef0f2d289442ea005bd8b4"
+    },
+    {
+      "source": "resources/js/components/Checkbox/Checkbox.test.tsx",
+      "target": "src/components/Checkbox/Checkbox.test.tsx",
+      "sha256": "7710fbe2fda37365607e70929a85d1f698eb8154034f81c9ad518163578585d2"
+    },
+    {
+      "source": "resources/js/components/Checkbox/Checkbox.tsx",
+      "target": "src/components/Checkbox/Checkbox.tsx",
+      "sha256": "7c788490c9a79fc770b97eda97a277fb1cc9b85c4c82f82498dcd40e991a4037"
+    },
+    {
+      "source": "resources/js/components/Checkbox/index.ts",
+      "target": "src/components/Checkbox/index.ts",
+      "sha256": "4e6666daa89d0c40168357588371345eb15163042c5fa1f00a947d6b2e420bcc"
+    },
+    {
+      "source": "resources/js/components/ChoiceInput/ChoiceInput.test.tsx",
+      "target": "src/components/ChoiceInput/ChoiceInput.test.tsx",
+      "sha256": "f4c3221e567496d50762d0133aff9a8723319d5a3a23d36acca8abdda31761ff"
+    },
+    {
+      "source": "resources/js/components/ChoiceInput/ChoiceInput.tsx",
+      "target": "src/components/ChoiceInput/ChoiceInput.tsx",
+      "sha256": "d023541455df8aad6279deeabd24c0ef6c39690efa80dd506a1307960e1222c9"
+    },
+    {
+      "source": "resources/js/components/ChoiceInput/index.ts",
+      "target": "src/components/ChoiceInput/index.ts",
+      "sha256": "f97d3c51c9b6ae4d1d53be085a2382686ebf4fed93b532ed16a7bdeb62e25bc1"
+    },
+    {
+      "source": "resources/js/components/ConfirmDialog/ConfirmDialog.test.tsx",
+      "target": "src/components/ConfirmDialog/ConfirmDialog.test.tsx",
+      "sha256": "f5e44a5aa1d1db769704d8dfd7f7ea75f1e5f129629fb5ff405943f92e6df976"
+    },
+    {
+      "source": "resources/js/components/ConfirmDialog/ConfirmDialog.tsx",
+      "target": "src/components/ConfirmDialog/ConfirmDialog.tsx",
+      "sha256": "dd8291ea0c4f3aad6b82674a2640b0c9a14137186ce519a5774382f7546e6319"
+    },
+    {
+      "source": "resources/js/components/ConfirmDialog/index.ts",
+      "target": "src/components/ConfirmDialog/index.ts",
+      "sha256": "0093f518a32d387facd55ea93400dde17a24a9e7dafff1edffa6d94bab3330d4"
+    },
+    {
+      "source": "resources/js/components/CustomFields/CustomFields.test.tsx",
+      "target": "src/components/CustomFields/CustomFields.test.tsx",
+      "sha256": "95972d58565dda511458d760ff7ee2f1247956c8b7c663f8c0be70935146c452"
+    },
+    {
+      "source": "resources/js/components/CustomFields/FieldEditor.tsx",
+      "target": "src/components/CustomFields/FieldEditor.tsx",
+      "sha256": "bab519633867246c72305eab55c9ad34eda5d40accfee2502d1cffbab053948c"
+    },
+    {
+      "source": "resources/js/components/CustomFields/FormRenderer.tsx",
+      "target": "src/components/CustomFields/FormRenderer.tsx",
+      "sha256": "595c6fec916a7010097cd85f7a0fd37c99c46c0c94cfbdab18fcd45317197b46"
+    },
+    {
+      "source": "resources/js/components/CustomFields/index.ts",
+      "target": "src/components/CustomFields/index.ts",
+      "sha256": "7686c8a462dc1d7ea0166136de029536d3c836829db3bc983cea5152be5349d9"
+    },
+    {
+      "source": "resources/js/components/CustomFields/types.ts",
+      "target": "src/components/CustomFields/types.ts",
+      "sha256": "8cf5a4f113453b9a9327a94ab4958d5dec6b8226a29ea508bbbf61eea343ffdb"
+    },
+    {
+      "source": "resources/js/components/CustomFields/visibility.ts",
+      "target": "src/components/CustomFields/visibility.ts",
+      "sha256": "a7311bc73d7cb6f48cebe3388e936a601e8e14e88b0010a8be36da64b985fd61"
+    },
+    {
+      "source": "resources/js/components/DataHead/DataHead.test.tsx",
+      "target": "src/components/DataHead/DataHead.test.tsx",
+      "sha256": "fff1747d03318b3a18745108f61fdbd3fcb05926b837586d51510aab27354c9c"
+    },
+    {
+      "source": "resources/js/components/DataHead/DataHead.tsx",
+      "target": "src/components/DataHead/DataHead.tsx",
+      "sha256": "adc5ad6a3575c7168dda0c58fa77c8c2ade7b88691bfa70f3c6724000b54f40b"
+    },
+    {
+      "source": "resources/js/components/DataHead/index.ts",
+      "target": "src/components/DataHead/index.ts",
+      "sha256": "e528fab003a0eb64e795b72353a74af15919b4186c0216f4745f6fce04ebf242"
+    },
+    {
+      "source": "resources/js/components/DataHead/parent.ts",
+      "target": "src/components/DataHead/parent.ts",
+      "sha256": "ccfcc841390b44f5d1eb8149cc95af686930963adcface712dc516eb3c5d4dab"
+    },
+    {
+      "source": "resources/js/components/DataTable/DataTable.test.tsx",
+      "target": "src/components/DataTable/DataTable.test.tsx",
+      "sha256": "de46c2409fc53460b5c467091ad9970b4afe5640caca9e398669f40e5c9c608d"
+    },
+    {
+      "source": "resources/js/components/DataTable/DataTable.tsx",
+      "target": "src/components/DataTable/DataTable.tsx",
+      "sha256": "e14c9d66eb849d5d1d3c258653a3edee0aafa222d7d718532c69be46c3d7006c"
+    },
+    {
+      "source": "resources/js/components/DataTable/EditableDataTable.test.tsx",
+      "target": "src/components/DataTable/EditableDataTable.test.tsx",
+      "sha256": "8d53cc99f87b8704fa4dbfa5da62cbda66ce8b2fded477f2d5e3c7ee5d250dd9"
+    },
+    {
+      "source": "resources/js/components/DataTable/EditableDataTable.tsx",
+      "target": "src/components/DataTable/EditableDataTable.tsx",
+      "sha256": "cec59511bf87431a933014f04280f7bbff2f078c66785fcd846eb0e35afdda86"
+    },
+    {
+      "source": "resources/js/components/DataTable/StaticDataTable.test.tsx",
+      "target": "src/components/DataTable/StaticDataTable.test.tsx",
+      "sha256": "42f6c0da41db9bd17366532b5eaa6285cc50c82aaeac3eca4663af82d3a2c789"
+    },
+    {
+      "source": "resources/js/components/DataTable/StaticDataTable.tsx",
+      "target": "src/components/DataTable/StaticDataTable.tsx",
+      "sha256": "2cb2e084f59c546bcdcf1b0517f760082aa2192cb06279ca29a7efca7635eb05"
+    },
+    {
+      "source": "resources/js/components/DataTable/index.ts",
+      "target": "src/components/DataTable/index.ts",
+      "sha256": "2e95ce8c640e3d07bac32026825dcbf99ec86320e6260ef8390df390e5acea2d"
+    },
+    {
+      "source": "resources/js/components/DataToolbar/DataToolbar.test.tsx",
+      "target": "src/components/DataToolbar/DataToolbar.test.tsx",
+      "sha256": "8918503435a1f9b9d9c9ddeacad1d9b69d5b07441fdc8067e07d252d7fc2422c"
+    },
+    {
+      "source": "resources/js/components/DataToolbar/DataToolbar.tsx",
+      "target": "src/components/DataToolbar/DataToolbar.tsx",
+      "sha256": "784d64c93519c8e34896308df7264b090b1c802cda341c3672f3bfa250137bba"
+    },
+    {
+      "source": "resources/js/components/DataToolbar/FilterChips.tsx",
+      "target": "src/components/DataToolbar/FilterChips.tsx",
+      "sha256": "52e2c7d1abf5f3529a7e6edd8247eb552f746709c71f929b499ef9ad781663b9"
+    },
+    {
+      "source": "resources/js/components/DataToolbar/FilterMenu.test.tsx",
+      "target": "src/components/DataToolbar/FilterMenu.test.tsx",
+      "sha256": "1e2a07f345fc6b55bf4b90333aa08d2d855fbd3af071928c32728f0e1dd94cc9"
+    },
+    {
+      "source": "resources/js/components/DataToolbar/FilterMenu.tsx",
+      "target": "src/components/DataToolbar/FilterMenu.tsx",
+      "sha256": "bad127916aeee6e64d6eb63fec9054ecc75a9f0fed41e1ba459953990f63e632"
+    },
+    {
+      "source": "resources/js/components/DataToolbar/OptionMenu.tsx",
+      "target": "src/components/DataToolbar/OptionMenu.tsx",
+      "sha256": "5d30c778bd1f648c23f2275a19f40028302df447a9463798507d3d6236a5b324"
+    },
+    {
+      "source": "resources/js/components/DataToolbar/RegisterFilters.tsx",
+      "target": "src/components/DataToolbar/RegisterFilters.tsx",
+      "sha256": "d2a42cf4fb3d8437580af339ecc80b1de10e37d53415e5c71ae8a8ff04ee53b6"
+    },
+    {
+      "source": "resources/js/components/DataToolbar/ToolbarGroup.tsx",
+      "target": "src/components/DataToolbar/ToolbarGroup.tsx",
+      "sha256": "4f010caaf51f8419a2c8a55186404573fc3e4b7ae1da2d682d5d3d24b99a12f1"
+    },
+    {
+      "source": "resources/js/components/DataToolbar/index.ts",
+      "target": "src/components/DataToolbar/index.ts",
+      "sha256": "ed8039faf1e15990715b9c6c47dc0eb2730386fd511e4c1fa97655c2e70daf1d"
+    },
+    {
+      "source": "resources/js/components/DateTimeField/DateTimeField.tsx",
+      "target": "src/components/DateTimeField/DateTimeField.tsx",
+      "sha256": "836f3ee4dc834e5d0ec39088e7703514b73d50dbcf807e87fce30943ce49f1db"
+    },
+    {
+      "source": "resources/js/components/DateTimeField/index.ts",
+      "target": "src/components/DateTimeField/index.ts",
+      "sha256": "998043151a60fd8f724e456bfe0925f6ece880e1383126e6c12348627c07a9f4"
+    },
+    {
+      "source": "resources/js/components/DescriptionList/DescriptionList.test.tsx",
+      "target": "src/components/DescriptionList/DescriptionList.test.tsx",
+      "sha256": "206fad26403d7f9954585d89c1edc467cb8381d15b061aaf7f4a2df97a71e042"
+    },
+    {
+      "source": "resources/js/components/DescriptionList/DescriptionList.tsx",
+      "target": "src/components/DescriptionList/DescriptionList.tsx",
+      "sha256": "6830a43d1f529ba405bad6b58d4cd8bf8e15d113a68dea044714fabf571d068a"
+    },
+    {
+      "source": "resources/js/components/DescriptionList/index.ts",
+      "target": "src/components/DescriptionList/index.ts",
+      "sha256": "5d58a6a75c02ede592ee3210d6bfc0703b61913315e4942b4b236f734a83b39c"
+    },
+    {
+      "source": "resources/js/components/Drawer/Drawer.test.tsx",
+      "target": "src/components/Drawer/Drawer.test.tsx",
+      "sha256": "ce3d88a774241ddc92e2c30292c81dda38d06187f033c38611954668176e9f94"
+    },
+    {
+      "source": "resources/js/components/Drawer/Drawer.tsx",
+      "target": "src/components/Drawer/Drawer.tsx",
+      "sha256": "bdce5a2c1e8aa531ddc71cb2511aabc2c7410340e4b1e7c14134f295c6fe09bb"
+    },
+    {
+      "source": "resources/js/components/Drawer/DrawerSection.tsx",
+      "target": "src/components/Drawer/DrawerSection.tsx",
+      "sha256": "898757e073893f7b3ea4bc30ebfcd5f5ae48ebcf99d4d851a5bdcb68f721b7dd"
+    },
+    {
+      "source": "resources/js/components/Drawer/index.ts",
+      "target": "src/components/Drawer/index.ts",
+      "sha256": "b2444ee67c8708944ed97213acbce876aecbe53ea10e3a95b7f1cd191e98f1ac"
+    },
+    {
+      "source": "resources/js/components/EmptyState/EmptyState.test.tsx",
+      "target": "src/components/EmptyState/EmptyState.test.tsx",
+      "sha256": "3dd64edded734af796e61fa86dbc115a262b3c7cde76839ea8f504f4b2566444"
+    },
+    {
+      "source": "resources/js/components/EmptyState/EmptyState.tsx",
+      "target": "src/components/EmptyState/EmptyState.tsx",
+      "sha256": "597d8750b7768d449285e8ea816b4e89175859e3f8cb4e59607b258cf5ff0f79"
+    },
+    {
+      "source": "resources/js/components/EmptyState/index.ts",
+      "target": "src/components/EmptyState/index.ts",
+      "sha256": "64041149fcef957bc4d23680482750e38a47c8b4112a0779ad9542f94a203fc5"
+    },
+    {
+      "source": "resources/js/components/Field/Field.test.tsx",
+      "target": "src/components/Field/Field.test.tsx",
+      "sha256": "d146f164eef40b71894f676eba4a15f34bfa24ce4b47a483ffdb43dddda94f31"
+    },
+    {
+      "source": "resources/js/components/Field/Field.tsx",
+      "target": "src/components/Field/Field.tsx",
+      "sha256": "65999a5a8a14e27b86d63e0e5dd13f294ae536c5ac7ba0139b54ab0c16583d42"
+    },
+    {
+      "source": "resources/js/components/Field/PasswordField.tsx",
+      "target": "src/components/Field/PasswordField.tsx",
+      "sha256": "0c1c2767cb1bac5d9ed499f84c4c73a2fb65687054b52322b67ad16108fe7d50"
+    },
+    {
+      "source": "resources/js/components/Field/index.ts",
+      "target": "src/components/Field/index.ts",
+      "sha256": "dbb75e5aeefae67b8e58447695dafa02d89a6e6a6f0139490c86772e56810592"
+    },
+    {
+      "source": "resources/js/components/FileInput/FileInput.test.tsx",
+      "target": "src/components/FileInput/FileInput.test.tsx",
+      "sha256": "fc38797d896ce922b9044104f520f507f79a610a221bc94fb743ac744a5e646c"
+    },
+    {
+      "source": "resources/js/components/FileInput/FileInput.tsx",
+      "target": "src/components/FileInput/FileInput.tsx",
+      "sha256": "cd49c77f383ecf5f0ed34d00ca2ee5a5d1bb59915446b4307f969ea5f1496e02"
+    },
+    {
+      "source": "resources/js/components/FileInput/index.ts",
+      "target": "src/components/FileInput/index.ts",
+      "sha256": "c4b9ce19c95f599ab6ffd414d0cc32689c66595a4c7269fa4416d175f5e27d5e"
+    },
+    {
+      "source": "resources/js/components/FormLayout/FormLayout.tsx",
+      "target": "src/components/FormLayout/FormLayout.tsx",
+      "sha256": "093e0aff516e5ab0c44cfd4356505798a3306ada27d1d982608c55b19906e0a5"
+    },
+    {
+      "source": "resources/js/components/FormLayout/index.ts",
+      "target": "src/components/FormLayout/index.ts",
+      "sha256": "da4141e31c694adc292e63631c1291be04c95395322c8cb144ae9b6982603850"
+    },
+    {
+      "source": "resources/js/components/Glyph/Glyph.test.tsx",
+      "target": "src/components/Glyph/Glyph.test.tsx",
+      "sha256": "b3c415c4417dea637db8ff08b4c33030d52c9ebd286afd92459a589b3ea3c67e"
+    },
+    {
+      "source": "resources/js/components/Glyph/Glyph.tsx",
+      "target": "src/components/Glyph/Glyph.tsx",
+      "sha256": "ceaabfc89a93932557f06fd728907ae4c54fd42e3cb3d7cf96cf90832819e905"
+    },
+    {
+      "source": "resources/js/components/Glyph/index.ts",
+      "target": "src/components/Glyph/index.ts",
+      "sha256": "8944e866008e772abe6cf8edfde4e876f7d6738c67c448f158e5f8d381668d85"
+    },
+    {
+      "source": "resources/js/components/Help/ChecklistCard.tsx",
+      "target": "src/components/Help/ChecklistCard.tsx",
+      "sha256": "8828705d8e264d58257da096897e007f45039a03c284c25f0222f970ff3bf180"
+    },
+    {
+      "source": "resources/js/components/Help/CoachMark.test.tsx",
+      "target": "src/components/Help/CoachMark.test.tsx",
+      "sha256": "7444983905e9ace0e7577e8517bcb55b20bda30ba5fa361c1fc20d40b8fde7a5"
+    },
+    {
+      "source": "resources/js/components/Help/CoachMark.tsx",
+      "target": "src/components/Help/CoachMark.tsx",
+      "sha256": "4fc67141cc947fb47e24e12b20127ff2a3a3e6cd861237c275741ee3f43f5a38"
+    },
+    {
+      "source": "resources/js/components/Help/Help.test.tsx",
+      "target": "src/components/Help/Help.test.tsx",
+      "sha256": "2666c26869521322c76a5f58bd11ba8e5ccdabe352329de739de90b28ea9f9bd"
+    },
+    {
+      "source": "resources/js/components/Help/HelpArticleContent.test.tsx",
+      "target": "src/components/Help/HelpArticleContent.test.tsx",
+      "sha256": "f8c024ee94cabe1ff5c651b43b70dc2660f72fbc301abaf1b228e8740f2543ec"
+    },
+    {
+      "source": "resources/js/components/Help/HelpArticleContent.tsx",
+      "target": "src/components/Help/HelpArticleContent.tsx",
+      "sha256": "d0c8a568326bbe3116bcd7a985c943efea494bc6f6fc0f62f6b0b52f7133b450"
+    },
+    {
+      "source": "resources/js/components/Help/HelpContext.test.tsx",
+      "target": "src/components/Help/HelpContext.test.tsx",
+      "sha256": "d261065670164c07aa25dad4cb1cb588ae504dfdc4af48179b305a22e66350a6"
+    },
+    {
+      "source": "resources/js/components/Help/HelpFeedback.tsx",
+      "target": "src/components/Help/HelpFeedback.tsx",
+      "sha256": "c4c817d5ca5f99235700ca2dbfedd55c686a5046a0eadf8dda3f5db257af6a0b"
+    },
+    {
+      "source": "resources/js/components/Help/HelpLink.tsx",
+      "target": "src/components/Help/HelpLink.tsx",
+      "sha256": "9d6f49a4d9d13fe2a938ecdf899757ab5a794c3af3681bedd82f42346e862d77"
+    },
+    {
+      "source": "resources/js/components/Help/HelpPanel.tsx",
+      "target": "src/components/Help/HelpPanel.tsx",
+      "sha256": "a0be744c657ff6b96483b5410af0466eada935961d133b35fd2cff7495d77670"
+    },
+    {
+      "source": "resources/js/components/Help/HelpProvider.test.tsx",
+      "target": "src/components/Help/HelpProvider.test.tsx",
+      "sha256": "3d24696804f0c976bb2158cb8bfdea338fbc79493d63fbc4841da869a973e35e"
+    },
+    {
+      "source": "resources/js/components/Help/HelpProvider.tsx",
+      "target": "src/components/Help/HelpProvider.tsx",
+      "sha256": "bd65660c519e1c869651d8490d462a0b810e7ad48efbab5d68c268fc82899db2"
+    },
+    {
+      "source": "resources/js/components/Help/HelpSearch.tsx",
+      "target": "src/components/Help/HelpSearch.tsx",
+      "sha256": "90ee0f395c1cc20da4ac413a7f44a6e5aa4b3d70950aebf091f2002440a1cbdd"
+    },
+    {
+      "source": "resources/js/components/Help/WelcomeDialog.test.tsx",
+      "target": "src/components/Help/WelcomeDialog.test.tsx",
+      "sha256": "052f3345b59533173bd3b93433b5824eb38db3637b9031fea0eadf996299cc93"
+    },
+    {
+      "source": "resources/js/components/Help/WelcomeDialog.tsx",
+      "target": "src/components/Help/WelcomeDialog.tsx",
+      "sha256": "0ff68a973894741ceb018555ec1cbd4eddf239d64c7d48fca39890310fb4dd67"
+    },
+    {
+      "source": "resources/js/components/Help/engine.test.ts",
+      "target": "src/components/Help/engine.test.ts",
+      "sha256": "eb25b9cdf3997a7db7d73976410aefc17339136d7ef875f958b9115308fdf058"
+    },
+    {
+      "source": "resources/js/components/Help/engine.ts",
+      "target": "src/components/Help/engine.ts",
+      "sha256": "41735092485fed63986e2c2e17fc417c85d23a6c8425e0321cdb9e33c1725876"
+    },
+    {
+      "source": "resources/js/components/Help/index.ts",
+      "target": "src/components/Help/index.ts",
+      "sha256": "5999768dfa4ebb688cb49817458762da9c24b8529a7cbe5ae75f231f27e96918"
+    },
+    {
+      "source": "resources/js/components/HelpTip/HelpTip.geometry.test.tsx",
+      "target": "src/components/HelpTip/HelpTip.geometry.test.tsx",
+      "sha256": "1542b1b99dcfece0274ab84cfa368f2fcf16c87990817a8d821ca4ffad142e40"
+    },
+    {
+      "source": "resources/js/components/HelpTip/HelpTip.test.tsx",
+      "target": "src/components/HelpTip/HelpTip.test.tsx",
+      "sha256": "aeb120a0e96ac8bd451de4ef0509742ac0d41b75d8a2e17ef96c8d027258c8ed"
+    },
+    {
+      "source": "resources/js/components/HelpTip/HelpTip.tsx",
+      "target": "src/components/HelpTip/HelpTip.tsx",
+      "sha256": "28cde1af1cc959247ae6db91f9459571b6dbe3efdd44b89adb636ddd1f3443c0"
+    },
+    {
+      "source": "resources/js/components/HelpTip/index.ts",
+      "target": "src/components/HelpTip/index.ts",
+      "sha256": "46d527d933485ecc1beaffef17140d91f6df3dab2145a2fe5bc2455b61f69ed2"
+    },
+    {
+      "source": "resources/js/components/HierarchyChart/HierarchyChart.css",
+      "target": "src/components/HierarchyChart/HierarchyChart.css",
+      "sha256": "79d57dca5224d17cf5b025d9a0ecf3da5b82a3e798e7972a8b8693e2647898e0"
+    },
+    {
+      "source": "resources/js/components/HierarchyChart/HierarchyChart.test.tsx",
+      "target": "src/components/HierarchyChart/HierarchyChart.test.tsx",
+      "sha256": "0b12ad3b423a2f944253f0e435cbb07ecf92881a1d3d98ffc3bf34422f3aa26d"
+    },
+    {
+      "source": "resources/js/components/HierarchyChart/HierarchyChart.tsx",
+      "target": "src/components/HierarchyChart/HierarchyChart.tsx",
+      "sha256": "e0fd3b29bdb60769f0d2e7a6ce469e942be740efe8688039723d919ab43d148e"
+    },
+    {
+      "source": "resources/js/components/HierarchyChart/index.ts",
+      "target": "src/components/HierarchyChart/index.ts",
+      "sha256": "dc22adcc9c4a9e6b04dab9f9bcc5c161a14d97709f98c77b3555eb1f257e3bf2"
+    },
+    {
+      "source": "resources/js/components/HierarchyChart/model.test.ts",
+      "target": "src/components/HierarchyChart/model.test.ts",
+      "sha256": "e64f65127e856ebe840935ef1a62a05771579b361e03d6ea975784ecaf7a86e9"
+    },
+    {
+      "source": "resources/js/components/HierarchyChart/model.ts",
+      "target": "src/components/HierarchyChart/model.ts",
+      "sha256": "667598bd85446ec722fb6f3486bb2cd3e73b4c75cc0fdf94d9a4ac6ca25630a5"
+    },
+    {
+      "source": "resources/js/components/LanguageSwitch/LanguageSwitch.test.tsx",
+      "target": "src/components/LanguageSwitch/LanguageSwitch.test.tsx",
+      "sha256": "4d44034ad3e005dd28afe6ca1004437130c65c7b4a83a5e9de1b41cb807db91e"
+    },
+    {
+      "source": "resources/js/components/LanguageSwitch/LanguageSwitch.tsx",
+      "target": "src/components/LanguageSwitch/LanguageSwitch.tsx",
+      "sha256": "3ade55d020963600504605978a2b6e418fd9bff0e11332ea998ac16f5c77626e"
+    },
+    {
+      "source": "resources/js/components/LanguageSwitch/index.ts",
+      "target": "src/components/LanguageSwitch/index.ts",
+      "sha256": "6ecbfcd95b19010109044fe3b9c2c0e508364585c1248b80cfccd64718cdd8bf"
+    },
+    {
+      "source": "resources/js/components/Modal/Modal.test.tsx",
+      "target": "src/components/Modal/Modal.test.tsx",
+      "sha256": "b942db5439bc0acd94406089316d5c178fbe216361962de7373c951f0bb22af7"
+    },
+    {
+      "source": "resources/js/components/Modal/index.tsx",
+      "target": "src/components/Modal/index.tsx",
+      "sha256": "8e87cb570222ef9d8cca7b00981ab8c54b8e866342848d4d63ababe8eae04065"
+    },
+    {
+      "source": "resources/js/components/Modal/modal.css",
+      "target": "src/components/Modal/modal.css",
+      "sha256": "ad2ddafd35111df0fd4492abd9c7a8d19ed24070d8efcf1112b6468f50a2d977"
+    },
+    {
+      "source": "resources/js/components/OneTimeSecret/OneTimeSecret.test.tsx",
+      "target": "src/components/OneTimeSecret/OneTimeSecret.test.tsx",
+      "sha256": "715f91f00352d9bf5ce4a57a95edc88633981c8684247112a5b21180f31f0b31"
+    },
+    {
+      "source": "resources/js/components/OneTimeSecret/OneTimeSecret.tsx",
+      "target": "src/components/OneTimeSecret/OneTimeSecret.tsx",
+      "sha256": "52979a6d9d894bc1072e96478ebe690666b16912fd17baa6d9e4afedc9cddc34"
+    },
+    {
+      "source": "resources/js/components/OneTimeSecret/index.ts",
+      "target": "src/components/OneTimeSecret/index.ts",
+      "sha256": "aed4e65cb29b6adfeb6d52c840c72e9434053755143ddfb5e475555112a8d3be"
+    },
+    {
+      "source": "resources/js/components/PageHeader/index.ts",
+      "target": "src/components/PageHeader/index.ts",
+      "sha256": "dd96e4d5cca2c3c9ad024fdb9ded447d896d6a55b1d131aa2f2df103077054b1"
+    },
+    {
+      "source": "resources/js/components/Pagination/Pagination.test.tsx",
+      "target": "src/components/Pagination/Pagination.test.tsx",
+      "sha256": "4cf5c09aa72653f381b75aa5633dc5fa1e99f596e68fa8c5a9c005902393cca7"
+    },
+    {
+      "source": "resources/js/components/Pagination/Pagination.tsx",
+      "target": "src/components/Pagination/Pagination.tsx",
+      "sha256": "598129c2573848f7927e8367f3e0778a48f2c602c6b15d323ac152e42e8ee9e4"
+    },
+    {
+      "source": "resources/js/components/Pagination/index.ts",
+      "target": "src/components/Pagination/index.ts",
+      "sha256": "3606348b2997377da14fdfe4b0a591ae6525fe3449f7dfc2a08d88b6d84ab05c"
+    },
+    {
+      "source": "resources/js/components/Panel/Panel.test.tsx",
+      "target": "src/components/Panel/Panel.test.tsx",
+      "sha256": "82d16291ce0776225c2b11d04f1df08849f340b6004e691bd96e7b58b6f3d0f2"
+    },
+    {
+      "source": "resources/js/components/Panel/Panel.tsx",
+      "target": "src/components/Panel/Panel.tsx",
+      "sha256": "3820393564e14ee2c86dcf55bc0c010931158d04fbb91a82f1a45d0cd1a6171e"
+    },
+    {
+      "source": "resources/js/components/Panel/index.ts",
+      "target": "src/components/Panel/index.ts",
+      "sha256": "ea2f82aa0666555cacc434c58ed3560f989dc77eb97747d624790c025f8bd957"
+    },
+    {
+      "source": "resources/js/components/PreviewWorkspace/PreviewWorkspace.tsx",
+      "target": "src/components/PreviewWorkspace/PreviewWorkspace.tsx",
+      "sha256": "c2677886640998d633952486d07fc8b58570a69f38ddba0c323674afa098763c"
+    },
+    {
+      "source": "resources/js/components/PreviewWorkspace/index.ts",
+      "target": "src/components/PreviewWorkspace/index.ts",
+      "sha256": "d937a18a21f1b0aa6d32c22289a040fd1e1a4ef036e89bf932590f87af173d63"
+    },
+    {
+      "source": "resources/js/components/Progress/Progress.test.tsx",
+      "target": "src/components/Progress/Progress.test.tsx",
+      "sha256": "f02f5b805ae755a2c037e0446700660eb02b4ff9b33bf016ae2c6002d26bc0b8"
+    },
+    {
+      "source": "resources/js/components/Progress/Progress.tsx",
+      "target": "src/components/Progress/Progress.tsx",
+      "sha256": "81717831cde219b3472603622b053e372593416c4f5aec8a60d450df87acc68a"
+    },
+    {
+      "source": "resources/js/components/Progress/index.ts",
+      "target": "src/components/Progress/index.ts",
+      "sha256": "89c44e5ea3c004ded723fcda2e784dfc3757c357d39eb139b5cd71c014d12b23"
+    },
+    {
+      "source": "resources/js/components/RecordCell/RecordCell.tsx",
+      "target": "src/components/RecordCell/RecordCell.tsx",
+      "sha256": "24f58d7fc5a6caf02e2f5d9e184d66075edb0d13981bcb2ed72e9ffc4003fe6e"
+    },
+    {
+      "source": "resources/js/components/RecordCell/index.ts",
+      "target": "src/components/RecordCell/index.ts",
+      "sha256": "5915d5b4d4a225dcdf23e01a38e077634782f6f01dc08cf39873696b364679c4"
+    },
+    {
+      "source": "resources/js/components/RecordList/RecordList.test.tsx",
+      "target": "src/components/RecordList/RecordList.test.tsx",
+      "sha256": "966bbf6fe367f074efa5586b8a16a58f6b74af55b90ba63888ffe94e44e84b17"
+    },
+    {
+      "source": "resources/js/components/RecordList/RecordList.tsx",
+      "target": "src/components/RecordList/RecordList.tsx",
+      "sha256": "98a925fc3755a19fc22351ffec0a09902182eab8e5dd63121bc89c1a9865b433"
+    },
+    {
+      "source": "resources/js/components/RecordList/index.ts",
+      "target": "src/components/RecordList/index.ts",
+      "sha256": "860f98ad64c8754985d10305f430f9d6528c24f42fa7777eb03ec2908caaab97"
+    },
+    {
+      "source": "resources/js/components/RegionalFields/RegionalFields.test.tsx",
+      "target": "src/components/RegionalFields/RegionalFields.test.tsx",
+      "sha256": "1101df498ad9c2ea1e2db99cfb9431661ee4a9c2b8118c8f59b3f3fe5d0d818e"
+    },
+    {
+      "source": "resources/js/components/RegionalFields/RegionalFields.tsx",
+      "target": "src/components/RegionalFields/RegionalFields.tsx",
+      "sha256": "1c438f2346ff91f09cb7ffae3760e82b6bed402812bc69d15a5297dd755faa5d"
+    },
+    {
+      "source": "resources/js/components/RegionalFields/index.ts",
+      "target": "src/components/RegionalFields/index.ts",
+      "sha256": "2297b55e903d72aeea5ec2978ef4e14dfde8fad27131e38b66a3995eace9eed8"
+    },
+    {
+      "source": "resources/js/components/RowMenu/RowMenu.test.tsx",
+      "target": "src/components/RowMenu/RowMenu.test.tsx",
+      "sha256": "a0c8fe5a29320be8b66ae97150c47767f11308906408b3216d334ed9ad2622a4"
+    },
+    {
+      "source": "resources/js/components/RowMenu/RowMenu.tsx",
+      "target": "src/components/RowMenu/RowMenu.tsx",
+      "sha256": "a9dd6f230316f4962e0e55febfa90264a07b6b73da703f35204f27859e582382"
+    },
+    {
+      "source": "resources/js/components/RowMenu/index.ts",
+      "target": "src/components/RowMenu/index.ts",
+      "sha256": "2337ec01894202ff022c74bd2f9608340e03d3ec36c471740c4c93a204a024ec"
+    },
+    {
+      "source": "resources/js/components/SearchField/SearchField.test.tsx",
+      "target": "src/components/SearchField/SearchField.test.tsx",
+      "sha256": "06773d20ea6b718c20777992131c9fa498dd922266d4b253f8595a030f86664a"
+    },
+    {
+      "source": "resources/js/components/SearchField/SearchField.tsx",
+      "target": "src/components/SearchField/SearchField.tsx",
+      "sha256": "e83afb25f98021716e14e528534fd08d35503a5e407e1badb60e438e1e76c859"
+    },
+    {
+      "source": "resources/js/components/SearchField/debounce.ts",
+      "target": "src/components/SearchField/debounce.ts",
+      "sha256": "1d84896b18bc83690d3063c1387a98b42aadd4eec8d0aa5727cc5953d8c3ef72"
+    },
+    {
+      "source": "resources/js/components/SearchField/index.ts",
+      "target": "src/components/SearchField/index.ts",
+      "sha256": "cba07506a6709c6cbd19fc9e37f16442fec83f3ba2ca8b6c1911c80895f342f1"
+    },
+    {
+      "source": "resources/js/components/SearchField/timing.ts",
+      "target": "src/components/SearchField/timing.ts",
+      "sha256": "52cf59f995ef3cd8716fbae70fc85567de873a1265a46068c4633f26eef04a28"
+    },
+    {
+      "source": "resources/js/components/SearchPicker/SearchPicker.test.tsx",
+      "target": "src/components/SearchPicker/SearchPicker.test.tsx",
+      "sha256": "dd4fe63ea64ae249a1276c25ba0974f37a2d54c287e74f436d5efbabb4012c0e"
+    },
+    {
+      "source": "resources/js/components/SearchPicker/SearchPicker.tsx",
+      "target": "src/components/SearchPicker/SearchPicker.tsx",
+      "sha256": "63a91933946447fbb84049ebf02df1d3a2d74a0fa567750f946791d6e132748d"
+    },
+    {
+      "source": "resources/js/components/SearchPicker/index.ts",
+      "target": "src/components/SearchPicker/index.ts",
+      "sha256": "e844d0a5362679884e33b5352072b9d2a1fb2585a930e38fab7c5776667dae50"
+    },
+    {
+      "source": "resources/js/components/SearchPicker/sources.ts",
+      "target": "src/components/SearchPicker/sources.ts",
+      "sha256": "8df414506637737294013cdf96647a0ec69bfd25582635f2a3a7f539d57430db"
+    },
+    {
+      "source": "resources/js/components/SearchPicker/useSearchRequest.ts",
+      "target": "src/components/SearchPicker/useSearchRequest.ts",
+      "sha256": "0570d4d7430873cbf5ccca31da47d28f355c60cad513c6deb1ea291a1c187f15"
+    },
+    {
+      "source": "resources/js/components/Select/Select.test.tsx",
+      "target": "src/components/Select/Select.test.tsx",
+      "sha256": "395a98d7ef505c478fd8e0baf8e830c4fa8127bb3d835d0b9c13085066455a3a"
+    },
+    {
+      "source": "resources/js/components/Select/Select.tsx",
+      "target": "src/components/Select/Select.tsx",
+      "sha256": "f82892b667640188b23b375ad78f19ce0e48c0b78e9c416e17640510b9637c39"
+    },
+    {
+      "source": "resources/js/components/Select/index.ts",
+      "target": "src/components/Select/index.ts",
+      "sha256": "d951f9c08d842c269e8da87d49e40b81521789b3537b9e33a7c6dfb75d9f69d9"
+    },
+    {
+      "source": "resources/js/components/Skeleton/Skeleton.test.tsx",
+      "target": "src/components/Skeleton/Skeleton.test.tsx",
+      "sha256": "32347595b9f664bf0ff2556c7c808c0e8402c301d36cf1adc534a67859c469b1"
+    },
+    {
+      "source": "resources/js/components/Skeleton/Skeleton.tsx",
+      "target": "src/components/Skeleton/Skeleton.tsx",
+      "sha256": "1411d373404d7f6cf46406b2178352e52e3aa108b9347aed7e4da52e40d8c6f6"
+    },
+    {
+      "source": "resources/js/components/Skeleton/index.ts",
+      "target": "src/components/Skeleton/index.ts",
+      "sha256": "864931460395b1663172120534f98a89e7c6ba14b25f8814764030b1767e9f89"
+    },
+    {
+      "source": "resources/js/components/Stat/Stat.test.tsx",
+      "target": "src/components/Stat/Stat.test.tsx",
+      "sha256": "8ca59d0630f7d4142b24ce550a954dba2433aed9a5b303672796ae569e0df36d"
+    },
+    {
+      "source": "resources/js/components/Stat/Stat.tsx",
+      "target": "src/components/Stat/Stat.tsx",
+      "sha256": "710fa847c655954842966f9a69e5a8ece086eaaec03a514201971bc35544e5e3"
+    },
+    {
+      "source": "resources/js/components/Stat/index.ts",
+      "target": "src/components/Stat/index.ts",
+      "sha256": "1911efe8094133d9a3d7886e1b50af0ca0e1bf2be4d53032ece9d7ab81859084"
+    },
+    {
+      "source": "resources/js/components/Status/Status.test.tsx",
+      "target": "src/components/Status/Status.test.tsx",
+      "sha256": "73173b8b0318b99c4d90941329092d8e9aca70bd1ed0c19f541623b276977374"
+    },
+    {
+      "source": "resources/js/components/Status/Status.tsx",
+      "target": "src/components/Status/Status.tsx",
+      "sha256": "068fb7d1cd5119d3d0cf63a3343b708c0df22408b96628faf5735cbff9ef7892"
+    },
+    {
+      "source": "resources/js/components/Status/index.ts",
+      "target": "src/components/Status/index.ts",
+      "sha256": "20f9c839ce51b6a388a2ca2fb580164e2f220dd28325dc9a7abd9d9be6dad748"
+    },
+    {
+      "source": "resources/js/components/Stepper/Stepper.test.tsx",
+      "target": "src/components/Stepper/Stepper.test.tsx",
+      "sha256": "ec16b32a46fc4ed1eb97f18cde8cb9986ff99478764515609872d194649798e5"
+    },
+    {
+      "source": "resources/js/components/Stepper/Stepper.tsx",
+      "target": "src/components/Stepper/Stepper.tsx",
+      "sha256": "5419d33c714f2f407c9c09986c45b7ea532c4b82e0d2b0975d47ac5b29f559b6"
+    },
+    {
+      "source": "resources/js/components/Stepper/index.ts",
+      "target": "src/components/Stepper/index.ts",
+      "sha256": "efb3837ff29aedea6b90b179313f0460e029b4db177b1f089389481a68d7d51f"
+    },
+    {
+      "source": "resources/js/components/Tabs/Tabs.test.tsx",
+      "target": "src/components/Tabs/Tabs.test.tsx",
+      "sha256": "04778259cf76be4bf435e18b65e0775ec53b16050d7ad068cd6e42bc75586fdd"
+    },
+    {
+      "source": "resources/js/components/Tabs/Tabs.tsx",
+      "target": "src/components/Tabs/Tabs.tsx",
+      "sha256": "60f06ec0356522790a28012732e3716170bdaaa2aaa042faca6e1cf796719edb"
+    },
+    {
+      "source": "resources/js/components/Tabs/index.ts",
+      "target": "src/components/Tabs/index.ts",
+      "sha256": "6ec4232826b0c9af5a67dd2b870bc6468dbab517a3d1849715c7f21ff82c7be8"
+    },
+    {
+      "source": "resources/js/components/Textarea/Textarea.test.tsx",
+      "target": "src/components/Textarea/Textarea.test.tsx",
+      "sha256": "28eff95e5b2e7de024255391e249879065cd0c3851391e106dcebd4f64333549"
+    },
+    {
+      "source": "resources/js/components/Textarea/Textarea.tsx",
+      "target": "src/components/Textarea/Textarea.tsx",
+      "sha256": "d255bd7bf6871c1ab93f17e591870369245904cc5ca636c53286b4cc4c6434b2"
+    },
+    {
+      "source": "resources/js/components/Textarea/index.ts",
+      "target": "src/components/Textarea/index.ts",
+      "sha256": "86c920570958179f47865ce913cf4dc44d4735566a28c3a082e9b7e8f98ac223"
+    },
+    {
+      "source": "resources/js/components/Toaster/Toaster.feedback.test.tsx",
+      "target": "src/components/Toaster/Toaster.feedback.test.tsx",
+      "sha256": "824b1fab1c8ca23f6fc8c4845e6b12bb89fd6c72b6442f51c3a1e2d1235730e5"
+    },
+    {
+      "source": "resources/js/components/Toaster/Toaster.notice.test.tsx",
+      "target": "src/components/Toaster/Toaster.notice.test.tsx",
+      "sha256": "76ae729977972541226f22b0cd2c7ede545c80946d6705a5ada249687efd14d2"
+    },
+    {
+      "source": "resources/js/components/Toaster/Toaster.test.tsx",
+      "target": "src/components/Toaster/Toaster.test.tsx",
+      "sha256": "2e969eb6bb837dcb07fdb32df6f6ca34ee737c6253da8fa3fcdaab25cb6617eb"
+    },
+    {
+      "source": "resources/js/components/Toaster/Toaster.tsx",
+      "target": "src/components/Toaster/Toaster.tsx",
+      "sha256": "fcffc2e0b83a5f0ba31a123fa4815e567b5089162b13311125618175c64a66df"
+    },
+    {
+      "source": "resources/js/components/Toaster/index.ts",
+      "target": "src/components/Toaster/index.ts",
+      "sha256": "d2007478bd5c543eec690afe8d405456efb4ba54916608d909b3211b8aa6dd67"
+    },
+    {
+      "source": "resources/js/components/Wizard/Wizard.test.tsx",
+      "target": "src/components/Wizard/Wizard.test.tsx",
+      "sha256": "9a9246658655016d172e915639b833505ba5b49aac4dcbc031994302050838a9"
+    },
+    {
+      "source": "resources/js/components/Wizard/index.tsx",
+      "target": "src/components/Wizard/index.tsx",
+      "sha256": "ca572aa53708fe35731987d1cc6a51e5ae46c47942a22da4852de1366dd04edc"
+    },
+    {
+      "source": "resources/js/components/Wizard/wizard.css",
+      "target": "src/components/Wizard/wizard.css",
+      "sha256": "b5162d8732e5c5f4e51134747d6f1676d2150f4483b00b0e9714da09bbf1cfd0"
+    },
+    {
+      "source": "resources/js/components/index.ts",
+      "target": "src/components/index.ts",
+      "sha256": "3532906209f93fc601d5b32fc5813cfe250900d5bd50be16bb3a6c3cf0907daa"
+    },
+    {
+      "source": "resources/js/layouts/InboxBell.tsx",
+      "target": "src/layouts/InboxBell.tsx",
+      "sha256": "217bd820ea88aa631667297fe11611d56c8f6fbb15066b634212c1a31ab0b72b"
+    },
+    {
+      "source": "resources/js/layouts/PublicLayout.test.tsx",
+      "target": "src/layouts/PublicLayout.test.tsx",
+      "sha256": "68d13445c5f60b7373c087bdf0494fdf0884c90d7b6c31f606d8c1a5752767c2"
+    },
+    {
+      "source": "resources/js/layouts/PublicLayout.tsx",
+      "target": "src/layouts/PublicLayout.tsx",
+      "sha256": "9900ff7df413da792fbb7661f81abc9fba97ff7e510dc7d2936069511bc09b95"
+    },
+    {
+      "source": "resources/js/layouts/SupportBanner.test.tsx",
+      "target": "src/layouts/SupportBanner.test.tsx",
+      "sha256": "7bdf6b34bc001fc12bab855e79182a1b0013a0fcd476ceafe295650ee0cc855f"
+    },
+    {
+      "source": "resources/js/layouts/SupportBanner.tsx",
+      "target": "src/layouts/SupportBanner.tsx",
+      "sha256": "9f7b8bdb358e392de73839c356c0a7b8c0bd2f750207d090f49de85036f52144"
+    },
+    {
+      "source": "resources/js/layouts/WorkspaceLayout.test.tsx",
+      "target": "src/layouts/WorkspaceLayout.test.tsx",
+      "sha256": "cd5b5f8843d5d666ec6b2e368b64d2ae27bc6a942d2066928e4a3c22e133ed82"
+    },
+    {
+      "source": "resources/js/layouts/WorkspaceLayout.tsx",
+      "target": "src/layouts/WorkspaceLayout.tsx",
+      "sha256": "f09700b4d69ed9e25181f4933e210d540965923a9a7de990795d2848ca75a470"
+    },
+    {
+      "source": "resources/js/layouts/shell/AccountMenu.test.tsx",
+      "target": "src/layouts/shell/AccountMenu.test.tsx",
+      "sha256": "0c7f070ae7c58412fd5bc1653dee7d3a9040c3727e827eb584bdeb8fdae39623"
+    },
+    {
+      "source": "resources/js/layouts/shell/AccountMenu.tsx",
+      "target": "src/layouts/shell/AccountMenu.tsx",
+      "sha256": "0a3a8ee01d223426b13083a2d390c50371d690f9f1d18cbc9bff7b69fe26499b"
+    },
+    {
+      "source": "resources/js/layouts/shell/CommandPalette.test.tsx",
+      "target": "src/layouts/shell/CommandPalette.test.tsx",
+      "sha256": "a3179469b1cc73a8a6cf2af8396d310afb5309eaae9c1c35f62574d5ee9d92ee"
+    },
+    {
+      "source": "resources/js/layouts/shell/CommandPalette.tsx",
+      "target": "src/layouts/shell/CommandPalette.tsx",
+      "sha256": "30744e53bc5b6d160f6a0d03c2971fc1683d8f42218295a382e6bba647082b01"
+    },
+    {
+      "source": "resources/js/layouts/shell/Dock.test.tsx",
+      "target": "src/layouts/shell/Dock.test.tsx",
+      "sha256": "ff6723fd13d80d7dcd4c722e3e97a9b20cfb243d1ea276e53fd99fc88cfb28be"
+    },
+    {
+      "source": "resources/js/layouts/shell/Dock.tsx",
+      "target": "src/layouts/shell/Dock.tsx",
+      "sha256": "b764183eec9cc0cceba2ea53f1d2c0fcce0debf92bd40e2429a20e8aca020bd9"
+    },
+    {
+      "source": "resources/js/layouts/shell/NavCount.tsx",
+      "target": "src/layouts/shell/NavCount.tsx",
+      "sha256": "fd0b33f687ae1904f9ac6772ff51a2d377810a87a5a5016aeb981e63070ea3eb"
+    },
+    {
+      "source": "resources/js/layouts/shell/PinnedList.tsx",
+      "target": "src/layouts/shell/PinnedList.tsx",
+      "sha256": "9088c28ff61223578130d5852ce2f5a99b3ba838a403a94a6ea13a9e6610347c"
+    },
+    {
+      "source": "resources/js/layouts/shell/Sidebar.test.tsx",
+      "target": "src/layouts/shell/Sidebar.test.tsx",
+      "sha256": "039951645acd2a9ae8e30055991475d5f2321575bbebd50e7509f6b5bb8b0dde"
+    },
+    {
+      "source": "resources/js/layouts/shell/Sidebar.tsx",
+      "target": "src/layouts/shell/Sidebar.tsx",
+      "sha256": "bb10e22ac4a47661876c04f377e30173637e19fdd466ed64c39385a678f3f6d9"
+    },
+    {
+      "source": "resources/js/layouts/shell/TenantSwitcher.test.tsx",
+      "target": "src/layouts/shell/TenantSwitcher.test.tsx",
+      "sha256": "bf79c23d2cc51e3f378b267f50e43bb74cef8bd96bb404a91d768f5d39a456b9"
+    },
+    {
+      "source": "resources/js/layouts/shell/TenantSwitcher.tsx",
+      "target": "src/layouts/shell/TenantSwitcher.tsx",
+      "sha256": "ed43dc0676bc159ef6a46d757c89b2b927ee80fa8ef8a9f19bab88a99b18cfe9"
+    },
+    {
+      "source": "resources/js/layouts/shell/TopBar.test.tsx",
+      "target": "src/layouts/shell/TopBar.test.tsx",
+      "sha256": "ec68dd3c49d145b0efb45adc161703d5b56fe2fa2d8d70af77dda620dfc9846c"
+    },
+    {
+      "source": "resources/js/layouts/shell/TopBar.tsx",
+      "target": "src/layouts/shell/TopBar.tsx",
+      "sha256": "aaf6dbdc9d24873a69ae1f11cbfbaf83b6b81fef617044a19913c0cdb7b843aa"
+    },
+    {
+      "source": "resources/js/layouts/shell/WorkspaceLoading.tsx",
+      "target": "src/layouts/shell/WorkspaceLoading.tsx",
+      "sha256": "766a287c618695359cad5a23e9f685828a4fba0a6d2e169a0b97122101847011"
+    },
+    {
+      "source": "resources/js/layouts/shell/appFilter.ts",
+      "target": "src/layouts/shell/appFilter.ts",
+      "sha256": "611713bff585886a2b97ba1d6bf2ca63ae3167a1ed47b5674f832dcf9e8d12fa"
+    },
+    {
+      "source": "resources/js/layouts/shell/storage.ts",
+      "target": "src/layouts/shell/storage.ts",
+      "sha256": "7802fd67062e157a5d9a3df60a27f0ca9d57479d6de946800df23e1af4b4370f"
+    },
+    {
+      "source": "resources/js/layouts/shell/useDockPosition.test.ts",
+      "target": "src/layouts/shell/useDockPosition.test.ts",
+      "sha256": "7848d19d94122d0faa368a8ea8f3ee15ccd65e55cd7325bf97e225cddf19293f"
+    },
+    {
+      "source": "resources/js/layouts/shell/useDockPosition.ts",
+      "target": "src/layouts/shell/useDockPosition.ts",
+      "sha256": "be51cba00bfb30cec6fe4b3d9cebe449618fc58b0b1012d752b6ecb4307d7af8"
+    },
+    {
+      "source": "resources/js/layouts/shell/useNavigationBusy.test.ts",
+      "target": "src/layouts/shell/useNavigationBusy.test.ts",
+      "sha256": "7cce3de7776bd936b000f0b614cf3cc8cb703530744b74247dc1b85e26b1cd9a"
+    },
+    {
+      "source": "resources/js/layouts/shell/useNavigationBusy.ts",
+      "target": "src/layouts/shell/useNavigationBusy.ts",
+      "sha256": "670b3ba9cd0a8e3c44e0f671957750ec74b954bcce3dab0b9e90a94c837708cd"
+    },
+    {
+      "source": "resources/js/layouts/shell/usePageCycle.test.ts",
+      "target": "src/layouts/shell/usePageCycle.test.ts",
+      "sha256": "6fe6e0b7e1b393f6000b88c1c8274e6b9b880099b3948bfd24611712a3c2735a"
+    },
+    {
+      "source": "resources/js/layouts/shell/usePageCycle.ts",
+      "target": "src/layouts/shell/usePageCycle.ts",
+      "sha256": "52079c0120ca31f64ee137f4cd68536b76bf0d4461c6d4c415a080d5ef63da86"
+    }
+  ]
+}

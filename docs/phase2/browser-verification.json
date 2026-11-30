@@ -1,0 +1,138 @@
+{
+  "report": "test-results/browser-results-matrix-final.json",
+  "stats": {
+    "startTime": "2026-11-30T14:31:26.396Z",
+    "duration": 174944.78,
+    "expected": 360,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "projects": {
+    "desktop-light": {
+      "passed": 90
+    },
+    "desktop-dark": {
+      "passed": 90
+    },
+    "phone-light": {
+      "passed": 90
+    },
+    "phone-dark": {
+      "passed": 90
+    }
+  },
+  "failures": [],
+  "axeScans": 504,
+  "axeViolations": 0,
+  "incompleteReport": "test-results/axe-incomplete-matrix-final.json",
+  "incompleteRuleOccurrences": {
+    "color-contrast": 102,
+    "label-content-name-mismatch": 16,
+    "aria-valid-attr-value": 12
+  },
+  "coveredFixtureInstances": 296,
+  "coveredRenderingNamesPerProject": {
+    "desktop-light": 107,
+    "desktop-dark": 107,
+    "phone-light": 107,
+    "phone-dark": 107
+  },
+  "coveredInteractionInstances": 176,
+  "negativeCSPProbes": [
+    {
+      "project": "desktop-light",
+      "observed": [
+        {
+          "directive": "script-src-elem",
+          "blockedURI": "inline",
+          "disposition": "enforce"
+        },
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "disposition": "enforce"
+        }
+      ],
+      "effects": {
+        "customProperty": ""
+      }
+    },
+    {
+      "project": "desktop-dark",
+      "observed": [
+        {
+          "directive": "script-src-elem",
+          "blockedURI": "inline",
+          "disposition": "enforce"
+        },
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "disposition": "enforce"
+        }
+      ],
+      "effects": {
+        "customProperty": ""
+      }
+    },
+    {
+      "project": "phone-light",
+      "observed": [
+        {
+          "directive": "script-src-elem",
+          "blockedURI": "inline",
+          "disposition": "enforce"
+        },
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "disposition": "enforce"
+        }
+      ],
+      "effects": {
+        "customProperty": ""
+      }
+    },
+    {
+      "project": "phone-dark",
+      "observed": [
+        {
+          "directive": "script-src-elem",
+          "blockedURI": "inline",
+          "disposition": "enforce"
+        },
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "disposition": "enforce"
+        }
+      ],
+      "effects": {
+        "customProperty": ""
+      }
+    }
+  ],
+  "canonicalGlyphGuard": "passed on all normal fixture states; unsupported visible-role regression passed in all four projects",
+  "shortNumericContrast": "actual opaque foreground/background requires >=4.5:1 for all visible toolbar counts and current pagination labels",
+  "sourceFiles": 458,
+  "sourceChangedDuringRun": [],
+  "evidence": [
+    "docs/phase2/evidence/data-table-desktop-dark.png",
+    "docs/phase2/evidence/data-table-desktop-light.png",
+    "docs/phase2/evidence/data-table-phone-dark.png",
+    "docs/phase2/evidence/data-table-phone-light.png",
+    "docs/phase2/evidence/drawer-open-desktop-dark.png",
+    "docs/phase2/evidence/drawer-open-desktop-light.png",
+    "docs/phase2/evidence/drawer-open-phone-dark.png",
+    "docs/phase2/evidence/drawer-open-phone-light.png",
+    "docs/phase2/evidence/field-desktop-dark.png",
+    "docs/phase2/evidence/field-desktop-light.png",
+    "docs/phase2/evidence/field-phone-dark.png",
+    "docs/phase2/evidence/field-phone-light.png",
+    "docs/phase2/evidence/gallery-desktop-dark.png",
+    "docs/phase2/evidence/gallery-desktop-light.png",
+    "docs/phase2/evidence/gallery-phone-dark.png",
+    "docs/phase2/evidence/gallery-phone-light.png"
+  ]
+}

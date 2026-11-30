@@ -1,0 +1,53 @@
+/* Gallery-owned presentation uses the same canonical runtime variables. */
+body { margin: 0; }
+.gallery-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--ui-space-4); padding: var(--ui-space-5) var(--ui-space-8); background: var(--ui-surface); border-bottom: var(--ui-border-width) solid var(--ui-line); }
+.gallery-wordmark { display: flex; align-items: center; gap: var(--ui-space-3); font-size: var(--ui-text-body-lg); font-weight: var(--ui-weight-semibold); text-decoration: none; color: var(--ui-ink); }
+.gallery-wordmark span { font-size: var(--ui-text-body); color: var(--ui-muted); padding-inline-start: var(--ui-space-3); border-inline-start: var(--ui-border-width) solid var(--ui-line); }
+.gallery-header nav { display: flex; gap: var(--ui-space-2); }
+.gallery-header nav a { padding: var(--ui-space-2) var(--ui-space-3); border-radius: var(--ui-radius-control); text-decoration: none; }
+.gallery-header nav a[aria-current] { background: var(--ui-soft); color: var(--ui-accent); font-weight: var(--ui-weight-semibold); }
+.gallery-main { max-width: var(--ui-container-wide, 90rem); margin-inline: auto; padding: var(--ui-space-8); }
+.gallery-intro { max-width: var(--ui-container-reading); margin-block: var(--ui-space-7) var(--ui-space-10); }
+.gallery-kicker { color: var(--ui-accent); letter-spacing: var(--ui-tracking-eyebrow); font-size: var(--ui-text-caption); font-weight: var(--ui-weight-semibold); }
+.gallery-intro h1 { font: var(--ui-weight-semibold) var(--ui-text-display)/var(--ui-leading-tight) var(--ui-font-display); letter-spacing: var(--ui-tracking-tight); margin-block: var(--ui-space-3); }
+.gallery-intro > p:last-child { color: var(--ui-muted); font-size: var(--ui-text-body-lg); line-height: var(--ui-leading-relaxed); }
+.gallery-index-head { display: flex; flex-wrap: wrap; gap: var(--ui-space-5); align-items: end; justify-content: space-between; margin-block-end: var(--ui-space-5); }
+.gallery-index-head > div { display: grid; gap: var(--ui-space-1); }
+.gallery-index-head > div span { color: var(--ui-muted); }
+.gallery-search { display: grid; gap: var(--ui-space-2); min-inline-size: min(100%, var(--ui-container-reading)); max-inline-size: 100%; }
+.gallery-search input { inline-size: 100%; }
+.gallery-catalog { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr)); gap: var(--ui-space-5); }
+.gallery-card { display: flex; flex-direction: column; padding: var(--ui-space-5); border: var(--ui-border-width) solid var(--ui-line); border-radius: var(--ui-radius-panel); background: var(--ui-surface); min-inline-size: 0; }
+.gallery-card-heading { display: flex; align-items: center; gap: var(--ui-space-3); }
+.gallery-card-heading h2 { font-size: var(--ui-text-body-lg); margin: 0; }
+.gallery-card-mark { display: grid; place-items: center; inline-size: var(--ui-space-8); block-size: var(--ui-space-8); border-radius: var(--ui-radius-control); background: var(--ui-soft); color: var(--ui-accent); }
+.gallery-card > p { color: var(--ui-muted); flex: 1; overflow-wrap: anywhere; }
+.gallery-variants { display: grid; grid-template-columns: 1fr 1fr; gap: var(--ui-space-2); margin-block: var(--ui-space-3); }
+.gallery-variants a { display: block; padding: var(--ui-space-2); border: var(--ui-border-width) solid var(--ui-line); border-radius: var(--ui-radius-control); text-align: center; text-decoration: none; }
+.gallery-variants a:hover { background: var(--ui-soft); }
+.gallery-card details { color: var(--ui-muted); font-size: var(--ui-text-caption); }
+.gallery-card summary { padding-block: var(--ui-space-2); }
+.gallery-card li { overflow-wrap: anywhere; }
+.gallery-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--ui-space-4); border-top: var(--ui-border-width) solid var(--ui-line); padding: var(--ui-space-5) var(--ui-space-8); color: var(--ui-muted); }
+.gallery-specimen { max-width: var(--ui-container-wide, 90rem); margin-inline: auto; padding: var(--ui-space-6); min-inline-size: 0; }
+.gallery-specimen-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--ui-space-3); margin-block-end: var(--ui-space-6); color: var(--ui-muted); }
+.gallery-specimen > h1 { font-size: var(--ui-text-display-sm); margin-block-end: var(--ui-space-5); }
+.gallery-stack { display: flex; flex-direction: column; gap: var(--ui-space-4); min-inline-size: 0; }
+.gallery-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ui-space-3); }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--ui-space-5); }
+.gallery-caption { color: var(--ui-muted); line-height: var(--ui-leading-relaxed); }
+.gallery-icon-grid { display: flex; flex-wrap: wrap; gap: var(--ui-space-5); }
+.gallery-icon-grid > * { display: grid; justify-items: center; gap: var(--ui-space-2); }
+.gallery-return { position: fixed; z-index: var(--ui-z-tooltip); inset-block-start: var(--ui-space-4); inset-inline-start: var(--ui-space-4); padding: var(--ui-space-2) var(--ui-space-3); border: var(--ui-border-width) solid var(--ui-line); border-radius: var(--ui-radius-control); background: var(--ui-surface); box-shadow: var(--ui-shadow-control); text-decoration: none; transform: translateY(calc(-100% - var(--ui-space-8))); }
+.gallery-return:focus-within { transform: none; }
+.gallery-shell-surface.ui-ws { display: block; position: relative; min-height: 0; padding: var(--ui-space-4); background: var(--ui-chrome-bg); }
+.gallery-shell-surface .ui-ws-topbar { position: relative; inset: auto; min-height: var(--ui-layout-topbar-height); }
+.gallery-sidebar-preview .ui-ws-sidebar { position: relative; inset: auto; display: flex; height: var(--ui-container-reading); max-height: 60vh; transform: none; }
+.gallery-loading-preview { position: relative; min-height: var(--ui-container-reading); }
+@media (max-width: 44rem) {
+  .gallery-header, .gallery-main, .gallery-footer, .gallery-specimen { padding: var(--ui-space-4); }
+  .gallery-intro { margin-block: var(--ui-space-5) var(--ui-space-7); }
+  .gallery-intro h1 { font-size: var(--ui-text-display-sm); }
+  .gallery-index-head { align-items: stretch; }
+  .gallery-search { inline-size: 100%; }
+}

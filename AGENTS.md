@@ -1,0 +1,39 @@
+# Gorazana UI kit instructions
+
+## Approved scope
+
+Work from the approved `gorazana/core` plan in `docs/ui-react-plan.md`,
+`docs/ui/phase0/`, and `docs/ui/phase1/` at `v0.3.0` or a later approved revision.
+The Phase 2 source census remains pinned to the revision recorded in this
+repository's inventory.
+
+Phase 2 includes every shared Core component and layout, compiled Tailwind over
+the canonical tokens, adapted shadcn behind kit-owned APIs, the current visual
+appearance, strict-CSP checks for every primitive, axe checks, and the complete
+light/dark phone/desktop gallery. Stop at the end of Phase 2 for owner review.
+Do not convert package pages or begin the later renderer and installer phases
+without a new owner instruction.
+
+## Commit and push checkpoints
+
+After every completed component group, commit **and push** the checkpoint.
+During sustained work, push at least every few hours. A local commit alone is
+not a saved checkpoint.
+
+If main is not ready, commit and push the work in progress to a separate branch.
+Preserve concurrent work and report the branch and exact pushed SHA. Do not
+leave the only copy of a component group in a local working directory.
+
+## Verification and handoff
+
+Run the checks appropriate to each change. Final Phase 2 acceptance requires
+green CI on the exact pushed SHA, covering the build, unit tests, inventory,
+packed consumer, production gallery, strict CSP, and axe checks. Preserve the
+scope and qualifications of the manual accessibility review.
+
+CI prefers `GORAZANA_CI_TOKEN`, then `GORAZANA_READ_TOKEN`; its own-repository
+checkout can use the job's `github.token` when neither secret is configured.
+Keep checkout credentials out of the working tree and never record token values.
+
+Report pass/fail per acceptance item, the pinned source revision, the exact
+published kit SHA, and the hosted CI run. Stop before package conversion.

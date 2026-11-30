@@ -19,10 +19,59 @@ npm run gallery
 npm run test:browser
 ```
 
+For a fresh browser-test machine, first run
+`npx playwright install --with-deps chromium`. `npm run verify` runs the package
+build, unit tests, independent inventory check, isolated package consumer and
+the complete production-browser suite. The browser suite builds and starts its
+own production gallery server.
+
 The production gallery runs at `http://127.0.0.1:4173`. Browser tests use the
 production build and strict CSP; the Vite development server is not acceptance
 evidence. The gallery lists every source component, including direct-only exports,
 and provides light/dark and phone/desktop fixtures.
+
+The four variant links request a real preview window at **1366 × 900** or
+**390 × 844**. Browser window restrictions may open a tab instead; each ordinary
+specimen reports its actual viewport width. The acceptance suite always uses
+real browser viewports at the stated sizes, not a query parameter or a narrow
+container inside a desktop page.
+
+Full-layout specimens keep their canvas unobstructed. Close the preview window
+or use browser Back to return; a keyboard-focusable gallery link is also revealed
+at the top when tabbed to.
+
+## Consuming the built kit
+
+This private repository is not published to the public npm registry. Build and
+pack it with `npm run build && npm pack`, then install the resulting archive in
+the host. React, React DOM and Inertia are peer dependencies. The package ships
+ES modules, ES2020-compatible TypeScript declarations, compiled CSS, role icons,
+identity assets and the existing locales.
+
+```tsx
+import { Button, Field, FormActions, FormStack } from '@gorazana/ui-react'
+import '@gorazana/ui-react/styles.css'
+
+export function Example() {
+  return (
+    <FormStack onSubmit={event => event.preventDefault()}>
+      <Field id="team-name" name="name" label="Team name" required />
+      <FormActions><Button type="submit" label="Save team" /></FormActions>
+    </FormStack>
+  )
+}
+```
+
+Serve the packaged `dist/brand` directory at the host's `/brand` path. Load the
+external kit stylesheet before mounting geometry-dependent components. Shells,
+Help, routed actions and feedback consume the existing typed Inertia host props
+and authorized route map; `gallery/main.tsx` demonstrates that integration with
+synthetic data. The host supplies real routes, CSRF protection and authorization.
+
+The React composition surface is for the kit and its plugins. Application modules
+use Core's neutral page descriptions; they do not gain a React or CSS escape
+hatch from this package. Production description renderers and installer wiring
+belong to later phases.
 
 ## Source and scope
 
@@ -35,3 +84,8 @@ See [the inventory](docs/phase2/component-inventory.md) and
 Phase 3 page-schema renderers, the complete special-workspace plugins, installer
 discovery and package conversion remain later work. This repository's gallery
 uses synthetic data; authorization remains the host application's responsibility.
+
+See [the Phase 2 verification report](docs/phase2/README.md),
+[the architecture](docs/phase2/architecture.md),
+[coverage ledger](docs/phase2/coverage.json) and
+[behavior contract](UX-CONTRACT.md) for ownership and verification details.

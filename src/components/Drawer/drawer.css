@@ -1,0 +1,22 @@
+/* Keep the established right-hand sheet while native showModal supplies
+ * background inertness and stacking, without a runtime scroll-lock style. */
+dialog.ui-drawer {
+  position: fixed;
+  inset-block: 0;
+  inset-inline-start: auto;
+  inset-inline-end: 0;
+  margin: 0;
+  padding: 0;
+  max-inline-size: 100%;
+  max-block-size: none;
+  height: 100dvh;
+  border: 0;
+  border-inline-start: var(--ui-border-width) solid var(--ui-line);
+}
+dialog.ui-drawer:not([open]) { display: none; }
+dialog.ui-drawer::backdrop {
+  background: color-mix(in oklab, var(--ui-palette-primary-950) 28%, transparent);
+  backdrop-filter: blur(2px);
+  animation: ui-fade-in var(--ui-duration-panel) var(--ui-ease-enter);
+}
+.ui-drawer-layer:has(dialog[open]) > .ui-drawer-backdrop { visibility: hidden; }
