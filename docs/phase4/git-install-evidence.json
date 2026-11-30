@@ -1,0 +1,80 @@
+{
+  "verification": "Phase 4 local Git installation and module contract",
+  "publishedKitCandidate": "6c8afc8b7614741216fd76ff90637fe87a162184",
+  "npm": {
+    "result": "pass",
+    "scope": "pristine local Git remote installed by npm and compiled by Vite",
+    "revision": "6c8afc8b7614741216fd76ff90637fe87a162184",
+    "node": "v24.22.3",
+    "npm": "11.19.1",
+    "package": "@gorazana/ui-react",
+    "version": "0.2.0",
+    "contractDigest": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+    "entry": "core/resources/js/app.tsx",
+    "workspaceChunks": 7,
+    "checks": [
+      "Git prepare from source",
+      "exact revision in npm lock",
+      "installed manifest",
+      "strict public registry and virtual loader composition",
+      "Core app entry and CSS",
+      "lazy workspace chunks"
+    ],
+    "mode": "local bare Git mirror of repository objects; offline npm dependency cache",
+    "invocation": "npm_config_offline=true node scripts/verify-git-install.mjs 6c8afc8b7614741216fd76ff90637fe87a162184"
+  },
+  "installedClientManifest": {
+    "packageExport": "@gorazana/ui-react/client-manifest.json",
+    "bytes": 18901,
+    "sha256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f",
+    "matchesCandidateSourceBytes": true
+  },
+  "go": {
+    "version": "go1.26.11 linux/amd64",
+    "moduleConsumer": "disposable standalone Go module",
+    "gitTransport": "local bare Git mirror of the candidate",
+    "goWork": "off",
+    "goModReplacements": [],
+    "coreVersion": "v0.3.0",
+    "coreRevision": "aa5c7fd8a546c403e655b6eba0f49dcb034a15d9",
+    "coreSource": "cached dependencies with tagged Core source provenance",
+    "fixtureMinimumKitVersion": "v0.0.0-20261130181142-cfce4e09611b",
+    "selectedModules": [
+      {
+        "Path": "github.com/gorazana/ui-react",
+        "Version": "v0.0.0-20261130184337-6c8afc8b7614",
+        "GoVersion": "1.26.11",
+        "Sum": "h1:b9/39oTAfqTgRMIS318iGKbRm6sABeex80QjbfGEFZ8=",
+        "GoModSum": "h1:u4isWhGPqh9FbaAeQkZDBN3U4jf1mtyurgFPqBAXC/s="
+      },
+      {
+        "Path": "github.com/gorazana/ui-react/fixtures/described-module",
+        "Version": "v0.0.0-20261130184337-6c8afc8b7614",
+        "GoVersion": "1.26.11",
+        "Sum": "h1:pd5kYswCX7jSQ9mvrHXZjtq1lQHQG/0k6yC1atGbK9w=",
+        "GoModSum": "h1:dB5ttcsfZx2qbn3NOo3WiX8IkmgJ2GXu5qILOK5So0g="
+      }
+    ],
+    "get": "go get github.com/gorazana/ui-react/fixtures/described-module@6c8afc8b7614741216fd76ff90637fe87a162184 github.com/gorazana/ui-react@6c8afc8b7614741216fd76ff90637fe87a162184",
+    "test": "go test -count=1 -run ^TestInstalledModuleBootCompilesDescribedList$ -v github.com/gorazana/ui-react/fixtures/described-module",
+    "clientManifestSource": "copied directly from the prepared npm consumer during this install and supplied via GORAZANA_UI_REACT_CLIENT_MANIFEST",
+    "testOutput": [
+      "=== RUN   TestInstalledModuleBootCompilesDescribedList",
+      "--- PASS: TestInstalledModuleBootCompilesDescribedList (0.00s)",
+      "PASS",
+      "ok  \tgithub.com/gorazana/ui-react/fixtures/described-module\t0.024s"
+    ]
+  },
+  "regression": {
+    "previousCandidate": "0bf67ac0c54610d826c0854b25584e105979394a",
+    "originalImportOnlyConsumer": "pass",
+    "strictRegistryComposition": "failed TS2322, virtual workspace loader map may omit an installed key",
+    "correctedCandidate": "pass"
+  },
+  "separateAcceptance": [
+    "Authenticated private Git installation in hosted CI",
+    "Core CLI new --ui react and ui use react",
+    "Browser rendering of the fixture in a generated Core application",
+    "pnpm lifecycle if supported by C1"
+  ]
+}

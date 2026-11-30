@@ -28,6 +28,18 @@ Plan: `docs/phase3/PLAN.md`.
 | Dashboard | `9b4af4ed20b3494350c87973ffb940cbd7825b3a` | 5 dashboard tests | `a1/ui-phase3-4` |
 | Settings | `f10ef213b308ed684d94ececfb186932647e0185` | 4 settings tests + typecheck | `a1/ui-phase3-4` |
 | Wizard | `d538ffbc81cc8a45999825e485bb3c015a9b5641` | 6 wizard tests + typecheck | `a1/ui-phase3-4` |
+| Shared surface/install contract | `0bf67ac0c54610d826c0854b25584e105979394a` | 5 surface, 21 runtime, 15 installer tests; production build | `a1/ui-phase3-4` |
+| List | `4683b1e844ba9ddd8ae15be990720d8a4855ad35` | 9 list tests + 5 detail tests; paging/export regression proof | `a1/ui-phase3-4` |
+| Strict Git consumer | `6c8afc8b7614741216fd76ff90637fe87a162184` | Pristine npm Git prepare + Vite, exact Go fixture and installed manifest | `a1/ui-phase3-4` |
+| scheduling workspace | `df2b6d089a706baddc2007c0a11c4fc61d05e72c` | Shared 14-test workspace suite and typecheck | `a1/ui-phase3-4` |
+| timetable workspace | `d8bcf9e6a30fe98cf4dd0b930a6e538d8e399467` | Shared 14-test workspace suite and typecheck | `a1/ui-phase3-4` |
+| task_board workspace | `f4089795e666959e4632cc9278cdf98d6e11b8df` | Shared 14-test workspace suite and typecheck | `a1/ui-phase3-4` |
+| cms workspace | `21c134f4df4d0b06420be6626f30ec58271deae6` | Shared 14-test workspace suite and typecheck | `a1/ui-phase3-4` |
+| document workspace | `b09fb45504de365f57793765e5e9a26fb07da4a9` | Shared 14-test workspace suite and typecheck | `a1/ui-phase3-4` |
+| report workspace | `6d2bc9b5faf3735ecc43ae902a484f039d7b5586` | Shared 14-test workspace suite and typecheck | `a1/ui-phase3-4` |
+| branding workspace | `a554bb0002ba2b44fbd67ef55fb200d7021bddec` | Shared 14-test workspace suite and typecheck | `a1/ui-phase3-4` |
+| Exact numeric/phone chart review | `24c415a9f50d95b5d45aaf2fafe528ac8923d492` | 16 focused tests and typecheck | `a1/ui-phase3-4` |
+| Current-control confirmation review | `b30f4e314d4ceb11aca3187a0a758a67e3c93f43` | 55 focused tests, no unhandled errors; typecheck | `a1/ui-phase3-4` |
 
 ## Renderer checkpoints in progress
 
@@ -37,8 +49,22 @@ Plan: `docs/phase3/PLAN.md`.
   and accessibility checks are pending the shared Phase 3 suite.
 - Detail: 5 targeted tests passed, including independent related lists and
   cancellation. Dashboard: 5 targeted tests passed, including all widget types.
-- List and workspace implementation are integration WIP; do not treat their
-  source presence as acceptance evidence.
+- List and all seven workspace APIs/skeletons are pushed with targeted tests.
+  Production evidence is being refreshed after numeric and accessibility review.
 - Runtime review reproduced and fixed pending navigation/drawer races, a keyed
   named-action lookup and premature pending-state clearing. Regression tests
   preserve these cases. No Core schema or authorization policy was changed.
+
+## Installation delivery and final gates
+
+- C1 handoff delivered with immutable source links in
+  https://github.com/gorazana/ui-react/issues/1#issuecomment-7288187159.
+  The strict consumer correction and same-SHA Go fixture proof were delivered in
+  https://github.com/gorazana/ui-react/issues/1#issuecomment-7288420708.
+- Local Git preparation evidence is `docs/phase4/git-install-evidence.json`.
+  It is explicitly separate from authenticated private Git and real CLI proof.
+- One local browser candidate passed 72 tests and 88 axe scans. Review then
+  fixed precision and phone chart text. A subsequent run found one 100.9 ms
+  local paint sample; investigate it without relaxing the 100 ms gate.
+- Final acceptance requires exact-SHA hosted kit/renderer/installation checks
+  and C1's actual new-app `--ui react` proof. These are not yet closed.
