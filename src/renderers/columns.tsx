@@ -12,12 +12,29 @@ export function displayValue(value: unknown): string {
 
 const decimal = /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/u
 
-function formatDecimal(value: unknown, locale: string, options: Intl.NumberFormatOptions): string {
-  if (typeof value === 'number' && Number.isFinite(value)) return new Intl.NumberFormat(locale, options).format(value)
+// Only formatting configuration is retained across pages. Number and date
+// formatters have separate FIFO limits; row values never enter these caches.
+const numberFormats = new Map<string, Intl.NumberFormat>()
+const dateFormats = new Map<string, Intl.DateTimeFormat>()
+const maxFormatsPerFamily = 64
+
+function cachedFormat<T>(formats: Map<string, T>, key: string, create: () => T): T {
+  const existing = formats.get(key)
+  if (existing !== undefined) return existing
+  const format = create()
+  if (formats.size === maxFormatsPerFamily) formats.delete(formats.keys().next().value!)
+  formats.set(key, format)
+  return format
+}
+
+function formatDecimal(value: unknown, locale: string, digits: number, currency?: string): string {
+  const formatter = cachedFormat(numberFormats, JSON.stringify([locale, digits, currency]), () =>
+    new Intl.NumberFormat(locale, { maximumFractionDigits: digits, ...(currency === undefined ? {} : { style: 'currency', currency }) }))
+  if (typeof value === 'number' && Number.isFinite(value)) return formatter.format(value)
   if (typeof value !== 'string' || !decimal.test(value) || !Number.isFinite(Number(value))) throw new Error('Invalid numeric column')
   // ECMA-402 accepts decimal strings as exact inputs. The ES2020 TypeScript
   // overload omits string; preserve the wire spelling through Intl rounding.
-  const format = new Intl.NumberFormat(locale, options).format as (value: number | string) => string
+  const format = formatter.format as (value: number | string) => string
   return format(value)
 }
 
@@ -32,7 +49,7 @@ export function ColumnRenderer({ column, options, value, locale, timeZone }: Col
         : <span className="ui-renderer-cell-text">{text}</span>
     }
     case 'react.column.number': {
-      return <span>{formatDecimal(value, locale, { maximumFractionDigits: (options as NumberColumnOptions).fractionDigits })}</span>
+      return <span>{formatDecimal(value, locale, (options as NumberColumnOptions).fractionDigits)}</span>
     }
     case 'react.column.boolean': {
       const option = options as BooleanColumnOptions
@@ -45,16 +62,18 @@ export function ColumnRenderer({ column, options, value, locale, timeZone }: Col
     }
     case 'react.column.date': {
       if (typeof value !== 'string') throw new Error('Invalid date column')
-      const date = new Date((options as DateColumnOptions).kind === 'date' ? `${value}T12:00:00Z` : value)
+      const kind = (options as DateColumnOptions).kind
+      const date = new Date(kind === 'date' ? `${value}T12:00:00Z` : value)
       if (Number.isNaN(date.getTime())) return <span>{value}</span>
-      return <time dateTime={value}>{new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeZone: (options as DateColumnOptions).kind === 'date' ? 'UTC' : timeZone,
-        ...((options as DateColumnOptions).kind === 'datetime' ? { timeStyle: 'short' as const } : {}) }).format(date)}</time>
+      const zone = kind === 'date' ? 'UTC' : timeZone
+      const format = cachedFormat(dateFormats, JSON.stringify([locale, kind, zone]), () =>
+        new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeZone: zone, ...(kind === 'datetime' ? { timeStyle: 'short' } : {}) }))
+      return <time dateTime={value}>{format.format(date)}</time>
     }
     case 'react.column.money': {
       const money = record(value)
       if (typeof money.amount !== 'string' || typeof money.currency !== 'string') throw new Error('Invalid money column')
-      return <span>{formatDecimal(money.amount, locale, { style: 'currency', currency: money.currency,
-        maximumFractionDigits: (options as MoneyColumnOptions).fractionDigits })}</span>
+      return <span>{formatDecimal(money.amount, locale, (options as MoneyColumnOptions).fractionDigits, money.currency)}</span>
     }
     default: throw new Error(`Unavailable column renderer: ${column.type.id}`)
   }
