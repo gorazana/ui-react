@@ -1,0 +1,3286 @@
+{
+  "kitCommit": "7e86e82a0e1792a77e8ca43f9f9e47ae6e458c7c",
+  "scope": "local production Chromium, serial loopback fixture",
+  "playwrightStats": {
+    "startTime": "2026-11-30T18:55:53.650Z",
+    "duration": 206725.466,
+    "expected": 72,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "projects": {
+    "desktop-light": {
+      "feedback": {
+        "method": "trusted input/click event.timeStamp to second requestAnimationFrame; committed UI checked at first frame",
+        "samples": [
+          {
+            "kind": "selection",
+            "ms": 23.80000000447035,
+            "dispatchDelayMs": 4.5,
+            "firstFrameMs": 20.80000000447035,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 24.5,
+            "dispatchDelayMs": 1.2999999970197678,
+            "firstFrameMs": 10.799999997019768,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 17.399999998509884,
+            "dispatchDelayMs": 1,
+            "firstFrameMs": 8.299999997019768,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 22.200000002980232,
+            "dispatchDelayMs": 2.5,
+            "firstFrameMs": 9.700000002980232,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 25,
+            "dispatchDelayMs": 0.3999999985098839,
+            "firstFrameMs": 11.899999998509884,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 24,
+            "dispatchDelayMs": 0.29999999701976776,
+            "firstFrameMs": 10.100000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 30.80000000447035,
+            "dispatchDelayMs": 0.20000000298023224,
+            "firstFrameMs": 14.5,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 49,
+            "dispatchDelayMs": 0.20000000298023224,
+            "firstFrameMs": 11.300000004470348,
+            "stateVisible": true,
+            "serverReplies": 0
+          }
+        ],
+        "maxMs": 100
+      },
+      "javascript": {
+        "source": "renderer-dist",
+        "manifestEntry": "list.html",
+        "networkVerified": true,
+        "chunks": [
+          {
+            "file": "assets/list-CBvw6nt0.js",
+            "bytes": 46,
+            "gzipBytes": 66,
+            "eager": true,
+            "requested": true
+          },
+          {
+            "file": "assets/mount-lBPDtz7I.js",
+            "bytes": 583872,
+            "gzipBytes": 172289,
+            "eager": true,
+            "requested": true
+          }
+        ],
+        "gzipBytes": 172355,
+        "limit": 180000
+      },
+      "millionRows": {
+        "database": {
+          "ready": true,
+          "sqlite": "3.53.1",
+          "records": 1000000
+        },
+        "browser": "158.0.8127.0",
+        "node": "v24.22.3",
+        "platform": "linux",
+        "fixture": "fixture.records.list",
+        "initialJS": {
+          "source": "renderer-dist",
+          "manifestEntry": "list.html",
+          "networkVerified": true,
+          "chunks": [
+            {
+              "file": "assets/list-CBvw6nt0.js",
+              "bytes": 46,
+              "gzipBytes": 66,
+              "eager": true,
+              "requested": true
+            },
+            {
+              "file": "assets/mount-lBPDtz7I.js",
+              "bytes": 583872,
+              "gzipBytes": 172289,
+              "eager": true,
+              "requested": true
+            }
+          ],
+          "gzipBytes": 172355,
+          "limit": 180000
+        },
+        "samples": [
+          {
+            "kind": "selection",
+            "ms": 23.80000000447035,
+            "dispatchDelayMs": 4.5,
+            "firstFrameMs": 20.80000000447035,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 24.5,
+            "dispatchDelayMs": 1.2999999970197678,
+            "firstFrameMs": 10.799999997019768,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 17.399999998509884,
+            "dispatchDelayMs": 1,
+            "firstFrameMs": 8.299999997019768,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 22.200000002980232,
+            "dispatchDelayMs": 2.5,
+            "firstFrameMs": 9.700000002980232,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 25,
+            "dispatchDelayMs": 0.3999999985098839,
+            "firstFrameMs": 11.899999998509884,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 24,
+            "dispatchDelayMs": 0.29999999701976776,
+            "firstFrameMs": 10.100000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 30.80000000447035,
+            "dispatchDelayMs": 0.20000000298023224,
+            "firstFrameMs": 14.5,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 49,
+            "dispatchDelayMs": 0.20000000298023224,
+            "firstFrameMs": 11.300000004470348,
+            "stateVisible": true,
+            "serverReplies": 0
+          }
+        ],
+        "entries": [
+          {
+            "label": "initial",
+            "responseBytes": 34252,
+            "keys": [
+              "rec_01",
+              "rec_02",
+              "rec_04",
+              "rec_05",
+              "rec_06",
+              "rec_07",
+              "rec_08",
+              "rec_09",
+              "rec_10",
+              "rec_11",
+              "rec_12",
+              "rec_13",
+              "rec_14",
+              "rec_15",
+              "rec_16",
+              "rec_17",
+              "rec_18",
+              "rec_19",
+              "rec_20",
+              "rec_21",
+              "rec_22",
+              "rec_23",
+              "rec_24",
+              "rec_25",
+              "rec_26"
+            ],
+            "total": 1000000,
+            "page": 1,
+            "hasNext": true,
+            "explain": [
+              "SCAN records USING INDEX records_name"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "keyset-next",
+            "responseBytes": 24551,
+            "keys": [
+              "rec_27",
+              "rec_28",
+              "rec_29",
+              "rec_30",
+              "rec_31",
+              "rec_32",
+              "rec_33",
+              "rec_34",
+              "rec_35",
+              "rec_36",
+              "rec_37",
+              "rec_38",
+              "rec_39",
+              "rec_40",
+              "rec_41",
+              "rec_42",
+              "rec_43",
+              "rec_44",
+              "rec_45",
+              "rec_46",
+              "rec_47",
+              "rec_48",
+              "rec_49",
+              "rec_50",
+              "rec_51"
+            ],
+            "total": 1000000,
+            "page": 2,
+            "hasNext": true,
+            "explain": [
+              "SEARCH records USING INDEX records_name (name>?)"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "keyset-previous",
+            "responseBytes": 24520,
+            "keys": [
+              "rec_01",
+              "rec_02",
+              "rec_04",
+              "rec_05",
+              "rec_06",
+              "rec_07",
+              "rec_08",
+              "rec_09",
+              "rec_10",
+              "rec_11",
+              "rec_12",
+              "rec_13",
+              "rec_14",
+              "rec_15",
+              "rec_16",
+              "rec_17",
+              "rec_18",
+              "rec_19",
+              "rec_20",
+              "rec_21",
+              "rec_22",
+              "rec_23",
+              "rec_24",
+              "rec_25",
+              "rec_26"
+            ],
+            "total": 1000000,
+            "page": 1,
+            "hasNext": true,
+            "explain": [
+              "SCAN records USING INDEX records_name"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "sort-name-descending",
+            "responseBytes": 24998,
+            "keys": [
+              "rec_03",
+              "rec_1000000",
+              "rec_999999",
+              "rec_999998",
+              "rec_999997",
+              "rec_999996",
+              "rec_999995",
+              "rec_999994",
+              "rec_999993",
+              "rec_999992",
+              "rec_999991",
+              "rec_999990",
+              "rec_999989",
+              "rec_999988",
+              "rec_999987",
+              "rec_999986",
+              "rec_999985",
+              "rec_999984",
+              "rec_999983",
+              "rec_999982",
+              "rec_999981",
+              "rec_999980",
+              "rec_999979",
+              "rec_999978",
+              "rec_999977"
+            ],
+            "total": 1000000,
+            "page": 1,
+            "hasNext": true,
+            "explain": [
+              "SCAN records USING INDEX records_name"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "far-record-search",
+            "responseBytes": 2463,
+            "keys": [
+              "rec_999999"
+            ],
+            "total": 1,
+            "page": 1,
+            "hasNext": false,
+            "explain": [
+              "SEARCH records USING INDEX records_name (name>? AND name<?)"
+            ],
+            "rowCount": 1,
+            "domRows": 1,
+            "domElements": 237
+          },
+          {
+            "label": "far-record-with-filter",
+            "responseBytes": 2526,
+            "keys": [
+              "rec_999999"
+            ],
+            "total": 1,
+            "page": 1,
+            "hasNext": false,
+            "explain": [
+              "SEARCH records USING INDEX records_status_name (status=? AND name>? AND name<?)"
+            ],
+            "rowCount": 1,
+            "domRows": 1,
+            "domElements": 237
+          },
+          {
+            "label": "filtered-empty",
+            "responseBytes": 1587,
+            "keys": [],
+            "total": 0,
+            "page": 1,
+            "hasNext": false,
+            "explain": [
+              "SEARCH records USING INDEX records_status_name (status=? AND name>? AND name<?)"
+            ],
+            "rowCount": 0,
+            "domRows": 0,
+            "domElements": 223
+          }
+        ]
+      },
+      "csv": {
+        "bytes": 132,
+        "rows": 1,
+        "eligibleBeforeSelection": 10,
+        "selectedBytes": 132,
+        "header": "\"name\",\"email\",\"status\",\"count\",\"date\",\"active\""
+      },
+      "axe": [
+        {
+          "file": "axe-branding-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-branding.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-cms-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-cms.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-dashboard.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-detail.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "tags": [
+                "cat.color",
+                "wcag2aa",
+                "wcag143",
+                "TTv5",
+                "TT13.c",
+                "EN-301-549",
+                "EN-9.1.4.3",
+                "ACT",
+                "RGAAv4",
+                "RGAA-3.2.1"
+              ],
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+              "nodes": [
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "18.0pt (24px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "3:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<h1 id=\"ui-page-_r_8_\">Record details</h1>",
+                  "target": [
+                    "#ui-page-_r_8_"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                },
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "10.5pt (14px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "4.5:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<span>Status</span>",
+                  "target": [
+                    ".ui-record-pills > .ui-renderer-status > span:nth-child(1)"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                },
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "10.5pt (14px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "4.5:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<span class=\"ui-status\" data-tone=\"success\">Active</span>",
+                  "target": [
+                    ".ui-record-pills > .ui-renderer-status > .ui-status[data-tone=\"success\"]"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                },
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "10.5pt (14px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "4.5:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<a href=\"/?record=rec_01&amp;kind=form\" class=\"ui-button\" data-emphasis=\"primary\">Edit record</a>",
+                  "target": [
+                    "a[href=\"/?record=rec_01&kind=form\"]"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "axe-document-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-document.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-drawer-validation.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "tags": [
+                "cat.color",
+                "wcag2aa",
+                "wcag143",
+                "TTv5",
+                "TT13.c",
+                "EN-301-549",
+                "EN-9.1.4.3",
+                "ACT",
+                "RGAAv4",
+                "RGAA-3.2.1"
+              ],
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+              "nodes": [
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "contrastRatio": 0,
+                        "fontSize": "18.0pt (24px)",
+                        "fontWeight": "normal",
+                        "messageKey": "bgGradient",
+                        "expectedContrastRatio": "3:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<div class=\"ui-drawer-head\">",
+                          "target": [
+                            ".ui-drawer-head"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a background gradient"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<h2 id=\"_r_2t_\" tabindex=\"-1\" data-drawer-title=\"\">Edit record</h2>",
+                  "target": [
+                    "#_r_2t_"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "axe-form.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-list.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-report-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-report.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-scheduling-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-scheduling.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-settings.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-task_board-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-task_board.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-timetable-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-timetable.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-wizard-review.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-wizard.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        }
+      ]
+    },
+    "desktop-dark": {
+      "feedback": {
+        "method": "trusted input/click event.timeStamp to second requestAnimationFrame; committed UI checked at first frame",
+        "samples": [
+          {
+            "kind": "selection",
+            "ms": 25.399999998509884,
+            "dispatchDelayMs": 4.899999998509884,
+            "firstFrameMs": 18.299999997019768,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 23.200000002980232,
+            "dispatchDelayMs": 0.29999999701976776,
+            "firstFrameMs": 9.299999997019768,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 35.899999998509884,
+            "dispatchDelayMs": 2.100000001490116,
+            "firstFrameMs": 14.700000002980232,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 23.69999999552965,
+            "dispatchDelayMs": 1.0999999940395355,
+            "firstFrameMs": 7.5999999940395355,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 30.100000001490116,
+            "dispatchDelayMs": 0.29999999701976776,
+            "firstFrameMs": 14.100000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 27.299999997019768,
+            "dispatchDelayMs": 0.19999999552965164,
+            "firstFrameMs": 11.099999994039536,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 24.799999997019768,
+            "dispatchDelayMs": 0.20000000298023224,
+            "firstFrameMs": 10.399999998509884,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 26.299999997019768,
+            "dispatchDelayMs": 0.10000000149011612,
+            "firstFrameMs": 13.200000002980232,
+            "stateVisible": true,
+            "serverReplies": 0
+          }
+        ],
+        "maxMs": 100
+      },
+      "javascript": {
+        "source": "renderer-dist",
+        "manifestEntry": "list.html",
+        "networkVerified": true,
+        "chunks": [
+          {
+            "file": "assets/list-CBvw6nt0.js",
+            "bytes": 46,
+            "gzipBytes": 66,
+            "eager": true,
+            "requested": true
+          },
+          {
+            "file": "assets/mount-lBPDtz7I.js",
+            "bytes": 583872,
+            "gzipBytes": 172289,
+            "eager": true,
+            "requested": true
+          }
+        ],
+        "gzipBytes": 172355,
+        "limit": 180000
+      },
+      "millionRows": {
+        "database": {
+          "ready": true,
+          "sqlite": "3.53.1",
+          "records": 1000000
+        },
+        "browser": "158.0.8127.0",
+        "node": "v24.22.3",
+        "platform": "linux",
+        "fixture": "fixture.records.list",
+        "initialJS": {
+          "source": "renderer-dist",
+          "manifestEntry": "list.html",
+          "networkVerified": true,
+          "chunks": [
+            {
+              "file": "assets/list-CBvw6nt0.js",
+              "bytes": 46,
+              "gzipBytes": 66,
+              "eager": true,
+              "requested": true
+            },
+            {
+              "file": "assets/mount-lBPDtz7I.js",
+              "bytes": 583872,
+              "gzipBytes": 172289,
+              "eager": true,
+              "requested": true
+            }
+          ],
+          "gzipBytes": 172355,
+          "limit": 180000
+        },
+        "samples": [
+          {
+            "kind": "selection",
+            "ms": 25.399999998509884,
+            "dispatchDelayMs": 4.899999998509884,
+            "firstFrameMs": 18.299999997019768,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 23.200000002980232,
+            "dispatchDelayMs": 0.29999999701976776,
+            "firstFrameMs": 9.299999997019768,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 35.899999998509884,
+            "dispatchDelayMs": 2.100000001490116,
+            "firstFrameMs": 14.700000002980232,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 23.69999999552965,
+            "dispatchDelayMs": 1.0999999940395355,
+            "firstFrameMs": 7.5999999940395355,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 30.100000001490116,
+            "dispatchDelayMs": 0.29999999701976776,
+            "firstFrameMs": 14.100000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 27.299999997019768,
+            "dispatchDelayMs": 0.19999999552965164,
+            "firstFrameMs": 11.099999994039536,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 24.799999997019768,
+            "dispatchDelayMs": 0.20000000298023224,
+            "firstFrameMs": 10.399999998509884,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 26.299999997019768,
+            "dispatchDelayMs": 0.10000000149011612,
+            "firstFrameMs": 13.200000002980232,
+            "stateVisible": true,
+            "serverReplies": 0
+          }
+        ],
+        "entries": [
+          {
+            "label": "initial",
+            "responseBytes": 34252,
+            "keys": [
+              "rec_01",
+              "rec_02",
+              "rec_04",
+              "rec_05",
+              "rec_06",
+              "rec_07",
+              "rec_08",
+              "rec_09",
+              "rec_10",
+              "rec_11",
+              "rec_12",
+              "rec_13",
+              "rec_14",
+              "rec_15",
+              "rec_16",
+              "rec_17",
+              "rec_18",
+              "rec_19",
+              "rec_20",
+              "rec_21",
+              "rec_22",
+              "rec_23",
+              "rec_24",
+              "rec_25",
+              "rec_26"
+            ],
+            "total": 1000000,
+            "page": 1,
+            "hasNext": true,
+            "explain": [
+              "SCAN records USING INDEX records_name"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "keyset-next",
+            "responseBytes": 24551,
+            "keys": [
+              "rec_27",
+              "rec_28",
+              "rec_29",
+              "rec_30",
+              "rec_31",
+              "rec_32",
+              "rec_33",
+              "rec_34",
+              "rec_35",
+              "rec_36",
+              "rec_37",
+              "rec_38",
+              "rec_39",
+              "rec_40",
+              "rec_41",
+              "rec_42",
+              "rec_43",
+              "rec_44",
+              "rec_45",
+              "rec_46",
+              "rec_47",
+              "rec_48",
+              "rec_49",
+              "rec_50",
+              "rec_51"
+            ],
+            "total": 1000000,
+            "page": 2,
+            "hasNext": true,
+            "explain": [
+              "SEARCH records USING INDEX records_name (name>?)"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "keyset-previous",
+            "responseBytes": 24520,
+            "keys": [
+              "rec_01",
+              "rec_02",
+              "rec_04",
+              "rec_05",
+              "rec_06",
+              "rec_07",
+              "rec_08",
+              "rec_09",
+              "rec_10",
+              "rec_11",
+              "rec_12",
+              "rec_13",
+              "rec_14",
+              "rec_15",
+              "rec_16",
+              "rec_17",
+              "rec_18",
+              "rec_19",
+              "rec_20",
+              "rec_21",
+              "rec_22",
+              "rec_23",
+              "rec_24",
+              "rec_25",
+              "rec_26"
+            ],
+            "total": 1000000,
+            "page": 1,
+            "hasNext": true,
+            "explain": [
+              "SCAN records USING INDEX records_name"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "sort-name-descending",
+            "responseBytes": 24998,
+            "keys": [
+              "rec_03",
+              "rec_1000000",
+              "rec_999999",
+              "rec_999998",
+              "rec_999997",
+              "rec_999996",
+              "rec_999995",
+              "rec_999994",
+              "rec_999993",
+              "rec_999992",
+              "rec_999991",
+              "rec_999990",
+              "rec_999989",
+              "rec_999988",
+              "rec_999987",
+              "rec_999986",
+              "rec_999985",
+              "rec_999984",
+              "rec_999983",
+              "rec_999982",
+              "rec_999981",
+              "rec_999980",
+              "rec_999979",
+              "rec_999978",
+              "rec_999977"
+            ],
+            "total": 1000000,
+            "page": 1,
+            "hasNext": true,
+            "explain": [
+              "SCAN records USING INDEX records_name"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "far-record-search",
+            "responseBytes": 2463,
+            "keys": [
+              "rec_999999"
+            ],
+            "total": 1,
+            "page": 1,
+            "hasNext": false,
+            "explain": [
+              "SEARCH records USING INDEX records_name (name>? AND name<?)"
+            ],
+            "rowCount": 1,
+            "domRows": 1,
+            "domElements": 237
+          },
+          {
+            "label": "far-record-with-filter",
+            "responseBytes": 2526,
+            "keys": [
+              "rec_999999"
+            ],
+            "total": 1,
+            "page": 1,
+            "hasNext": false,
+            "explain": [
+              "SEARCH records USING INDEX records_status_name (status=? AND name>? AND name<?)"
+            ],
+            "rowCount": 1,
+            "domRows": 1,
+            "domElements": 237
+          },
+          {
+            "label": "filtered-empty",
+            "responseBytes": 1587,
+            "keys": [],
+            "total": 0,
+            "page": 1,
+            "hasNext": false,
+            "explain": [
+              "SEARCH records USING INDEX records_status_name (status=? AND name>? AND name<?)"
+            ],
+            "rowCount": 0,
+            "domRows": 0,
+            "domElements": 223
+          }
+        ]
+      },
+      "csv": {
+        "bytes": 132,
+        "rows": 1,
+        "eligibleBeforeSelection": 10,
+        "selectedBytes": 132,
+        "header": "\"name\",\"email\",\"status\",\"count\",\"date\",\"active\""
+      },
+      "axe": [
+        {
+          "file": "axe-branding-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-branding.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-cms-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-cms.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-dashboard.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-detail.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "tags": [
+                "cat.color",
+                "wcag2aa",
+                "wcag143",
+                "TTv5",
+                "TT13.c",
+                "EN-301-549",
+                "EN-9.1.4.3",
+                "ACT",
+                "RGAAv4",
+                "RGAA-3.2.1"
+              ],
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+              "nodes": [
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "18.0pt (24px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "3:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<h1 id=\"ui-page-_r_8_\">Record details</h1>",
+                  "target": [
+                    "#ui-page-_r_8_"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                },
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "10.5pt (14px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "4.5:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<span>Status</span>",
+                  "target": [
+                    ".ui-record-pills > .ui-renderer-status > span:nth-child(1)"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                },
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "10.5pt (14px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "4.5:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<span class=\"ui-status\" data-tone=\"success\">Active</span>",
+                  "target": [
+                    ".ui-record-pills > .ui-renderer-status > .ui-status[data-tone=\"success\"]"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                },
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "10.5pt (14px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "4.5:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<a href=\"/?record=rec_01&amp;kind=form\" class=\"ui-button\" data-emphasis=\"primary\">Edit record</a>",
+                  "target": [
+                    "a[href=\"/?record=rec_01&kind=form\"]"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "axe-document-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-document.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-drawer-validation.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "tags": [
+                "cat.color",
+                "wcag2aa",
+                "wcag143",
+                "TTv5",
+                "TT13.c",
+                "EN-301-549",
+                "EN-9.1.4.3",
+                "ACT",
+                "RGAAv4",
+                "RGAA-3.2.1"
+              ],
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+              "nodes": [
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "contrastRatio": 0,
+                        "fontSize": "18.0pt (24px)",
+                        "fontWeight": "normal",
+                        "messageKey": "bgGradient",
+                        "expectedContrastRatio": "3:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<div class=\"ui-drawer-head\">",
+                          "target": [
+                            ".ui-drawer-head"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a background gradient"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<h2 id=\"_r_48_\" tabindex=\"-1\" data-drawer-title=\"\">Edit record</h2>",
+                  "target": [
+                    "#_r_48_"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "contrastRatio": 0,
+                        "fontSize": "22.5pt (30px)",
+                        "fontWeight": "normal",
+                        "messageKey": "elmPartiallyObscured",
+                        "expectedContrastRatio": "3:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<dialog class=\"ui-drawer\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"_r_48_\" open=\"\">",
+                          "target": [
+                            ".ui-drawer"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined because it's partially obscured by another element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<h1 id=\"ui-page-_r_49_\">Edit record</h1>",
+                  "target": [
+                    "#ui-page-_r_49_"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "axe-form.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-list.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-report-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-report.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-scheduling-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-scheduling.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-settings.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-task_board-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-task_board.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-timetable-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-timetable.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-wizard-review.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-wizard.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        }
+      ]
+    },
+    "phone-light": {
+      "feedback": {
+        "method": "trusted input/click event.timeStamp to second requestAnimationFrame; committed UI checked at first frame",
+        "samples": [
+          {
+            "kind": "selection",
+            "ms": 26.799999997019768,
+            "dispatchDelayMs": 3.600000001490116,
+            "firstFrameMs": 16.399999998509884,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 26.30000000447035,
+            "dispatchDelayMs": 1.1000000014901161,
+            "firstFrameMs": 11.600000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 24.600000001490116,
+            "dispatchDelayMs": 1.1999999955296516,
+            "firstFrameMs": 10.600000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 26,
+            "dispatchDelayMs": 1.1999999955296516,
+            "firstFrameMs": 9.600000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 26.900000005960464,
+            "dispatchDelayMs": 0.5,
+            "firstFrameMs": 12.900000005960464,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 29,
+            "dispatchDelayMs": 0.19999999552965164,
+            "firstFrameMs": 12.699999995529652,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 23.100000001490116,
+            "dispatchDelayMs": 0.8999999985098839,
+            "firstFrameMs": 9.5,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 30.799999997019768,
+            "dispatchDelayMs": 0.20000000298023224,
+            "firstFrameMs": 14.600000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          }
+        ],
+        "maxMs": 100
+      },
+      "javascript": {
+        "source": "renderer-dist",
+        "manifestEntry": "list.html",
+        "networkVerified": true,
+        "chunks": [
+          {
+            "file": "assets/list-CBvw6nt0.js",
+            "bytes": 46,
+            "gzipBytes": 66,
+            "eager": true,
+            "requested": true
+          },
+          {
+            "file": "assets/mount-lBPDtz7I.js",
+            "bytes": 583872,
+            "gzipBytes": 172289,
+            "eager": true,
+            "requested": true
+          }
+        ],
+        "gzipBytes": 172355,
+        "limit": 180000
+      },
+      "millionRows": {
+        "database": {
+          "ready": true,
+          "sqlite": "3.53.1",
+          "records": 1000000
+        },
+        "browser": "158.0.8127.0",
+        "node": "v24.22.3",
+        "platform": "linux",
+        "fixture": "fixture.records.list",
+        "initialJS": {
+          "source": "renderer-dist",
+          "manifestEntry": "list.html",
+          "networkVerified": true,
+          "chunks": [
+            {
+              "file": "assets/list-CBvw6nt0.js",
+              "bytes": 46,
+              "gzipBytes": 66,
+              "eager": true,
+              "requested": true
+            },
+            {
+              "file": "assets/mount-lBPDtz7I.js",
+              "bytes": 583872,
+              "gzipBytes": 172289,
+              "eager": true,
+              "requested": true
+            }
+          ],
+          "gzipBytes": 172355,
+          "limit": 180000
+        },
+        "samples": [
+          {
+            "kind": "selection",
+            "ms": 26.799999997019768,
+            "dispatchDelayMs": 3.600000001490116,
+            "firstFrameMs": 16.399999998509884,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 26.30000000447035,
+            "dispatchDelayMs": 1.1000000014901161,
+            "firstFrameMs": 11.600000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 24.600000001490116,
+            "dispatchDelayMs": 1.1999999955296516,
+            "firstFrameMs": 10.600000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 26,
+            "dispatchDelayMs": 1.1999999955296516,
+            "firstFrameMs": 9.600000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 26.900000005960464,
+            "dispatchDelayMs": 0.5,
+            "firstFrameMs": 12.900000005960464,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 29,
+            "dispatchDelayMs": 0.19999999552965164,
+            "firstFrameMs": 12.699999995529652,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 23.100000001490116,
+            "dispatchDelayMs": 0.8999999985098839,
+            "firstFrameMs": 9.5,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 30.799999997019768,
+            "dispatchDelayMs": 0.20000000298023224,
+            "firstFrameMs": 14.600000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          }
+        ],
+        "entries": [
+          {
+            "label": "initial",
+            "responseBytes": 34252,
+            "keys": [
+              "rec_01",
+              "rec_02",
+              "rec_04",
+              "rec_05",
+              "rec_06",
+              "rec_07",
+              "rec_08",
+              "rec_09",
+              "rec_10",
+              "rec_11",
+              "rec_12",
+              "rec_13",
+              "rec_14",
+              "rec_15",
+              "rec_16",
+              "rec_17",
+              "rec_18",
+              "rec_19",
+              "rec_20",
+              "rec_21",
+              "rec_22",
+              "rec_23",
+              "rec_24",
+              "rec_25",
+              "rec_26"
+            ],
+            "total": 1000000,
+            "page": 1,
+            "hasNext": true,
+            "explain": [
+              "SCAN records USING INDEX records_name"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "keyset-next",
+            "responseBytes": 24551,
+            "keys": [
+              "rec_27",
+              "rec_28",
+              "rec_29",
+              "rec_30",
+              "rec_31",
+              "rec_32",
+              "rec_33",
+              "rec_34",
+              "rec_35",
+              "rec_36",
+              "rec_37",
+              "rec_38",
+              "rec_39",
+              "rec_40",
+              "rec_41",
+              "rec_42",
+              "rec_43",
+              "rec_44",
+              "rec_45",
+              "rec_46",
+              "rec_47",
+              "rec_48",
+              "rec_49",
+              "rec_50",
+              "rec_51"
+            ],
+            "total": 1000000,
+            "page": 2,
+            "hasNext": true,
+            "explain": [
+              "SEARCH records USING INDEX records_name (name>?)"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "keyset-previous",
+            "responseBytes": 24520,
+            "keys": [
+              "rec_01",
+              "rec_02",
+              "rec_04",
+              "rec_05",
+              "rec_06",
+              "rec_07",
+              "rec_08",
+              "rec_09",
+              "rec_10",
+              "rec_11",
+              "rec_12",
+              "rec_13",
+              "rec_14",
+              "rec_15",
+              "rec_16",
+              "rec_17",
+              "rec_18",
+              "rec_19",
+              "rec_20",
+              "rec_21",
+              "rec_22",
+              "rec_23",
+              "rec_24",
+              "rec_25",
+              "rec_26"
+            ],
+            "total": 1000000,
+            "page": 1,
+            "hasNext": true,
+            "explain": [
+              "SCAN records USING INDEX records_name"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "sort-name-descending",
+            "responseBytes": 24998,
+            "keys": [
+              "rec_03",
+              "rec_1000000",
+              "rec_999999",
+              "rec_999998",
+              "rec_999997",
+              "rec_999996",
+              "rec_999995",
+              "rec_999994",
+              "rec_999993",
+              "rec_999992",
+              "rec_999991",
+              "rec_999990",
+              "rec_999989",
+              "rec_999988",
+              "rec_999987",
+              "rec_999986",
+              "rec_999985",
+              "rec_999984",
+              "rec_999983",
+              "rec_999982",
+              "rec_999981",
+              "rec_999980",
+              "rec_999979",
+              "rec_999978",
+              "rec_999977"
+            ],
+            "total": 1000000,
+            "page": 1,
+            "hasNext": true,
+            "explain": [
+              "SCAN records USING INDEX records_name"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "far-record-search",
+            "responseBytes": 2463,
+            "keys": [
+              "rec_999999"
+            ],
+            "total": 1,
+            "page": 1,
+            "hasNext": false,
+            "explain": [
+              "SEARCH records USING INDEX records_name (name>? AND name<?)"
+            ],
+            "rowCount": 1,
+            "domRows": 1,
+            "domElements": 237
+          },
+          {
+            "label": "far-record-with-filter",
+            "responseBytes": 2526,
+            "keys": [
+              "rec_999999"
+            ],
+            "total": 1,
+            "page": 1,
+            "hasNext": false,
+            "explain": [
+              "SEARCH records USING INDEX records_status_name (status=? AND name>? AND name<?)"
+            ],
+            "rowCount": 1,
+            "domRows": 1,
+            "domElements": 237
+          },
+          {
+            "label": "filtered-empty",
+            "responseBytes": 1587,
+            "keys": [],
+            "total": 0,
+            "page": 1,
+            "hasNext": false,
+            "explain": [
+              "SEARCH records USING INDEX records_status_name (status=? AND name>? AND name<?)"
+            ],
+            "rowCount": 0,
+            "domRows": 0,
+            "domElements": 223
+          }
+        ]
+      },
+      "csv": {
+        "bytes": 132,
+        "rows": 1,
+        "eligibleBeforeSelection": 10,
+        "selectedBytes": 132,
+        "header": "\"name\",\"email\",\"status\",\"count\",\"date\",\"active\""
+      },
+      "axe": [
+        {
+          "file": "axe-branding-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-branding.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-cms-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-cms.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-dashboard.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-detail.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "tags": [
+                "cat.color",
+                "wcag2aa",
+                "wcag143",
+                "TTv5",
+                "TT13.c",
+                "EN-301-549",
+                "EN-9.1.4.3",
+                "ACT",
+                "RGAAv4",
+                "RGAA-3.2.1"
+              ],
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+              "nodes": [
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "18.0pt (24px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "3:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<h1 id=\"ui-page-_r_8_\">Record details</h1>",
+                  "target": [
+                    "#ui-page-_r_8_"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                },
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "10.5pt (14px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "4.5:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<span>Status</span>",
+                  "target": [
+                    ".ui-record-pills > .ui-renderer-status > span:nth-child(1)"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                },
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "10.5pt (14px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "4.5:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<span class=\"ui-status\" data-tone=\"success\">Active</span>",
+                  "target": [
+                    ".ui-record-pills > .ui-renderer-status > .ui-status[data-tone=\"success\"]"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                },
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "10.5pt (14px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "4.5:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<a href=\"/?record=rec_01&amp;kind=form\" class=\"ui-button\" data-emphasis=\"primary\">Edit record</a>",
+                  "target": [
+                    "a[href=\"/?record=rec_01&kind=form\"]"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "axe-document-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-document.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-drawer-validation.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "tags": [
+                "cat.color",
+                "wcag2aa",
+                "wcag143",
+                "TTv5",
+                "TT13.c",
+                "EN-301-549",
+                "EN-9.1.4.3",
+                "ACT",
+                "RGAAv4",
+                "RGAA-3.2.1"
+              ],
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+              "nodes": [
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "contrastRatio": 0,
+                        "fontSize": "18.0pt (24px)",
+                        "fontWeight": "normal",
+                        "messageKey": "bgGradient",
+                        "expectedContrastRatio": "3:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<div class=\"ui-drawer-head\">",
+                          "target": [
+                            ".ui-drawer-head"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a background gradient"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<h2 id=\"_r_2a_\" tabindex=\"-1\" data-drawer-title=\"\">Edit record</h2>",
+                  "target": [
+                    "#_r_2a_"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "axe-form.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-list.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-report-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-report.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-scheduling-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-scheduling.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-settings.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-task_board-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-task_board.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-timetable-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-timetable.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-wizard-review.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-wizard.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        }
+      ]
+    },
+    "phone-dark": {
+      "feedback": {
+        "method": "trusted input/click event.timeStamp to second requestAnimationFrame; committed UI checked at first frame",
+        "samples": [
+          {
+            "kind": "selection",
+            "ms": 27.600000001490116,
+            "dispatchDelayMs": 5,
+            "firstFrameMs": 22.5,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 21,
+            "dispatchDelayMs": 1.7999999970197678,
+            "firstFrameMs": 10.600000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 26.299999997019768,
+            "dispatchDelayMs": 1,
+            "firstFrameMs": 9.899999998509884,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 25.30000000447035,
+            "dispatchDelayMs": 1,
+            "firstFrameMs": 9,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 24.700000002980232,
+            "dispatchDelayMs": 0.3999999985098839,
+            "firstFrameMs": 10,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 20.5,
+            "dispatchDelayMs": 0.4000000059604645,
+            "firstFrameMs": 7.100000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 22.299999997019768,
+            "dispatchDelayMs": 0.19999999552965164,
+            "firstFrameMs": 8,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 24.19999999552965,
+            "dispatchDelayMs": 0.19999999552965164,
+            "firstFrameMs": 8.899999998509884,
+            "stateVisible": true,
+            "serverReplies": 0
+          }
+        ],
+        "maxMs": 100
+      },
+      "javascript": {
+        "source": "renderer-dist",
+        "manifestEntry": "list.html",
+        "networkVerified": true,
+        "chunks": [
+          {
+            "file": "assets/list-CBvw6nt0.js",
+            "bytes": 46,
+            "gzipBytes": 66,
+            "eager": true,
+            "requested": true
+          },
+          {
+            "file": "assets/mount-lBPDtz7I.js",
+            "bytes": 583872,
+            "gzipBytes": 172289,
+            "eager": true,
+            "requested": true
+          }
+        ],
+        "gzipBytes": 172355,
+        "limit": 180000
+      },
+      "millionRows": {
+        "database": {
+          "ready": true,
+          "sqlite": "3.53.1",
+          "records": 1000000
+        },
+        "browser": "158.0.8127.0",
+        "node": "v24.22.3",
+        "platform": "linux",
+        "fixture": "fixture.records.list",
+        "initialJS": {
+          "source": "renderer-dist",
+          "manifestEntry": "list.html",
+          "networkVerified": true,
+          "chunks": [
+            {
+              "file": "assets/list-CBvw6nt0.js",
+              "bytes": 46,
+              "gzipBytes": 66,
+              "eager": true,
+              "requested": true
+            },
+            {
+              "file": "assets/mount-lBPDtz7I.js",
+              "bytes": 583872,
+              "gzipBytes": 172289,
+              "eager": true,
+              "requested": true
+            }
+          ],
+          "gzipBytes": 172355,
+          "limit": 180000
+        },
+        "samples": [
+          {
+            "kind": "selection",
+            "ms": 27.600000001490116,
+            "dispatchDelayMs": 5,
+            "firstFrameMs": 22.5,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 21,
+            "dispatchDelayMs": 1.7999999970197678,
+            "firstFrameMs": 10.600000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 26.299999997019768,
+            "dispatchDelayMs": 1,
+            "firstFrameMs": 9.899999998509884,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "selection",
+            "ms": 25.30000000447035,
+            "dispatchDelayMs": 1,
+            "firstFrameMs": 9,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 24.700000002980232,
+            "dispatchDelayMs": 0.3999999985098839,
+            "firstFrameMs": 10,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 20.5,
+            "dispatchDelayMs": 0.4000000059604645,
+            "firstFrameMs": 7.100000001490116,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 22.299999997019768,
+            "dispatchDelayMs": 0.19999999552965164,
+            "firstFrameMs": 8,
+            "stateVisible": true,
+            "serverReplies": 0
+          },
+          {
+            "kind": "input",
+            "ms": 24.19999999552965,
+            "dispatchDelayMs": 0.19999999552965164,
+            "firstFrameMs": 8.899999998509884,
+            "stateVisible": true,
+            "serverReplies": 0
+          }
+        ],
+        "entries": [
+          {
+            "label": "initial",
+            "responseBytes": 34252,
+            "keys": [
+              "rec_01",
+              "rec_02",
+              "rec_04",
+              "rec_05",
+              "rec_06",
+              "rec_07",
+              "rec_08",
+              "rec_09",
+              "rec_10",
+              "rec_11",
+              "rec_12",
+              "rec_13",
+              "rec_14",
+              "rec_15",
+              "rec_16",
+              "rec_17",
+              "rec_18",
+              "rec_19",
+              "rec_20",
+              "rec_21",
+              "rec_22",
+              "rec_23",
+              "rec_24",
+              "rec_25",
+              "rec_26"
+            ],
+            "total": 1000000,
+            "page": 1,
+            "hasNext": true,
+            "explain": [
+              "SCAN records USING INDEX records_name"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "keyset-next",
+            "responseBytes": 24551,
+            "keys": [
+              "rec_27",
+              "rec_28",
+              "rec_29",
+              "rec_30",
+              "rec_31",
+              "rec_32",
+              "rec_33",
+              "rec_34",
+              "rec_35",
+              "rec_36",
+              "rec_37",
+              "rec_38",
+              "rec_39",
+              "rec_40",
+              "rec_41",
+              "rec_42",
+              "rec_43",
+              "rec_44",
+              "rec_45",
+              "rec_46",
+              "rec_47",
+              "rec_48",
+              "rec_49",
+              "rec_50",
+              "rec_51"
+            ],
+            "total": 1000000,
+            "page": 2,
+            "hasNext": true,
+            "explain": [
+              "SEARCH records USING INDEX records_name (name>?)"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "keyset-previous",
+            "responseBytes": 24520,
+            "keys": [
+              "rec_01",
+              "rec_02",
+              "rec_04",
+              "rec_05",
+              "rec_06",
+              "rec_07",
+              "rec_08",
+              "rec_09",
+              "rec_10",
+              "rec_11",
+              "rec_12",
+              "rec_13",
+              "rec_14",
+              "rec_15",
+              "rec_16",
+              "rec_17",
+              "rec_18",
+              "rec_19",
+              "rec_20",
+              "rec_21",
+              "rec_22",
+              "rec_23",
+              "rec_24",
+              "rec_25",
+              "rec_26"
+            ],
+            "total": 1000000,
+            "page": 1,
+            "hasNext": true,
+            "explain": [
+              "SCAN records USING INDEX records_name"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "sort-name-descending",
+            "responseBytes": 24998,
+            "keys": [
+              "rec_03",
+              "rec_1000000",
+              "rec_999999",
+              "rec_999998",
+              "rec_999997",
+              "rec_999996",
+              "rec_999995",
+              "rec_999994",
+              "rec_999993",
+              "rec_999992",
+              "rec_999991",
+              "rec_999990",
+              "rec_999989",
+              "rec_999988",
+              "rec_999987",
+              "rec_999986",
+              "rec_999985",
+              "rec_999984",
+              "rec_999983",
+              "rec_999982",
+              "rec_999981",
+              "rec_999980",
+              "rec_999979",
+              "rec_999978",
+              "rec_999977"
+            ],
+            "total": 1000000,
+            "page": 1,
+            "hasNext": true,
+            "explain": [
+              "SCAN records USING INDEX records_name"
+            ],
+            "rowCount": 25,
+            "domRows": 25,
+            "domElements": 737
+          },
+          {
+            "label": "far-record-search",
+            "responseBytes": 2463,
+            "keys": [
+              "rec_999999"
+            ],
+            "total": 1,
+            "page": 1,
+            "hasNext": false,
+            "explain": [
+              "SEARCH records USING INDEX records_name (name>? AND name<?)"
+            ],
+            "rowCount": 1,
+            "domRows": 1,
+            "domElements": 237
+          },
+          {
+            "label": "far-record-with-filter",
+            "responseBytes": 2526,
+            "keys": [
+              "rec_999999"
+            ],
+            "total": 1,
+            "page": 1,
+            "hasNext": false,
+            "explain": [
+              "SEARCH records USING INDEX records_status_name (status=? AND name>? AND name<?)"
+            ],
+            "rowCount": 1,
+            "domRows": 1,
+            "domElements": 237
+          },
+          {
+            "label": "filtered-empty",
+            "responseBytes": 1587,
+            "keys": [],
+            "total": 0,
+            "page": 1,
+            "hasNext": false,
+            "explain": [
+              "SEARCH records USING INDEX records_status_name (status=? AND name>? AND name<?)"
+            ],
+            "rowCount": 0,
+            "domRows": 0,
+            "domElements": 223
+          }
+        ]
+      },
+      "csv": {
+        "bytes": 132,
+        "rows": 1,
+        "eligibleBeforeSelection": 10,
+        "selectedBytes": 132,
+        "header": "\"name\",\"email\",\"status\",\"count\",\"date\",\"active\""
+      },
+      "axe": [
+        {
+          "file": "axe-branding-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-branding.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-cms-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-cms.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-dashboard.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-detail.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "tags": [
+                "cat.color",
+                "wcag2aa",
+                "wcag143",
+                "TTv5",
+                "TT13.c",
+                "EN-301-549",
+                "EN-9.1.4.3",
+                "ACT",
+                "RGAAv4",
+                "RGAA-3.2.1"
+              ],
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+              "nodes": [
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "18.0pt (24px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "3:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<h1 id=\"ui-page-_r_8_\">Record details</h1>",
+                  "target": [
+                    "#ui-page-_r_8_"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                },
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "10.5pt (14px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "4.5:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<span>Status</span>",
+                  "target": [
+                    ".ui-record-pills > .ui-renderer-status > span:nth-child(1)"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                },
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "10.5pt (14px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "4.5:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<span class=\"ui-status\" data-tone=\"success\">Active</span>",
+                  "target": [
+                    ".ui-record-pills > .ui-renderer-status > .ui-status[data-tone=\"success\"]"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                },
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "fontSize": "10.5pt (14px)",
+                        "fontWeight": "normal",
+                        "messageKey": "pseudoContent",
+                        "expectedContrastRatio": "4.5:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<header class=\"ui-record-hero\" aria-labelledby=\"ui-page-_r_8_\">",
+                          "target": [
+                            ".ui-record-hero"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a pseudo element"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<a href=\"/?record=rec_01&amp;kind=form\" class=\"ui-button\" data-emphasis=\"primary\">Edit record</a>",
+                  "target": [
+                    "a[href=\"/?record=rec_01&kind=form\"]"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "axe-document-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-document.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-drawer-validation.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "tags": [
+                "cat.color",
+                "wcag2aa",
+                "wcag143",
+                "TTv5",
+                "TT13.c",
+                "EN-301-549",
+                "EN-9.1.4.3",
+                "ACT",
+                "RGAAv4",
+                "RGAA-3.2.1"
+              ],
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+              "nodes": [
+                {
+                  "any": [
+                    {
+                      "id": "color-contrast",
+                      "data": {
+                        "contrastRatio": 0,
+                        "fontSize": "18.0pt (24px)",
+                        "fontWeight": "normal",
+                        "messageKey": "bgGradient",
+                        "expectedContrastRatio": "3:1"
+                      },
+                      "relatedNodes": [
+                        {
+                          "html": "<div class=\"ui-drawer-head\">",
+                          "target": [
+                            ".ui-drawer-head"
+                          ]
+                        }
+                      ],
+                      "impact": "serious",
+                      "message": "Element's background color could not be determined due to a background gradient"
+                    }
+                  ],
+                  "all": [],
+                  "none": [],
+                  "impact": "serious",
+                  "html": "<h2 id=\"_r_48_\" tabindex=\"-1\" data-drawer-title=\"\">Edit record</h2>",
+                  "target": [
+                    "#_r_48_"
+                  ],
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "axe-form.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-list.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-report-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-report.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-scheduling-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-scheduling.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-settings.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-task_board-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-task_board.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-timetable-items.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-timetable.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-wizard-review.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "file": "axe-wizard.json",
+          "engine": {
+            "name": "axe-core",
+            "version": "4.14.0"
+          },
+          "violations": [],
+          "incomplete": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,454 @@
+[
+  {
+    "theme": "light",
+    "kind": "form",
+    "readings": [],
+    "width": 390,
+    "docWidth": 390,
+    "dpr": 1,
+    "tableScrolls": []
+  },
+  {
+    "theme": "light",
+    "kind": "list",
+    "readings": [],
+    "width": 390,
+    "docWidth": 390,
+    "dpr": 1,
+    "tableScrolls": [
+      {
+        "width": 306,
+        "content": 1229,
+        "overflow": "auto"
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "kind": "dashboard",
+    "readings": [
+      {
+        "selector": ".ui-renderer-chart-labels li",
+        "text": "Profile updated",
+        "color": [
+          15,
+          23,
+          42,
+          255
+        ],
+        "fontPx": 14,
+        "weight": "400",
+        "x": 72.578125,
+        "y": 446.125,
+        "w": 94.1875,
+        "h": 16
+      },
+      {
+        "selector": ".ui-renderer-chart-labels li",
+        "text": "Assignment added",
+        "color": [
+          15,
+          23,
+          42,
+          255
+        ],
+        "fontPx": 14,
+        "weight": "400",
+        "x": 198.34375,
+        "y": 446.125,
+        "w": 115.96875,
+        "h": 16
+      },
+      {
+        "selector": ".ui-renderer-chart-labels li",
+        "text": "Record created",
+        "color": [
+          15,
+          23,
+          42,
+          255
+        ],
+        "fontPx": 14,
+        "weight": "400",
+        "x": 72.578125,
+        "y": 475.125,
+        "w": 95.71875,
+        "h": 16
+      }
+    ],
+    "width": 390,
+    "docWidth": 390,
+    "dpr": 1,
+    "tableScrolls": []
+  },
+  {
+    "theme": "light",
+    "kind": "detail",
+    "readings": [
+      {
+        "selector": ".ui-record-hero h1",
+        "text": "Record details",
+        "color": [
+          15,
+          23,
+          42,
+          255
+        ],
+        "fontPx": 24,
+        "weight": "600",
+        "x": 45,
+        "y": 97,
+        "w": 157,
+        "h": 27
+      },
+      {
+        "selector": ".ui-record-pills .ui-renderer-status > span:first-child",
+        "text": "Status",
+        "color": [
+          15,
+          23,
+          42,
+          255
+        ],
+        "fontPx": 14,
+        "weight": "400",
+        "x": 45,
+        "y": 138,
+        "w": 39.703125,
+        "h": 16
+      },
+      {
+        "selector": ".ui-record-pills .ui-status",
+        "text": "Active",
+        "color": [
+          22,
+          101,
+          52,
+          255
+        ],
+        "fontPx": 14,
+        "weight": "500",
+        "x": 116.703125,
+        "y": 138,
+        "w": 38.125,
+        "h": 16
+      },
+      {
+        "selector": ".ui-record-hero a",
+        "text": "Edit record",
+        "color": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "fontPx": 14,
+        "weight": "500",
+        "x": 60,
+        "y": 184.5,
+        "w": 67.703125,
+        "h": 16
+      }
+    ],
+    "width": 390,
+    "docWidth": 390,
+    "dpr": 1,
+    "tableScrolls": [
+      {
+        "width": 306,
+        "content": 1229,
+        "overflow": "auto"
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "kind": "drawer",
+    "readings": [
+      {
+        "selector": "dialog[open] [data-drawer-title]",
+        "text": "Edit record",
+        "color": [
+          15,
+          23,
+          42,
+          255
+        ],
+        "fontPx": 24,
+        "weight": "600",
+        "x": 85,
+        "y": 17,
+        "w": 120.09375,
+        "h": 27
+      },
+      {
+        "selector": "dialog[open] h1",
+        "text": "Edit record",
+        "color": [
+          15,
+          23,
+          42,
+          255
+        ],
+        "fontPx": 30,
+        "weight": "600",
+        "x": 17,
+        "y": 103,
+        "w": 150.125,
+        "h": 33
+      },
+      {
+        "selector": "dialog[open] .ui-error",
+        "text": "Enter a name.",
+        "color": [
+          185,
+          28,
+          28,
+          255
+        ],
+        "fontPx": 13,
+        "weight": "400",
+        "x": 34,
+        "y": 405.5,
+        "w": 81.65625,
+        "h": 15
+      }
+    ],
+    "width": 390,
+    "docWidth": 390,
+    "dpr": 1,
+    "tableScrolls": [
+      {
+        "width": 306,
+        "content": 1229,
+        "overflow": "auto"
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "kind": "form",
+    "readings": [],
+    "width": 390,
+    "docWidth": 390,
+    "dpr": 1,
+    "tableScrolls": []
+  },
+  {
+    "theme": "dark",
+    "kind": "list",
+    "readings": [],
+    "width": 390,
+    "docWidth": 390,
+    "dpr": 1,
+    "tableScrolls": [
+      {
+        "width": 306,
+        "content": 1229,
+        "overflow": "auto"
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "kind": "dashboard",
+    "readings": [
+      {
+        "selector": ".ui-renderer-chart-labels li",
+        "text": "Profile updated",
+        "color": [
+          241,
+          245,
+          249,
+          255
+        ],
+        "fontPx": 14,
+        "weight": "400",
+        "x": 72.578125,
+        "y": 446.125,
+        "w": 94.1875,
+        "h": 16
+      },
+      {
+        "selector": ".ui-renderer-chart-labels li",
+        "text": "Assignment added",
+        "color": [
+          241,
+          245,
+          249,
+          255
+        ],
+        "fontPx": 14,
+        "weight": "400",
+        "x": 198.34375,
+        "y": 446.125,
+        "w": 115.96875,
+        "h": 16
+      },
+      {
+        "selector": ".ui-renderer-chart-labels li",
+        "text": "Record created",
+        "color": [
+          241,
+          245,
+          249,
+          255
+        ],
+        "fontPx": 14,
+        "weight": "400",
+        "x": 72.578125,
+        "y": 475.125,
+        "w": 95.71875,
+        "h": 16
+      }
+    ],
+    "width": 390,
+    "docWidth": 390,
+    "dpr": 1,
+    "tableScrolls": []
+  },
+  {
+    "theme": "dark",
+    "kind": "detail",
+    "readings": [
+      {
+        "selector": ".ui-record-hero h1",
+        "text": "Record details",
+        "color": [
+          241,
+          245,
+          249,
+          255
+        ],
+        "fontPx": 24,
+        "weight": "600",
+        "x": 45,
+        "y": 97,
+        "w": 157,
+        "h": 27
+      },
+      {
+        "selector": ".ui-record-pills .ui-renderer-status > span:first-child",
+        "text": "Status",
+        "color": [
+          241,
+          245,
+          249,
+          255
+        ],
+        "fontPx": 14,
+        "weight": "400",
+        "x": 45,
+        "y": 138,
+        "w": 39.703125,
+        "h": 16
+      },
+      {
+        "selector": ".ui-record-pills .ui-status",
+        "text": "Active",
+        "color": [
+          134,
+          239,
+          172,
+          255
+        ],
+        "fontPx": 14,
+        "weight": "500",
+        "x": 116.703125,
+        "y": 138,
+        "w": 38.125,
+        "h": 16
+      },
+      {
+        "selector": ".ui-record-hero a",
+        "text": "Edit record",
+        "color": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "fontPx": 14,
+        "weight": "500",
+        "x": 60,
+        "y": 184.5,
+        "w": 67.703125,
+        "h": 16
+      }
+    ],
+    "width": 390,
+    "docWidth": 390,
+    "dpr": 1,
+    "tableScrolls": [
+      {
+        "width": 306,
+        "content": 1229,
+        "overflow": "auto"
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "kind": "drawer",
+    "readings": [
+      {
+        "selector": "dialog[open] [data-drawer-title]",
+        "text": "Edit record",
+        "color": [
+          241,
+          245,
+          249,
+          255
+        ],
+        "fontPx": 24,
+        "weight": "600",
+        "x": 85,
+        "y": 17,
+        "w": 120.09375,
+        "h": 27
+      },
+      {
+        "selector": "dialog[open] h1",
+        "text": "Edit record",
+        "color": [
+          241,
+          245,
+          249,
+          255
+        ],
+        "fontPx": 30,
+        "weight": "600",
+        "x": 17,
+        "y": 103,
+        "w": 150.125,
+        "h": 33
+      },
+      {
+        "selector": "dialog[open] .ui-error",
+        "text": "Enter a name.",
+        "color": [
+          252,
+          165,
+          165,
+          255
+        ],
+        "fontPx": 13,
+        "weight": "400",
+        "x": 34,
+        "y": 405.5,
+        "w": 81.65625,
+        "h": 15
+      }
+    ],
+    "width": 390,
+    "docWidth": 390,
+    "dpr": 1,
+    "tableScrolls": [
+      {
+        "width": 306,
+        "content": 1229,
+        "overflow": "auto"
+      }
+    ]
+  }
+]

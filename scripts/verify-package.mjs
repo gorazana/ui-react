@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { mkdtemp, writeFile, rm, readFile } from 'node:fs/promises'
+import { mkdtemp, mkdir, writeFile, rm, readFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 import { spawnSync } from 'node:child_process'
@@ -27,7 +27,8 @@ try {
   run(process.execPath, [join(directory, 'node_modules/typescript/bin/tsc'), '--noEmit'], directory)
   await writeFile(join(directory, 'consumer.mjs'), `import { createElement } from 'react'; import { renderToStaticMarkup } from 'react-dom/server'; import { Button, Field } from '@gorazana/ui-react'; const html=renderToStaticMarkup(createElement('div',null,createElement(Button,{label:'Save'}),createElement(Field,{id:'name',name:'name',label:'Name'}))); if(!html.includes('Save')||!html.includes('name="name"')||html.includes('style='))throw new Error('Packed native controls failed SSR'); console.log('Packed controls render without application aliases');\n`)
   run(process.execPath, ['consumer.mjs'], directory)
-  await writeFile('docs/phase2/package-verification.json', JSON.stringify({ result: 'pass', package: packed.name, version: packed.version, files: packed.entryCount, bytes: packed.size, unpackedBytes: packed.unpackedSize, checks: ['standalone packed consumer', 'ES2020 strict declarations', 'runtime SSR', 'CSS and identity/locale assets', 'no source-checkout aliases'] }, null, 2) + '\n')
+  await mkdir('test-results', { recursive: true })
+  await writeFile('test-results/package-verification.json', JSON.stringify({ result: 'pass', package: packed.name, version: packed.version, files: packed.entryCount, bytes: packed.size, unpackedBytes: packed.unpackedSize, checks: ['standalone packed consumer', 'ES2020 strict declarations', 'runtime SSR', 'CSS and identity/locale assets', 'no source-checkout aliases'] }, null, 2) + '\n')
   console.log(`PASS: packed ${packed.name}@${packed.version}, ${packed.entryCount} files, ${packed.size} bytes; strict ES2020 consumer and SSR`)
 } finally {
   await rm(directory, { recursive: true, force: true })

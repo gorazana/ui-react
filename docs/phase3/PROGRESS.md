@@ -63,8 +63,18 @@ Plan: `docs/phase3/PLAN.md`.
   https://github.com/gorazana/ui-react/issues/1#issuecomment-7288420708.
 - Local Git preparation evidence is `docs/phase4/git-install-evidence.json`.
   It is explicitly separate from authenticated private Git and real CLI proof.
-- One local browser candidate passed 72 tests and 88 axe scans. Review then
-  fixed precision and phone chart text. A subsequent run found one 100.9 ms
-  local paint sample; investigate it without relaxing the 100 ms gate.
+- The final local source candidate `7e86e82a0e1792a77e8ca43f9f9e47ae6e458c7c`
+  passed 869 unit tests, 72 browser tests, 88 axe scans, build/inventory/packed
+  consumer, Go tests/vet and contract drift. Initial list JS was 172,355 gzip
+  bytes; the maximum of 32 local feedback samples was 49.0 ms.
+  `LOCAL-REPORT.md` retains earlier 100.9/402.6 ms failures and diagnostic limits.
+- Hosted run 46489255447 failed its private Core fetch: GitHub rejected the
+  selected credential. Commit `d55c833f62c26d02c60f6050ce4d9637259d83d0` tests
+  both configured tokens and isolates the browser evidence from installation.
+  Run 46490633940 confirmed that neither token passed the private Git reads;
+  installation job 142102151097 failed and preserved artifact 15412995456.
+  No failing authentication or installation gate is being omitted.
+- C1’s inspected CLI head remains `ffcbd1f4f29257a464119c2b4875babf57cca4f8`
+  without the two UI command surfaces. See `docs/phase4/STATUS.md`.
 - Final acceptance requires exact-SHA hosted kit/renderer/installation checks
   and C1's actual new-app `--ui react` proof. These are not yet closed.

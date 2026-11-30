@@ -1,0 +1,330 @@
+{
+  "calls": {
+    "NumberFormat": 36
+  },
+  "frames": [],
+  "events": [
+    {
+      "value": "P",
+      "start": 798.5,
+      "dispatchDelay": 1.1000000014901161,
+      "raf1": 174,
+      "raf2": 179.10000000149012,
+      "formatterCreations": {
+        "NumberFormat": 3
+      }
+    },
+    {
+      "value": "Pe",
+      "start": 1011.3000000044703,
+      "dispatchDelay": 0.5,
+      "raf1": 9.699999995529652,
+      "raf2": 16.299999997019768,
+      "formatterCreations": {
+        "NumberFormat": 3
+      }
+    },
+    {
+      "value": "Per",
+      "start": 1036.1000000014901,
+      "dispatchDelay": 0.10000000149011612,
+      "raf1": 8.600000001490116,
+      "raf2": 25,
+      "formatterCreations": {
+        "NumberFormat": 3
+      }
+    },
+    {
+      "value": "Pers",
+      "start": 1071,
+      "dispatchDelay": 0.30000000447034836,
+      "raf1": 8.700000002980232,
+      "raf2": 23.400000005960464,
+      "formatterCreations": {
+        "NumberFormat": 3
+      }
+    },
+    {
+      "value": "Perso",
+      "start": 1103.7000000029802,
+      "dispatchDelay": 0.29999999701976776,
+      "raf1": 10,
+      "raf2": 24.100000001490116,
+      "formatterCreations": {
+        "NumberFormat": 3
+      }
+    },
+    {
+      "value": "Person",
+      "start": 1149.8000000044703,
+      "dispatchDelay": 0.19999999552965164,
+      "raf1": 12.199999995529652,
+      "raf2": 27.899999998509884,
+      "formatterCreations": {
+        "NumberFormat": 3
+      }
+    },
+    {
+      "value": "Person ",
+      "start": 1187.6000000014901,
+      "dispatchDelay": 0.30000000447034836,
+      "raf1": 8.800000004470348,
+      "raf2": 23.399999998509884,
+      "formatterCreations": {
+        "NumberFormat": 3
+      }
+    },
+    {
+      "value": "Person 0",
+      "start": 1219.9000000059605,
+      "dispatchDelay": 0.29999999701976776,
+      "raf1": 8.199999995529652,
+      "raf2": 24.5,
+      "formatterCreations": {
+        "NumberFormat": 3
+      }
+    },
+    {
+      "value": "Person 09",
+      "start": 1253,
+      "dispatchDelay": 0.20000000298023224,
+      "raf1": 8.5,
+      "raf2": 24.700000002980232,
+      "formatterCreations": {
+        "NumberFormat": 3
+      }
+    },
+    {
+      "value": "Person 099",
+      "start": 1286.9000000059605,
+      "dispatchDelay": 0.19999999552965164,
+      "raf1": 8.099999994039536,
+      "raf2": 24.099999994039536,
+      "formatterCreations": {
+        "NumberFormat": 3
+      }
+    },
+    {
+      "value": "Person 0999",
+      "start": 1319.7000000029802,
+      "dispatchDelay": 0.20000000298023224,
+      "raf1": 8.5,
+      "raf2": 24.700000002980232,
+      "formatterCreations": {
+        "NumberFormat": 3
+      }
+    },
+    {
+      "value": "Person 09999",
+      "start": 1352.3000000044703,
+      "dispatchDelay": 0.19999999552965164,
+      "raf1": 9.299999997019768,
+      "raf2": 28.100000001490116,
+      "formatterCreations": {
+        "NumberFormat": 3
+      }
+    }
+  ],
+  "constructors": {
+    "NumberFormat": 1.1000000014901161
+  },
+  "longTasks": [
+    {
+      "start": 797,
+      "ms": 172
+    }
+  ],
+  "longFrames": [
+    {
+      "start": 797,
+      "ms": 175.70000000298023,
+      "renderStart": 970.7000000029802,
+      "styleLayoutStart": 972.7000000029802,
+      "scripts": [
+        {
+          "name": "qS",
+          "ms": 142.79999999701977,
+          "source": "http://127.0.0.1:4174/assets/mount-lBPDtz7I.js"
+        }
+      ]
+    }
+  ],
+  "record": false,
+  "top": [
+    {
+      "name": "(idle)",
+      "url": "",
+      "line": -1,
+      "col": -1,
+      "ms": 293.129
+    },
+    {
+      "name": "(program)",
+      "url": "",
+      "line": -1,
+      "col": -1,
+      "ms": 127.497
+    },
+    {
+      "name": "getExplicitAriaRole",
+      "url": "",
+      "line": 3573,
+      "col": 28,
+      "ms": 28.846
+    },
+    {
+      "name": "s",
+      "url": "http://127.0.0.1:4174/assets/mount-lBPDtz7I.js",
+      "line": 9,
+      "col": 133,
+      "ms": 21.934
+    },
+    {
+      "name": "mc",
+      "url": "http://127.0.0.1:4174/assets/mount-lBPDtz7I.js",
+      "line": 48,
+      "col": 3794,
+      "ms": 18.143
+    },
+    {
+      "name": "rd",
+      "url": "http://127.0.0.1:4174/assets/mount-lBPDtz7I.js",
+      "line": 48,
+      "col": 134393,
+      "ms": 12.248
+    },
+    {
+      "name": "query",
+      "url": "",
+      "line": 5560,
+      "col": 16,
+      "ms": 10.577
+    },
+    {
+      "name": "(garbage collector)",
+      "url": "",
+      "line": -1,
+      "col": -1,
+      "ms": 7.736
+    },
+    {
+      "name": "kw",
+      "url": "http://127.0.0.1:4174/assets/mount-lBPDtz7I.js",
+      "line": 49,
+      "col": 150362,
+      "ms": 7.611
+    },
+    {
+      "name": "getImplicitAriaRole",
+      "url": "",
+      "line": 3470,
+      "col": 28,
+      "ms": 7.525
+    },
+    {
+      "name": "jm",
+      "url": "http://127.0.0.1:4174/assets/mount-lBPDtz7I.js",
+      "line": 48,
+      "col": 15196,
+      "ms": 7.509
+    },
+    {
+      "name": "pc",
+      "url": "http://127.0.0.1:4174/assets/mount-lBPDtz7I.js",
+      "line": 48,
+      "col": 7420,
+      "ms": 6.354
+    },
+    {
+      "name": "elementSafeTagName",
+      "url": "",
+      "line": 3252,
+      "col": 27,
+      "ms": 6.056
+    },
+    {
+      "name": "computeAriaRole",
+      "url": "",
+      "line": 3588,
+      "col": 24,
+      "ms": 6.014
+    },
+    {
+      "name": "",
+      "url": "",
+      "line": -1,
+      "col": -1,
+      "ms": 4.314
+    },
+    {
+      "name": "encode",
+      "url": "",
+      "line": -1,
+      "col": -1,
+      "ms": 4.022
+    },
+    {
+      "name": "pc",
+      "url": "http://127.0.0.1:4174/assets/mount-lBPDtz7I.js",
+      "line": 48,
+      "col": 7420,
+      "ms": 3.432
+    },
+    {
+      "name": "markTargetElements",
+      "url": "",
+      "line": 8201,
+      "col": 20,
+      "ms": 3.384
+    },
+    {
+      "name": "Py",
+      "url": "http://127.0.0.1:4174/assets/mount-lBPDtz7I.js",
+      "line": 49,
+      "col": 150004,
+      "ms": 3.182
+    },
+    {
+      "name": "match",
+      "url": "",
+      "line": 5520,
+      "col": 16,
+      "ms": 3.032
+    },
+    {
+      "name": "Rm",
+      "url": "http://127.0.0.1:4174/assets/mount-lBPDtz7I.js",
+      "line": 48,
+      "col": 14487,
+      "ms": 2.719
+    },
+    {
+      "name": "parentElementOrShadowHost",
+      "url": "",
+      "line": 3139,
+      "col": 34,
+      "ms": 2.713
+    },
+    {
+      "name": "He",
+      "url": "http://127.0.0.1:4174/assets/mount-lBPDtz7I.js",
+      "line": 48,
+      "col": 43952,
+      "ms": 2.616
+    },
+    {
+      "name": "Sr",
+      "url": "http://127.0.0.1:4174/assets/mount-lBPDtz7I.js",
+      "line": 49,
+      "col": 53548,
+      "ms": 2.611
+    },
+    {
+      "name": "ve",
+      "url": "http://127.0.0.1:4174/assets/mount-lBPDtz7I.js",
+      "line": 48,
+      "col": 42425,
+      "ms": 2.512
+    }
+  ]
+}

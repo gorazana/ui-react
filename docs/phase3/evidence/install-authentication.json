@@ -1,0 +1,11 @@
+{
+  "kitCommit": "d55c833f62c26d02c60f6050ce4d9637259d83d0",
+  "workflowRun": 46490633940,
+  "job": 142102151097,
+  "result": "fail",
+  "artifact": 15412995456,
+  "check": "normal Git HTTPS read access to gorazana/core and gorazana/ui-react",
+  "credentials": "GORAZANA_CI_TOKEN with GORAZANA_READ_TOKEN fallback",
+  "observed": "Neither configured token passed the two private-repository read checks. Prior run 46489255447 reported Invalid username or token.",
+  "requiredAction": "Repair a configured CI credential with read access to both repositories; rerun the failed installation job."
+}
