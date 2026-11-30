@@ -146,6 +146,23 @@ export class UITransport<T extends ContextualResponse> {
     return this.instances.get(instance)?.snapshot ?? null
   }
 
+  /** Seed only an accepted authoritative navigation, never an async/history
+   * response. A live instance cannot be reseeded; its current work must first
+   * be closed by the navigation coordinator. Correlation values are retained.
+   */
+  seedNavigation(value: T): void {
+    const context = value.controls.context
+    if (this.scope !== context.scope || !validID.test(context.instance) ||
+        !Number.isSafeInteger(context.generation) || context.generation < 1 ||
+        !Number.isSafeInteger(context.request) || context.request < 1 ||
+        this.instances.has(context.instance)) throw new Error('Invalid authoritative navigation seed')
+    const snapshot = freeze(structuredClone(value))
+    this.generation = Math.max(this.generation, context.generation)
+    this.instances.set(context.instance, { generation: context.generation, sequence: context.request,
+      accepted: context.request, snapshot, pending: new Map() })
+    this.dispatch([[context.instance, snapshot]], [])
+  }
+
   begin(id: string): RequestTicket {
     if (this.scope === null) throw new Error('Activate an authoritative UI scope before reading')
     if (!validID.test(id)) throw new Error('Invalid UI page instance')
@@ -214,6 +231,15 @@ export class UITransport<T extends ContextualResponse> {
     if (instance?.pending.get(ticket.context.request)?.ticket === ticket) {
       instance.pending.delete(ticket.context.request)
     }
+  }
+
+  /** Cancel superseded work without dropping the last accepted snapshot. */
+  cancel(ticket: RequestTicket): void {
+    const instance = this.instances.get(ticket.context.instance)
+    const pending = instance?.pending.get(ticket.context.request)
+    if (pending?.ticket !== ticket) return
+    instance!.pending.delete(ticket.context.request)
+    pending.controller.abort()
   }
 
   /** A cancellable read whose result passes the same guard even if abort races. */

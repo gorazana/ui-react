@@ -45,3 +45,31 @@ export function Tabs({ items, label = t('core.sections'), className }: TabsProps
     </nav>
   )
 }
+
+/** A local tablist for panels within one page. The item IDs identify their
+ * corresponding panels; route tabs continue to use Tabs above. */
+export function PanelTabs({ items, selected, onSelect, label = t('core.sections') }: {
+  items: { id: string; label: string }[]
+  selected: string
+  onSelect: (id: string) => void
+  label?: string
+}) {
+  return <div className="ui-tabs" role="tablist" aria-label={label}>
+    {items.map((item, index) => <button type="button" role="tab" className="ui-tab" key={item.id}
+      id={`${item.id}-tab`} aria-controls={item.id} aria-selected={selected === item.id}
+      tabIndex={selected === item.id ? 0 : -1} onClick={() => onSelect(item.id)}
+      onKeyDown={event => {
+        let next: number
+        switch (event.key) {
+          case 'Home': next = 0; break
+          case 'End': next = items.length - 1; break
+          case 'ArrowLeft': next = (index - 1 + items.length) % items.length; break
+          case 'ArrowRight': next = (index + 1) % items.length; break
+          default: return
+        }
+        event.preventDefault()
+        onSelect(items[next].id)
+        event.currentTarget.ownerDocument.getElementById(`${items[next].id}-tab`)?.focus()
+      }}>{item.label}</button>)}
+  </div>
+}
