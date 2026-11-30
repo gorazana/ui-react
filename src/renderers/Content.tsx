@@ -32,7 +32,7 @@ function InputNode({ field, form, active }: { field: FieldDescription; form: For
   }, [invalid, errors])
   if (!access?.visible) return null
   const secretGeneration = registry.metadata(field.type).secret ? document!.response.controls.context.request : 0
-  return <div ref={wrapper} key={`${form.epoch}:${access.writable}:${secretGeneration}`}>
+  return <div ref={wrapper} data-ui-field={field.id} key={`${form.epoch}:${access.writable}:${secretGeneration}`}>
     {registry.render('field', field.type, { field, options: field.options, label: translate(field.label), id,
       value: form.getValue(field), error: form.error(field), required: field.required || access.required,
       disabled: !access.writable || form.submitting, onChange: value => form.setValue(field, value),
