@@ -1,49 +1,54 @@
 # Phase 4 installation status
 
-## A3 continuation, 2026-12-01
+## Current A3 result, 2026-12-01
 
-The Gorazana repositories are public. A3's public-first installation change at
-`1a0da964d0c059dd635fdb3a13bc9c284b0f8bc6` passed hosted installation and
-renderer verification in [run 46607360049](https://github.com/gorazana/ui-react/actions/runs/46607360049).
-Its kit job found two disclosure-geometry assertion races among 360 browser
-cases; the trace-supported assertion correction is pushed at
-`8b1c5bc25b91e948a2e507ffbedf2e0d43827326`. All three required jobs — kit,
-renderers and installation — passed in [run 46610190360](https://github.com/gorazana/ui-react/actions/runs/46610190360).
-At that checkpoint, no kit implementation, contract digest, dependency or
-fixture changed.
+**Phase 4 application acceptance fails against released Core v0.6.2.**
+UI PR 2 remains draft; its main merge and `v0.1.0` tag are gated on the complete
+npm and pnpm application proof. C1's CLI and named-variants handoff are consumed.
 
-C1's subsequent actual npm application run exposed Go source accidentally
-published in `dist/locales/lang.go`. The JSON-only locale packaging correction
-keeps the Go embed source in the Go module and keeps both frontend catalogues
-byte-identical. The packed-package check rejects Go source, and the published
-Git consumer gate now runs `go mod tidy` and `go build ./...` with Go 1.26.11.
-Core must select the corrected kit revision coherently for npm, Go and the
-described fixture before final application acceptance.
+The tested acceptance head is
+`53c0dfc011aaaa0249d81054b697140ea5292eb4`. Core is exactly
+`v0.6.2` / `eac40b6d5fcd95525d9b69a4486378ff240191d6`; the generated
+application selects C1's coherent npm/Go/fixture kit revision
+`721d35bad219275f3689dadbcb191befec805d87`, build `0.2.0`. Neither manager
+uses a local Go replacement. Go 1.26.11, Goravel v1.18.0, React 19.3.1 and
+Inertia 3.11.0 were observed in both generated applications.
 
-C1's actual UI commands are implemented in [Core PR 3](https://github.com/gorazana/core/pull/3).
-The merged/released Core handoff and complete generated-app acceptance remain
-required. The new `scripts/phase4/` harness exercises actual published CLI
-creation and package operations with npm and pnpm, real Defender login, the
-described list's schema/search/paging, idempotency and a restarted application
-after removal. `revisions.json` explicitly labels a prerelease rehearsal until
-the released C1 merge commit is selected. A passing rehearsal is not final
-Phase 4 acceptance.
+| Gate | Result | Evidence |
+| --- | --- | --- |
+| Kit, renderers, public installation | PASS on push and PR | [Push 46668902689](https://github.com/gorazana/ui-react/actions/runs/46668902689), [PR 46668917888](https://github.com/gorazana/ui-react/actions/runs/46668917888) |
+| Actual npm CLI/application lifecycle | FAIL at installed browser heading | [Job 142718374374](https://github.com/gorazana/ui-react/actions/runs/46668902498/job/142718374374) |
+| Actual pnpm CLI/application lifecycle | FAIL at installed browser heading | [Job 142718374832](https://github.com/gorazana/ui-react/actions/runs/46668902498/job/142718374832) |
+| UI main merge and v0.1.0 | BLOCKED | Both complete application jobs must pass |
 
-The first hosted rehearsal, [run 46612305795](https://github.com/gorazana/ui-react/actions/runs/46612305795),
-stopped in both managers at Core's compatibility check: the unreleased
-`v0.6.1-0.20261201084227-8d61eb2aec52` pseudo-version is not accepted by the
-stable `>=0.3.0` range. No browser pass is claimed from that run. Final acceptance
-will select C1's actual stable release; the compatibility range is unchanged.
+Both managers pass ordinary creation, `ui use react`, `new --ui react`,
+Defender and described-fixture addition, revision checks, and three bytewise
+idempotency checks (548, 548 and 878 files). Normal login returns 303 to
+`/dashboard`; anonymous page/data/schema requests return 403. The first browser
+view then displays untranslated module and pagination keys inside the 240px
+left grid column. Search, paging, full theme/viewport and accessibility checks,
+ordinary removal and the restarted application after removal were not reached.
 
-The [A3 continuation plan](A3-ACCEPTANCE.md) records current gates. The
-[named-variants API and compatibility policy](NAMED-VARIANTS.md) is agreed by
-both lanes; its Core implementation remains C1's separate follow-up.
+The [retained result](core-v0.6.2-acceptance-evidence.json) records both jobs,
+artifact and summary digests, command outcomes, identities and unexecuted gates.
+[A3's Core integration handoff](https://github.com/gorazana/ui-react/issues/1#issuecomment-7314305161)
+identifies the catalogue-owner projection, kit message-store synchronization
+and supported shell-less layout fallback corrections. The preceding npm
+canonical Git URL assertion defect is fixed at the tested head; npm now reaches
+the same actual browser failure as pnpm. Browser assertions remain intact.
 
-The [current continuation checkpoint](A3-ACCEPTANCE.md#current-external-gate-and-continuation)
-records the green UI branch and the remaining Core-owned Windows blockers.
-Final application acceptance, main merge and the `v0.1.0` tag remain pending
-C1's verified merged stable release. The accessor is separately implemented
-on an unreleased Core follow-up branch, as recorded in the named-variants decision.
+Public repositories install anonymously; optional credentials remain available
+for private forks. The JSON-only locale packaging and actual installed npm-tree
+Go regression remain covered by the green installation gate. The
+[named-variants decision](NAMED-VARIANTS.md) is implemented and released in
+Core v0.6.2, with the optional-interface consumer preserving older-Core support.
+
+The [acceptance procedure and continuation](A3-ACCEPTANCE.md#released-core-acceptance--2026-12-01)
+records the next gate. Architecture owner decisions are merged on Core main at
+`4147f37813923571c20eab1c8f309be4a41d7c80`: all A–F are authorized, all tags
+use three numbers, and no v1.x tag is permitted. P-C3 Data still requires B3's
+P-B step 5 on main; P-X4 belongs with P-E2 in Phase E. These architecture tasks
+do not authorize unrelated Defender/Tenancy page conversion.
 
 ## Historical A2 checkpoint
 
@@ -52,7 +57,7 @@ are implemented. The actual Core CLI-generated application proof is **not yet
 accepted**. This file records the observed dependency boundary; it does not turn
 a local fixture or mock installer into a CLI proof.
 
-## Completed kit work
+### Completed kit work at the A2 checkpoint
 
 - Package/build `0.2.0`, selector `react`, kit ID `gorazana.react`, and Core
   schema majors 1 and 2 are published with the exact client contract digest.
@@ -77,7 +82,7 @@ a local fixture or mock installer into a CLI proof.
 - [Packed consumer evidence](packed-consumer-evidence.json) covers the final
   runtime source, strict declarations and rendering without app-specific aliases.
 
-## C1 delivery
+### C1 delivery at the A2 checkpoint
 
 The exact spec was delivered to the active CLI lane in
 [issue 1, comment 7288187159](https://github.com/gorazana/ui-react/issues/1#issuecomment-7288187159),
@@ -92,7 +97,7 @@ or `new --ui` flag in the command sources. The branch has merged B2's work.
 No C1 implementation revision or generated-app proof had been returned in the
 handoff thread at this checkpoint. Core files were not changed by this lane.
 
-## Hosted credential failure
+### Historical hosted credential failure
 
 [Run 46490633940](https://github.com/gorazana/ui-react/actions/runs/46490633940),
 kit commit `d55c833f62c26d02c60f6050ce4d9637259d83d0`, tried
@@ -103,7 +108,7 @@ artifact `15412995456` preserves the result. The previous run reported GitHub's
 invalid-credential error during the Core fetch. The browser jobs run separately,
 and the installation gate remains required. No credential values were logged.
 
-## Remaining acceptance
+### Remaining acceptance at the A2 checkpoint
 
 1. Repair one configured CI credential with read access to `gorazana/core` and
    `gorazana/ui-react`; rerun the installation job on the same pushed commit.

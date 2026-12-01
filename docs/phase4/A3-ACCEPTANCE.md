@@ -9,10 +9,15 @@ supersedes their historical private-repository blocker.
 
 - Goravel exactly v1.18.0, Go 1.26.11, React 19 and Inertia 3.
 - Preserve kit ownership, concrete DTOs, strict CSP and the seven workspace
-  skeletons. Do not begin Phase 5 or modify C1/B2 implementation files.
+  skeletons. Do not begin UI Phase 5 or modify C1/B2 implementation files.
 - Commit and push every finished item. Never force-push.
 - Merge only with every required job green on the candidate. Tag `v0.1.0`
   on the resulting UI main commit, then report that exact SHA to C1 in issue 1.
+- Read Core's binding [owner decisions](https://github.com/gorazana/core/blob/main/docs/architecture/owner-decisions.md)
+  before every step. The latest instruction authorizes all architecture phases
+  A–F now, using full `v0.MINOR.PATCH` tags and no v1.x tag. Breaking removals
+  belong only to the coordinated Phase F release with upgrade rules and updated
+  companions; earlier steps remain additive.
 
 ## Work and evidence
 
@@ -76,8 +81,8 @@ preserved.
   bytewise idempotency to include Core and package ownership/publication files,
   and added independent installed Go and JavaScript revision checks. The
   browser proof uses normal Defender login, verifies the real described
-  schema/data and restarts after normal package removal. The current revision
-  manifest says `pre-merge-rehearsal`; final acceptance requires C1's merged
+  schema/data and restarts after normal package removal. At that checkpoint,
+  the manifest said `pre-merge-rehearsal`; final acceptance requires C1's merged
   and released Core identity and a fresh pass with both managers.
 - The first rehearsal [46612305795](https://github.com/gorazana/ui-react/actions/runs/46612305795)
   stopped both managers at the stable Core compatibility range, before browser
@@ -160,9 +165,9 @@ anonymous public Go module to version `v0.6.2`, that exact `Origin.Hash`, and
 `scripts/phase4/revisions.json` now selects `merged-release-acceptance`, that
 stable Core tag, and C1's coherent npm/Go/fixture kit commit
 `721d35bad219275f3689dadbcb191befec805d87` (build `0.2.0`). The existing
-Defender revision stays pinned. The next hosted npm and pnpm runs are the
-actual release acceptance; their application/browser results remain pending
-until recorded here. No prior rehearsal failure is counted as a pass.
+Defender revision stays pinned. The manifest update is committed and pushed at
+`30a9cade517bb9f3c6b4f17fe939090f37f7bad0`. The hosted npm and pnpm runs
+below are actual release acceptance. No prior rehearsal is counted as a pass.
 
 The named-variants API and optional-interface consumer first ship in v0.6.2;
 `NAMED-VARIANTS.md` records that released identity. The owner also authorized
@@ -187,3 +192,69 @@ and idempotency. Login and anonymous rejection passed, but the first desktop
 view displayed untranslated catalogue keys in a narrow shell-less layout.
 Those production integration findings remain a release blocker; the browser
 assertions and published dependency identities are not bypassed.
+
+### Rerun after the npm identity correction
+
+The focused identity correction is committed and pushed at
+`53c0dfc011aaaa0249d81054b697140ea5292eb4`. Its regression tests pass for
+the two Git representations and the pnpm archive, and reject mismatched
+origins/revisions. The hosted rerun
+[46668902498](https://github.com/gorazana/ui-react/actions/runs/46668902498)
+fails both npm (job 142718374374) and pnpm (job 142718374832) at the same exact
+English heading assertion. npm now passes its dependency identity checks and
+reaches the real browser, confirming that the harness correction works.
+
+Both managers complete the following before failure:
+
+- Ordinary existing-app creation followed by `ui use react`, and fresh
+  `new --ui react` with the selected package manager.
+- Normal Defender and described-fixture addition with the expected immutable
+  revisions, matching Go/npm kit identities and no Go replacements.
+- Bytewise repeated `ui use react` at three stages: existing app (548 files),
+  new app (548 files), and installed fixture (878 files).
+- Normal Defender login (303 to `/dashboard`) and anonymous denial (403) for
+  the fixture page, its data endpoint and its schema endpoint.
+
+The failed screenshot displays `described_fixture.records.title`, untranslated
+column and `core.pagination_*` keys, and content confined to the 240px left
+grid column. No page, console, HTTP or CSP errors were recorded before that
+failure. The source trace in
+[the C1 handoff](https://github.com/gorazana/ui-react/issues/1#issuecomment-7314305161)
+identifies three Core integration corrections: use the trusted compiled owner
+for its catalogue, synchronize the kit's message state in generated startup,
+and repair the supported shell-less layout fallback. C1's accepted kit pin can
+be preserved; A3 has not changed Core-owned implementation files.
+
+Schema/data assertions after the heading, search/paging, the complete
+light/dark desktop/mobile matrix, accessibility, normal package removal,
+post-removal build and the fresh-server removal proof are **not reached**.
+The result is **FAIL**, not partial acceptance. The
+[durable evidence](core-v0.6.2-acceptance-evidence.json) retains exact job IDs,
+artifact hashes, identities, command outcomes and those limits.
+
+All three standard UI jobs pass at the same tested head on
+[push 46668902689](https://github.com/gorazana/ui-react/actions/runs/46668902689)
+and [PR 46668917888](https://github.com/gorazana/ui-react/actions/runs/46668917888).
+PR 2 remains draft and `v0.1.0` remains uncreated until the complete generated-app
+proof passes as well. Coordinate a corrected immutable Core release with C1;
+do not move the v0.6.2 tag, silently substitute a local Core, or weaken the
+browser expectations.
+
+## Architecture continuation and owner rules
+
+Core PR 4 merged at `4147f37813923571c20eab1c8f309be4a41d7c80`. Its
+[owner decisions](https://github.com/gorazana/core/blob/main/docs/architecture/owner-decisions.md)
+supersede the earlier instruction to postpone Phase F. All A–F proceed now;
+every release tag has three components and stays on 0.x. Phase F performs
+the coordinated removals, CLI separation and surface freeze as a
+`v0.MINOR.0` release with upgrade rules and updated companions. No v1.x
+tag is authorized. Until that coordinated release, deprecated names and aliases
+continue to work. Read the current owner file before each implementation step.
+
+After this UI release, run P-C3 Data (step 10) from Core's
+[implementation prompts](https://github.com/gorazana/core/blob/main/docs/architecture/implementation-prompts.md)
+only once B3's P-B step 5 is on Core main. At the inspected main commit above,
+the new registry/extension-point prerequisite is absent, so A3 has not started
+P-C3 implementation or guessed its API. P-X4 is the later UI companion prompt
+in Phase E, coordinated with P-E2 after the stated earlier prerequisites.
+Neither assignment includes the unassigned UI Phase 5 business-page conversion.

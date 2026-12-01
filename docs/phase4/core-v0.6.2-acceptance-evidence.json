@@ -1,0 +1,542 @@
+{
+  "schema": 1,
+  "result": "fail",
+  "scope": "merged-release-acceptance",
+  "sourceCommit": "53c0dfc011aaaa0249d81054b697140ea5292eb4",
+  "run": {
+    "id": 46668902498,
+    "url": "https://github.com/gorazana/ui-react/actions/runs/46668902498",
+    "conclusion": "failure"
+  },
+  "revisions": {
+    "scope": "merged-release-acceptance",
+    "core": {
+      "commit": "eac40b6d5fcd95525d9b69a4486378ff240191d6",
+      "release": "v0.6.2"
+    },
+    "kit": {
+      "commit": "721d35bad219275f3689dadbcb191befec805d87",
+      "build": "0.2.0"
+    },
+    "defender": {
+      "commit": "bd72d42f9be092522b717bb4ec2abd62d3bae629"
+    }
+  },
+  "verificationRuns": [
+    {
+      "id": 46668902689,
+      "event": "push",
+      "conclusion": "success",
+      "jobs": [
+        "kit",
+        "renderers",
+        "installation"
+      ]
+    },
+    {
+      "id": 46668917888,
+      "event": "pull_request",
+      "conclusion": "success",
+      "jobs": [
+        "kit",
+        "renderers",
+        "installation"
+      ]
+    }
+  ],
+  "managers": {
+    "npm": {
+      "result": "fail",
+      "job": 142718374374,
+      "artifact": {
+        "id": 15501436270,
+        "url": "https://github.com/gorazana/ui-react/actions/runs/46668902498/artifacts/15501436270",
+        "zipSHA256": "7be25841d48aebb2854a9b7b8c0892f7ffdcc6906a4ef735332abbf07512d5de",
+        "files": {
+          "summary.json": "699581fe6f359a184cd78f00cb23f99129666b23b6f4dc8d7022768024883947",
+          "installed/summary.json": "14d40149180ab06bf0b3c04824afd1bfad663b0ba6095f65273234c2d406aee6",
+          "installed/desktop-light-failed.png": "722b0fedae57dbc324ff1d6c08273390fe0d979537d19a6474545ba093948ca8"
+        }
+      },
+      "tools": {
+        "go": "go version go1.26.11 linux/amd64",
+        "node": "v24.22.3",
+        "npm": "11.19.1",
+        "pnpm": "10.11.0"
+      },
+      "cli": "Gorazana CLI v0.6.2 (core v0.6.2, Goravel 1.18.0)",
+      "commands": [
+        {
+          "label": "acceptance-source",
+          "status": 0
+        },
+        {
+          "label": "go-version",
+          "status": 0
+        },
+        {
+          "label": "npm-version",
+          "status": 0
+        },
+        {
+          "label": "pnpm-version",
+          "status": 0
+        },
+        {
+          "label": "resolve-core",
+          "status": 0
+        },
+        {
+          "label": "install-cli",
+          "status": 0
+        },
+        {
+          "label": "cli-version",
+          "status": 0
+        },
+        {
+          "label": "create-existing-app",
+          "status": 0
+        },
+        {
+          "label": "select-existing-ui",
+          "status": 0
+        },
+        {
+          "label": "existing-app-ui-use",
+          "status": 0
+        },
+        {
+          "label": "existing-core-module",
+          "status": 0
+        },
+        {
+          "label": "existing-goravel-module",
+          "status": 0
+        },
+        {
+          "label": "existing-kit-module",
+          "status": 0
+        },
+        {
+          "label": "existing-kit-origin",
+          "status": 0
+        },
+        {
+          "label": "create-ui-app",
+          "status": 0
+        },
+        {
+          "label": "new-app-ui-use",
+          "status": 0
+        },
+        {
+          "label": "add-defender",
+          "status": 0
+        },
+        {
+          "label": "add-described-fixture",
+          "status": 0
+        },
+        {
+          "label": "installed-fixture-ui-use",
+          "status": 0
+        },
+        {
+          "label": "installed-core-module",
+          "status": 0
+        },
+        {
+          "label": "installed-goravel-module",
+          "status": 0
+        },
+        {
+          "label": "installed-kit-module",
+          "status": 0
+        },
+        {
+          "label": "installed-kit-origin",
+          "status": 0
+        },
+        {
+          "label": "defender-module",
+          "status": 0
+        },
+        {
+          "label": "defender-origin",
+          "status": 0
+        },
+        {
+          "label": "fixture-module",
+          "status": 0
+        },
+        {
+          "label": "fixture-origin",
+          "status": 0
+        },
+        {
+          "label": "browser-installed",
+          "status": 1
+        }
+      ],
+      "idempotency": [
+        {
+          "name": "existing-app idempotency",
+          "files": 548,
+          "result": "pass"
+        },
+        {
+          "name": "new-app idempotency",
+          "files": 548,
+          "result": "pass"
+        },
+        {
+          "name": "installed-fixture idempotency",
+          "files": 878,
+          "result": "pass"
+        }
+      ],
+      "identities": {
+        "appModule": "described",
+        "node": "v24.22.3",
+        "go": "go1.26.11",
+        "packageManager": "npm@11.19.1",
+        "uiPackageManager": "npm",
+        "core": {
+          "version": "v0.6.2",
+          "publication": "v0.6.2",
+          "ref": "v0.6.2"
+        },
+        "goravel": "v1.18.0",
+        "react": "19.3.1",
+        "inertia": "3.11.0",
+        "kit": {
+          "identity": {
+            "id": "react",
+            "kitId": "gorazana.react",
+            "buildId": "0.2.0",
+            "version": "0.2.0",
+            "clientContractDigest": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741"
+          },
+          "npmCommit": "721d35bad219275f3689dadbcb191befec805d87",
+          "goCommit": "721d35bad219275f3689dadbcb191befec805d87",
+          "goVersion": "v0.0.0-20261201090806-721d35bad219"
+        },
+        "defender": {
+          "version": "0.3.0",
+          "group": "identity",
+          "ref": "v0.3.0",
+          "goVersion": "v0.3.0"
+        },
+        "fixture": {
+          "version": "0.1.0",
+          "group": "proofs",
+          "ref": "v0.0.0-20261201090806-721d35bad219",
+          "goVersion": "v0.0.0-20261201090806-721d35bad219"
+        },
+        "replacedModules": [],
+        "embeddedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f",
+        "installedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f"
+      },
+      "existingKitResolution": "git+ssh://git@github.com/gorazana/ui-react.git#721d35bad219275f3689dadbcb191befec805d87",
+      "installedKitResolution": "git+ssh://git@github.com/gorazana/ui-react.git#721d35bad219275f3689dadbcb191befec805d87",
+      "login": {
+        "result": "pass",
+        "problems": {
+          "page": [],
+          "console": [],
+          "http": [],
+          "csp": []
+        },
+        "method": "POST /login",
+        "status": 303,
+        "destination": "/dashboard"
+      },
+      "anonymous": [
+        {
+          "path": "/described_fixture/records",
+          "status": 403
+        },
+        {
+          "path": "/described_fixture/records?format=data",
+          "status": 403
+        },
+        {
+          "path": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+          "status": 403
+        }
+      ],
+      "browser": {
+        "scenario": "desktop-light",
+        "result": "fail",
+        "assertion": "heading with exact accessible name Described fixture records is visible",
+        "observed": "Untranslated described_fixture.records.title and column keys, untranslated core.pagination_* keys, and page content confined to the 240px left grid column.",
+        "problemsBeforeFailure": {
+          "page": [],
+          "console": [],
+          "http": [],
+          "csp": []
+        },
+        "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('heading', { name: 'Described fixture records', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found",
+        "finishedAt": "2026-12-01T14:40:22.311Z"
+      }
+    },
+    "pnpm": {
+      "result": "fail",
+      "job": 142718374832,
+      "artifact": {
+        "id": 15501246578,
+        "url": "https://github.com/gorazana/ui-react/actions/runs/46668902498/artifacts/15501246578",
+        "zipSHA256": "0410badc7dbf7bb89a66c3cbb87479c0d7e0ef9892c7babfcaa630b36fa9a833",
+        "files": {
+          "summary.json": "72f4d9d9ee2e10190f1e68525cd142ce057137d1a2ded6aea43a39f0ba634f13",
+          "installed/summary.json": "2a7b4521b1e4730fadd646cb4def7c226e6ef8fb285850cb4f4ba08ef5783db2",
+          "installed/desktop-light-failed.png": "722b0fedae57dbc324ff1d6c08273390fe0d979537d19a6474545ba093948ca8"
+        }
+      },
+      "tools": {
+        "go": "go version go1.26.11 linux/amd64",
+        "node": "v24.22.3",
+        "npm": "11.19.1",
+        "pnpm": "10.11.0"
+      },
+      "cli": "Gorazana CLI v0.6.2 (core v0.6.2, Goravel 1.18.0)",
+      "commands": [
+        {
+          "label": "acceptance-source",
+          "status": 0
+        },
+        {
+          "label": "go-version",
+          "status": 0
+        },
+        {
+          "label": "npm-version",
+          "status": 0
+        },
+        {
+          "label": "pnpm-version",
+          "status": 0
+        },
+        {
+          "label": "resolve-core",
+          "status": 0
+        },
+        {
+          "label": "install-cli",
+          "status": 0
+        },
+        {
+          "label": "cli-version",
+          "status": 0
+        },
+        {
+          "label": "create-existing-app",
+          "status": 0
+        },
+        {
+          "label": "select-existing-ui",
+          "status": 0
+        },
+        {
+          "label": "existing-app-ui-use",
+          "status": 0
+        },
+        {
+          "label": "existing-core-module",
+          "status": 0
+        },
+        {
+          "label": "existing-goravel-module",
+          "status": 0
+        },
+        {
+          "label": "existing-kit-module",
+          "status": 0
+        },
+        {
+          "label": "existing-kit-origin",
+          "status": 0
+        },
+        {
+          "label": "existing-pnpm-resolution",
+          "status": 0
+        },
+        {
+          "label": "create-ui-app",
+          "status": 0
+        },
+        {
+          "label": "new-app-ui-use",
+          "status": 0
+        },
+        {
+          "label": "add-defender",
+          "status": 0
+        },
+        {
+          "label": "add-described-fixture",
+          "status": 0
+        },
+        {
+          "label": "installed-fixture-ui-use",
+          "status": 0
+        },
+        {
+          "label": "installed-core-module",
+          "status": 0
+        },
+        {
+          "label": "installed-goravel-module",
+          "status": 0
+        },
+        {
+          "label": "installed-kit-module",
+          "status": 0
+        },
+        {
+          "label": "installed-kit-origin",
+          "status": 0
+        },
+        {
+          "label": "installed-pnpm-resolution",
+          "status": 0
+        },
+        {
+          "label": "defender-module",
+          "status": 0
+        },
+        {
+          "label": "defender-origin",
+          "status": 0
+        },
+        {
+          "label": "fixture-module",
+          "status": 0
+        },
+        {
+          "label": "fixture-origin",
+          "status": 0
+        },
+        {
+          "label": "browser-installed",
+          "status": 1
+        }
+      ],
+      "idempotency": [
+        {
+          "name": "existing-app idempotency",
+          "files": 548,
+          "result": "pass"
+        },
+        {
+          "name": "new-app idempotency",
+          "files": 548,
+          "result": "pass"
+        },
+        {
+          "name": "installed-fixture idempotency",
+          "files": 878,
+          "result": "pass"
+        }
+      ],
+      "identities": {
+        "appModule": "described",
+        "node": "v24.22.3",
+        "go": "go1.26.11",
+        "packageManager": "pnpm@10.11.0",
+        "uiPackageManager": "pnpm",
+        "core": {
+          "version": "v0.6.2",
+          "publication": "v0.6.2",
+          "ref": "v0.6.2"
+        },
+        "goravel": "v1.18.0",
+        "react": "19.3.1",
+        "inertia": "3.11.0",
+        "kit": {
+          "identity": {
+            "id": "react",
+            "kitId": "gorazana.react",
+            "buildId": "0.2.0",
+            "version": "0.2.0",
+            "clientContractDigest": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741"
+          },
+          "npmCommit": "721d35bad219275f3689dadbcb191befec805d87",
+          "goCommit": "721d35bad219275f3689dadbcb191befec805d87",
+          "goVersion": "v0.0.0-20261201090806-721d35bad219"
+        },
+        "defender": {
+          "version": "0.3.0",
+          "group": "identity",
+          "ref": "v0.3.0",
+          "goVersion": "v0.3.0"
+        },
+        "fixture": {
+          "version": "0.1.0",
+          "group": "proofs",
+          "ref": "v0.0.0-20261201090806-721d35bad219",
+          "goVersion": "v0.0.0-20261201090806-721d35bad219"
+        },
+        "replacedModules": [],
+        "embeddedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f",
+        "installedManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f"
+      },
+      "existingKitResolution": "https://codeload.github.com/gorazana/ui-react/tar.gz/721d35bad219275f3689dadbcb191befec805d87",
+      "installedKitResolution": "https://codeload.github.com/gorazana/ui-react/tar.gz/721d35bad219275f3689dadbcb191befec805d87",
+      "login": {
+        "result": "pass",
+        "problems": {
+          "page": [],
+          "console": [],
+          "http": [],
+          "csp": []
+        },
+        "method": "POST /login",
+        "status": 303,
+        "destination": "/dashboard"
+      },
+      "anonymous": [
+        {
+          "path": "/described_fixture/records",
+          "status": 403
+        },
+        {
+          "path": "/described_fixture/records?format=data",
+          "status": 403
+        },
+        {
+          "path": "/__gorazana/ui/schema/described_fixture.records.list?version=2",
+          "status": 403
+        }
+      ],
+      "browser": {
+        "scenario": "desktop-light",
+        "result": "fail",
+        "assertion": "heading with exact accessible name Described fixture records is visible",
+        "observed": "Untranslated described_fixture.records.title and column keys, untranslated core.pagination_* keys, and page content confined to the 240px left grid column.",
+        "problemsBeforeFailure": {
+          "page": [],
+          "console": [],
+          "http": [],
+          "csp": []
+        },
+        "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('heading', { name: 'Described fixture records', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found",
+        "finishedAt": "2026-12-01T14:39:16.569Z"
+      }
+    }
+  },
+  "notReached": [
+    "authenticated schema and data response assertions",
+    "paging, search and empty-state assertions",
+    "accessibility and complete light/dark desktop/mobile matrix",
+    "ordinary described_fixture removal and removed-fixture idempotency",
+    "production build after removal and restarted-server removal assertions"
+  ],
+  "handoff": "https://github.com/gorazana/ui-react/issues/1#issuecomment-7314305161",
+  "publication": {
+    "merge": "blocked",
+    "tag": "blocked",
+    "requiredTag": "v0.1.0"
+  }
+}
