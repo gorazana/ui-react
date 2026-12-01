@@ -119,7 +119,7 @@ preserved.
   C1 handoff now describe public Git access and the implemented Phase 3/4 scope;
   historical A2 evidence remains explicitly historical.
 
-## Current external gate and continuation
+## Historical external gate checkpoint
 
 At the 2026-12-01 continuation checkpoint, Core PR 3 remains draft and unmerged
 at `64fec99069a4e06bb7ea7c72359d4e4662873101`. C1 owns the remaining Windows
@@ -147,3 +147,25 @@ installation jobs as well. Merge UI PR 2 only after the complete proof passes,
 verify the resulting main commit, create the absent `v0.1.0` tag on that commit,
 and post the immutable identities and named-variants decision in issue 1.
 Do not move an existing tag or begin Phase 5.
+
+## Released Core acceptance — 2026-12-01
+
+The owner resumed Phase 4 against **Core v0.6.2** after C1's
+[final all-green release handoff](https://github.com/gorazana/ui-react/issues/1#issuecomment-7312891009).
+The immutable release commit is
+`eac40b6d5fcd95525d9b69a4486378ff240191d6`; A3 independently resolved the
+anonymous public Go module to version `v0.6.2`, that exact `Origin.Hash`, and
+`refs/tags/v0.6.2` using Go 1.26.11.
+
+`scripts/phase4/revisions.json` now selects `merged-release-acceptance`, that
+stable Core tag, and C1's coherent npm/Go/fixture kit commit
+`721d35bad219275f3689dadbcb191befec805d87` (build `0.2.0`). The existing
+Defender revision stays pinned. The next hosted npm and pnpm runs are the
+actual release acceptance; their application/browser results remain pending
+until recorded here. No prior rehearsal failure is counted as a pass.
+
+The named-variants API and optional-interface consumer first ship in v0.6.2;
+`NAMED-VARIANTS.md` records that released identity. The owner also authorized
+the separate architecture prompts P-C3 Data and, later with P-E2, P-X4. They
+follow this UI release and their explicit dependency gates; they do not
+authorize an unrelated Defender/Tenancy page conversion.
