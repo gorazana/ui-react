@@ -45,7 +45,7 @@ Core v0.6.2, with the optional-interface consumer preserving older-Core support.
 
 ### A3 Core correction PRs
 
-A3 has now committed and pushed two independently reviewed fixes:
+A3 has now committed and pushed three independently reviewed fixes:
 [Core PR 13](https://github.com/gorazana/core/pull/13) at
 `8d2bf6edf68929c613c6bb1055b1b1f6e837bd30` carries the authorized compiled
 page owner into catalogue selection; [Core PR 14](https://github.com/gorazana/core/pull/14)
@@ -54,19 +54,28 @@ layout. The catalogue race/vet/architecture gates and all 28 layout component
 tests, full TypeScript check and production build pass locally. Its initial
 test-fixture type error was corrected in a forward commit; the report retains
 the original hosted failure. Local browser geometry is not
-claimed. C1's generated startup i18n/product bridge and a coordinated stable
-Core release remain required.
+claimed. Both PRs now pass all applicable Core and CLI jobs, including npm,
+pnpm and Native.
+
+[Core PR 20](https://github.com/gorazana/core/pull/20),
+`4fdca4dd16b4dffeddcce4c3e82e5739029c7b30`, also corrects startup's
+missing-theme fallback to `system`. The exact-source DOM check passes 10/10,
+the existing PublicLayout tests pass 3/3, and full TypeScript checking passes.
+This additional source/DOM finding is distinct from the earlier browser
+failure; the actual dark-mode application cases were not reached. Its hosted
+checks are pending at this publication checkpoint. C1's generated startup
+i18n/product bridge and a coordinated stable Core release remain required.
 
 [The correction report](CORE-INTEGRATION-FIXES.md) records exact scope,
 verification and the [C1 handoff](https://github.com/gorazana/ui-react/issues/1#issuecomment-7326935125).
 These PRs do not change the failed v0.6.2 acceptance result or unlock UI PR 2.
 
 The [acceptance procedure and continuation](A3-ACCEPTANCE.md#released-core-acceptance--2026-12-01)
-records the next gate. Architecture owner decisions are merged on Core main at
-`4147f37813923571c20eab1c8f309be4a41d7c80`: all A–F are authorized, all tags
+records the next gate. Updated architecture owner decisions are merged on Core main at
+`0d24c2db5d14e48baaf099a8385d478d9d7f61c0`: all A–F are authorized, all tags
 use three numbers, and no v1.x tag is permitted. P-C3 Data still requires B3's
-P-B step 5 on main. At current Core main
-`a8f0dbfb2058114e74062fc8b6d88e7da58f7cca`, B3's PR 12 is an unmerged
+P-B step 5 on main. At the inspected Core main checkpoint,
+`52b913586554bdeae876d2c6c7083b8232cbe52c`, B3's PR 12 is an unmerged
 step-4 checkpoint, so P-C3 remains NOT RUN. P-X4 belongs with P-E2 in Phase E.
 These architecture tasks
 do not authorize unrelated Defender/Tenancy page conversion.

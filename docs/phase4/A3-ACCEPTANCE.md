@@ -243,12 +243,14 @@ browser expectations.
 
 ### Focused Core corrections prepared by A3
 
-The subsequent continuation produced two independent draft Core PRs outside
+The subsequent continuation produced three independent draft Core PRs outside
 the protected CLI/installer and workflow paths:
 [PR 13](https://github.com/gorazana/core/pull/13), catalogue owner,
-`8d2bf6edf68929c613c6bb1055b1b1f6e837bd30`; and
+`8d2bf6edf68929c613c6bb1055b1b1f6e837bd30`;
 [PR 14](https://github.com/gorazana/core/pull/14), shell-less layout,
-`7ba03f1a925fee87aed4167784500d40d3e70bc7`. Each item was committed and
+`7ba03f1a925fee87aed4167784500d40d3e70bc7`; and
+[PR 20](https://github.com/gorazana/core/pull/20), missing-theme startup default,
+`4fdca4dd16b4dffeddcce4c3e82e5739029c7b30`. Each item was committed and
 pushed separately. [CORE-INTEGRATION-FIXES.md](CORE-INTEGRATION-FIXES.md)
 records the passing focused tests, independent reviews, local browser limit,
 and remaining C1-generated i18n/product bridge. C1 was notified in
@@ -272,8 +274,8 @@ continue to work. Read the current owner file before each implementation step.
 
 After this UI release, run P-C3 Data (step 10) from Core's
 [implementation prompts](https://github.com/gorazana/core/blob/main/docs/architecture/implementation-prompts.md)
-only once B3's P-B step 5 is on Core main. At the latest inspected main commit,
-`a8f0dbfb2058114e74062fc8b6d88e7da58f7cca`, the new registry/extension-point
+only once B3's P-B step 5 is on Core main. At the inspected main checkpoint,
+`52b913586554bdeae876d2c6c7083b8232cbe52c`, the new registry/extension-point
 prerequisite is absent. B3's draft PR 12 covers step 4 only. A3 has not started
 P-C3 implementation or guessed its API. P-X4 is the later UI companion prompt
 in Phase E, coordinated with P-E2 after the stated earlier prerequisites.

@@ -1,0 +1,108 @@
+{
+  "scope": "Unmodified startup statements extracted from the supplied Core app.tsx file and evaluated in JSDOM with simulated device preferences. No generated application, browser CSS, geometry, screenshot, or full acceptance result is claimed.",
+  "source": {
+    "file": "resources/js/app.tsx",
+    "sha256": "09ea875c1e6e48ed648f6003967aebb3a13ad35f46f5441214c33c6958b5f70a",
+    "gitHEAD": "0d24c2db5d14e48baaf099a8385d478d9d7f61c0",
+    "matchesHEAD": true
+  },
+  "executedStatements": "const theme = sharedProps.shell?.settings?.theme ?? 'light'\n    document.documentElement.dataset.uiTheme = theme",
+  "result": "fail",
+  "checks": {
+    "total": 10,
+    "passed": 6,
+    "failed": 4
+  },
+  "results": [
+    {
+      "scenario": "missing-shell",
+      "simulatedDevicePreference": "light",
+      "expectedTheme": "system",
+      "selectedTheme": "light",
+      "result": "fail",
+      "matchMediaCalls": 0,
+      "fixtureThemeAttributeAllowed": true
+    },
+    {
+      "scenario": "missing-shell",
+      "simulatedDevicePreference": "dark",
+      "expectedTheme": "system",
+      "selectedTheme": "light",
+      "result": "fail",
+      "matchMediaCalls": 0,
+      "fixtureThemeAttributeAllowed": false
+    },
+    {
+      "scenario": "null-shell",
+      "simulatedDevicePreference": "light",
+      "expectedTheme": "system",
+      "selectedTheme": "light",
+      "result": "fail",
+      "matchMediaCalls": 0,
+      "fixtureThemeAttributeAllowed": true
+    },
+    {
+      "scenario": "null-shell",
+      "simulatedDevicePreference": "dark",
+      "expectedTheme": "system",
+      "selectedTheme": "light",
+      "result": "fail",
+      "matchMediaCalls": 0,
+      "fixtureThemeAttributeAllowed": false
+    },
+    {
+      "scenario": "explicit-light",
+      "simulatedDevicePreference": "light",
+      "expectedTheme": "light",
+      "selectedTheme": "light",
+      "result": "pass",
+      "matchMediaCalls": 0,
+      "fixtureThemeAttributeAllowed": null
+    },
+    {
+      "scenario": "explicit-light",
+      "simulatedDevicePreference": "dark",
+      "expectedTheme": "light",
+      "selectedTheme": "light",
+      "result": "pass",
+      "matchMediaCalls": 0,
+      "fixtureThemeAttributeAllowed": null
+    },
+    {
+      "scenario": "explicit-dark",
+      "simulatedDevicePreference": "light",
+      "expectedTheme": "dark",
+      "selectedTheme": "dark",
+      "result": "pass",
+      "matchMediaCalls": 0,
+      "fixtureThemeAttributeAllowed": null
+    },
+    {
+      "scenario": "explicit-dark",
+      "simulatedDevicePreference": "dark",
+      "expectedTheme": "dark",
+      "selectedTheme": "dark",
+      "result": "pass",
+      "matchMediaCalls": 0,
+      "fixtureThemeAttributeAllowed": null
+    },
+    {
+      "scenario": "explicit-system",
+      "simulatedDevicePreference": "light",
+      "expectedTheme": "system",
+      "selectedTheme": "system",
+      "result": "pass",
+      "matchMediaCalls": 0,
+      "fixtureThemeAttributeAllowed": null
+    },
+    {
+      "scenario": "explicit-system",
+      "simulatedDevicePreference": "dark",
+      "expectedTheme": "system",
+      "selectedTheme": "system",
+      "result": "pass",
+      "matchMediaCalls": 0,
+      "fixtureThemeAttributeAllowed": null
+    }
+  ]
+}

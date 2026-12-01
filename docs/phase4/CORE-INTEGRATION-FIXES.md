@@ -8,19 +8,22 @@ These focused Core fixes do not change that historical result or establish a
 new stable acceptance target. UI PR 2 and `v0.1.0` remain gated on the complete
 application procedure and every required UI job.
 
-A3 prepared two independent Core branches outside C1's protected CLI/installer
-paths and C2's workflow paths. Both start from
-`4ae70527ff0b1506385c14222f343b66a10885d4`. Current main
-`a8f0dbfb2058114e74062fc8b6d88e7da58f7cca` adds only B3's unrelated
-Staticcheck fixture conversion. Each fix was committed and pushed separately;
-no branch history or release tag was rewritten.
+A3 prepared three independent Core branches outside C1's protected CLI/installer
+paths and C2's workflow paths. The catalogue and layout branches start from
+`4ae70527ff0b1506385c14222f343b66a10885d4`; main at their PR creation was
+`a8f0dbfb2058114e74062fc8b6d88e7da58f7cca`, adding only B3's unrelated
+Staticcheck fixture conversion. The theme branch starts from the subsequently
+merged owner decisions at `0d24c2db5d14e48baaf099a8385d478d9d7f61c0`.
+Each fix was committed and pushed separately; no branch history or release
+tag was rewritten.
 
 | Correction | Published SHA | Review |
 | --- | --- | --- |
 | [Core PR 13: authorized owner catalogue](https://github.com/gorazana/core/pull/13) | `8d2bf6edf68929c613c6bb1055b1b1f6e837bd30` | PASS, independent focused review |
 | [Core PR 14: shell-less workspace content frame](https://github.com/gorazana/core/pull/14) | `7ba03f1a925fee87aed4167784500d40d3e70bc7` | PASS, independent focused review |
+| [Core PR 20: missing-theme startup default](https://github.com/gorazana/core/pull/20) | `4fdca4dd16b4dffeddcce4c3e82e5739029c7b30` | PASS, independent focused review |
 
-Both PRs are draft for coordinated Core integration. They close only the
+All three PRs are draft for coordinated Core integration. They close only the
 identified Phase 4 defects; they do not claim architecture P-E2 or P-X4
 completion. No existing public name or alias is removed. No upgrade rewrite
 entry is needed. The accepted kit/npm/Go/fixture revision stays
@@ -102,21 +105,66 @@ Fresh hosted checks on the corrected head are required.
 
 ## Hosted verification checkpoint
 
-Core PR 13's [Core verification run 46752773123](https://github.com/gorazana/core/actions/runs/46752773123)
-passes all seven applicable verification jobs: Go/architecture/vet, UI
-contracts, and five package proofs. Both npm and pnpm jobs in its separate
-[CLI workflow 46752697233](https://github.com/gorazana/core/actions/runs/46752697233)
-also pass; Native remains pending at this checkpoint. Corrected PR 14
+Core PR 13's [Core run 46752773123](https://github.com/gorazana/core/actions/runs/46752773123)
+and [CLI run 46752697233](https://github.com/gorazana/core/actions/runs/46752697233)
+both **PASS**. Corrected PR 14's
 [Core run 46754142030](https://github.com/gorazana/core/actions/runs/46754142030)
 and [CLI run 46754130082](https://github.com/gorazana/core/actions/runs/46754130082)
-are running against `7ba03f1a925fee87aed4167784500d40d3e70bc7`.
+also **PASS**. Each candidate passes all seven applicable Core jobs
+(Go/architecture/vet, UI contracts and five package proofs) and all three
+applicable CLI jobs (npm, pnpm and Native).
+
+PR 20's [Core run 46758481652](https://github.com/gorazana/core/actions/runs/46758481652)
+and [CLI run 46758408329](https://github.com/gorazana/core/actions/runs/46758408329)
+are pending at this publication checkpoint. Their result must be checked on
+the exact `4fdca4dd16b4dffeddcce4c3e82e5739029c7b30` head.
+
 PR-triggered Core verification intentionally skips Windows and the reusable
 release acceptance; these skips are not counted as passes.
+
+## Missing-theme startup default
+
+The Title-only fixture has a null shell. The server document does not select a
+root theme, and Core startup previously selected `light` when shell settings
+were missing. The shell-less layout preserves that selection, so the existing
+dark-context acceptance predicate cannot pass. This is a source/DOM finding;
+the v0.6.2 browser run stopped before the dark cases.
+
+Core PR 20 changes only that missing-theme fallback to `system`, matching
+`DefaultWorkspaceSettings()`. Explicit account `light`, `dark` and `system`
+choices keep precedence. PublicLayout retains its separate plain-light,
+branded-system and preview policies. The generated React host copies these
+startup statements from the installed Core; no C1 generator file was edited.
+
+The portable [DOM diagnostic](startup-theme-dom.mjs) executes the actual
+selection statements extracted from a supplied Core `app.tsx`, records the
+source hash and Git identity, and checks missing/null shells plus explicit
+choices under simulated light/dark device preferences. It reports:
+
+- [Baseline](startup-theme-before.json), Core
+  `0d24c2db5d14e48baaf099a8385d478d9d7f61c0`: four missing/null-shell policy
+  failures and six explicit-choice passes. Two failures also violate the
+  committed dark-context theme-attribute assertion.
+- [Published correction](startup-theme-after.json), Core
+  `4fdca4dd16b4dffeddcce4c3e82e5739029c7b30`: **10/10 PASS**, matching the
+  committed source. All explicit choices remain unchanged.
+
+From a UI checkout with its normal dependencies installed:
+
+```sh
+node docs/phase4/startup-theme-dom.mjs /path/to/core/resources/js/app.tsx result.json
+```
+
+Existing PublicLayout tests **PASS 3/3**, and the full disposable-consumer
+`tsc --noEmit` **PASS** with TypeScript 5.9.3 and the unchanged Core stub
+lockfile. The diagnostic proves DOM attribute selection; it does not measure
+browser CSS, geometry or full generated-application behavior. The real
+light/dark npm/pnpm acceptance remains required after the coordinated release.
 
 ## Remaining C1 bridge and release handoff
 
 [A3's issue 1 handoff](https://github.com/gorazana/ui-react/issues/1#issuecomment-7326935125)
-asks C1 to integrate/release both fixes with the remaining generated startup
+asks C1 to integrate/release all three fixes with the remaining generated startup
 bridge. The accepted kit already exports `syncI18n(i18n, product)` from
 `@gorazana/ui-react`; generated startup currently updates Core's separate
 store only. The host's `translate` uses Core's `t`, while kit primitives also
@@ -155,7 +203,12 @@ using full three-component 0.x tags, with no v1.x tag. Removals and changes to
 named DTO identities belong to coordinated Phase F with upgrade rules and
 updated companions; current client manifests remain intact.
 
-At Core main `a8f0dbfb2058114e74062fc8b6d88e7da58f7cca`, B3's
+The latest owner decisions are merged at
+`0d24c2db5d14e48baaf099a8385d478d9d7f61c0`; they explicitly defer named UI
+type relocation to coordinated Phase F while preserving current identities.
+The later records move at `52b913586554bdeae876d2c6c7083b8232cbe52c`
+does not supply the registry prerequisite: `module/extension` is still absent,
+and B3's
 [PR 12](https://github.com/gorazana/core/pull/12) is an unmerged step-4
 checkpoint. It does not satisfy P-C3's requirement for **P-B step 5 on main**.
 P-C3 is NOT RUN. P-X4 remains coordinated with P-E2 in Phase E. Neither scope
