@@ -45,3 +45,25 @@ authorization/CSRF, and use the selected package manager. Unknown schema IDs,
 named variants and unsupported schema majors must never fall back to a different
 page or bypass authorization. Existing tags and concurrent branch work must be
 preserved.
+
+## Recorded continuation checkpoints
+
+- Public-first access is pushed at
+  `1a0da964d0c059dd635fdb3a13bc9c284b0f8bc6`. Local absent-secret and stale-secret
+  probes both used anonymous Git successfully; the 15 installer tests passed.
+  Hosted run [46607360049](https://github.com/gorazana/ui-react/actions/runs/46607360049)
+  passed `installation` (job 142503452055) and `renderers` (job 142503451601).
+  The installed fixture and fresh remote npm preparation completed without a
+  repository token. The overall run failed its separate kit browser job.
+- That kit job passed 358 of 360 browser cases. Its two floating-help bounds
+  failures measured native disclosure before the next positioned frame; both
+  following trace frames and failure screenshots show the corrected panel.
+  The assertion now polls the same four bounds, with the same one-pixel
+  tolerance and configured timeout. Runtime code is unchanged. Independent
+  local checks passed 869 unit tests, typecheck and four-project test discovery;
+  a fresh hosted browser gate remains required for the correction.
+- C1's [compatibility proposal](https://github.com/gorazana/ui-react/issues/1#issuecomment-7305369075)
+  and [A3's acceptance](https://github.com/gorazana/ui-react/issues/1#issuecomment-7305404382)
+  agree on the accessor and optional-interface generated consumer. The kit
+  remains compatible with the existing neutral Core floor; named generation
+  requires a Core release that actually contains the additive accessor.
