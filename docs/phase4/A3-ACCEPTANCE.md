@@ -97,3 +97,10 @@ preserved.
   the installed npm tree. The local full unit run, including a one-worker
   retry, ended with `ERR_IPC_CHANNEL_CLOSED` rather than an assertion result;
   the unchanged source suite must still pass in the fresh hosted kit job.
+- Private-fork review found that access probes must use the candidate's
+  declared `package.json.repository.url`, matching the Git installer, rather
+  than always probing the public upstream kit. The workflow now validates that
+  exact HTTPS source and probes it for both anonymous and optional-token access.
+  The controlled private-source probe failed before the correction and passed
+  afterward, including fallback from a stale CI token to the read token. Public
+  no-token and stale-token cases continue to select anonymous access.
