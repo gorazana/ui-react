@@ -169,3 +169,21 @@ The named-variants API and optional-interface consumer first ship in v0.6.2;
 the separate architecture prompts P-C3 Data and, later with P-E2, P-X4. They
 follow this UI release and their explicit dependency gates; they do not
 authorize an unrelated Defender/Tenancy page conversion.
+
+The first released-Core run
+[46664868604](https://github.com/gorazana/ui-react/actions/runs/46664868604)
+failed rather than completing acceptance. npm passed normal creation, selection
+and idempotency, then the harness rejected npm 11.19.1's canonical
+`git+ssh://git@github.com/gorazana/ui-react.git#721d35bad219275f3689dadbcb191befec805d87`
+resolution for its declared HTTPS dependency. A real disposable lock-only
+installation reproduced that form. The identity guard now validates the exact
+Git host, repository and full commit for either Git transport, or the exact
+pnpm codeload archive. Its regression first failed on the real npm form, then
+passed while still rejecting different hosts, repositories, commits, mutable
+refs and query overrides.
+
+pnpm reached the actual installed browser page after normal package addition
+and idempotency. Login and anonymous rejection passed, but the first desktop
+view displayed untranslated catalogue keys in a narrow shell-less layout.
+Those production integration findings remain a release blocker; the browser
+assertions and published dependency identities are not bypassed.

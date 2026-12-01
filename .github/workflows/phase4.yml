@@ -42,6 +42,7 @@ jobs:
           cache: npm
       - name: Prepare the acceptance tools
         run: |
+          node --test scripts/phase4/*.test.mjs
           npm ci --no-audit --no-fund
           npm install --global pnpm@10.11.0
           go install github.com/gzuidhof/tygo@v0.2.21

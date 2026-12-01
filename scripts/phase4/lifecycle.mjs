@@ -6,6 +6,7 @@ import { tmpdir } from 'node:os'
 import { dirname, isAbsolute, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { parseArgs } from 'node:util'
+import { assertKitResolution } from './resolution.mjs'
 
 const { values } = parseArgs({ options: { pm: { type: 'string' } } })
 assert.ok(['npm', 'pnpm'].includes(values.pm), 'Use --pm npm or --pm pnpm')
@@ -100,8 +101,7 @@ function checkIdentity(app, coreVersion, label) {
     ? json(join(app, 'package-lock.json')).packages['node_modules/@gorazana/ui-react'].resolved
     : JSON.parse(run(`${label}-pnpm-resolution`, 'pnpm', ['list', '@gorazana/ui-react', '--depth', '0', '--json'], app))[0]
       .dependencies['@gorazana/ui-react'].resolved
-  assert.ok([kitReference, `https://codeload.github.com/gorazana/ui-react/tar.gz/${revisions.kit.commit}`].includes(kitResolution),
-    'The installed JavaScript kit must resolve to the recorded immutable commit')
+  assertKitResolution(kitResolution, revisions.kit.commit)
   assert.equal(existsSync(join(app, pm === 'npm' ? 'pnpm-lock.yaml' : 'package-lock.json')), false)
   assert.match(json(join(app, 'node_modules/react/package.json')).version, /^19\./)
   assert.match(json(join(app, 'node_modules/@inertiajs/react/package.json')).version, /^3\./)
