@@ -7,6 +7,12 @@ and [C1's confirmation](https://github.com/gorazana/ui-react/issues/1#issuecomme
 This is the agreed contract for C1's follow-up after Core PR 3; it is not a claim
 that the accessor already exists in that PR or Core v0.6.0.
 
+C1 subsequently [reported the tested accessor](https://github.com/gorazana/ui-react/issues/1#issuecomment-7307274301)
+on separate branch `cli/named-ui-variants` at
+`d20a29015c8642234d1e9ef6fb0da3456eb6999e`, plus a prepared optional-interface
+consumer checked against current Core and unreplaced v0.3.0. This remains an
+unreleased follow-up; its first supported release tag is still pending.
+
 ## Additive Core API
 
 ```go

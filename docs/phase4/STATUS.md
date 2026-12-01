@@ -39,6 +39,12 @@ The [A3 continuation plan](A3-ACCEPTANCE.md) records current gates. The
 [named-variants API and compatibility policy](NAMED-VARIANTS.md) is agreed by
 both lanes; its Core implementation remains C1's separate follow-up.
 
+The [current continuation checkpoint](A3-ACCEPTANCE.md#current-external-gate-and-continuation)
+records the green UI branch and the remaining Core-owned Windows blockers.
+Final application acceptance, main merge and the `v0.1.0` tag remain pending
+C1's verified merged stable release. The accessor is separately implemented
+on an unreleased Core follow-up branch, as recorded in the named-variants decision.
+
 ## Historical A2 checkpoint
 
 The version 1 kit installation contract and the prepared private Git npm package

@@ -118,3 +118,32 @@ preserved.
   installation including the Go consumer regression. The repository README and
   C1 handoff now describe public Git access and the implemented Phase 3/4 scope;
   historical A2 evidence remains explicitly historical.
+
+## Current external gate and continuation
+
+At the 2026-12-01 continuation checkpoint, Core PR 3 remains draft and unmerged
+at `64fec99069a4e06bb7ea7c72359d4e4662873101`. C1 owns the remaining Windows
+process-shutdown and pnpm staging-junction publication corrections. C1 has
+[confirmed no additional kit change is required](https://github.com/gorazana/ui-react/issues/1#issuecomment-7307479923).
+Linux verification alone does not replace C1's final Windows gates.
+
+The latest completed UI checkpoint,
+`3281f1f018d4c18882f4b059c59382f7126f199b`, passed both
+[push 46619858353](https://github.com/gorazana/ui-react/actions/runs/46619858353)
+and [PR 46619868815](https://github.com/gorazana/ui-react/actions/runs/46619868815).
+UI PR 2 remains draft, main has not been merged, and `v0.1.0` has not been created.
+
+After C1's merge and stable-release handoff, update `scripts/phase4/revisions.json`
+to `merged-release-acceptance`, the actual Core release name and immutable
+release commit, and the coherent kit/fixture revision selected by that CLI.
+C1 currently accepts `721d35bad219275f3689dadbcb191befec805d87`. The lifecycle
+runner selects the stable tag explicitly, verifies its exact Go version and
+origin hash, and uses no local module replacements for final acceptance.
+
+Push the revision update to run both package-manager application jobs. Inspect
+their actual browser, idempotency, dependency-origin and removal evidence;
+record the result in this directory. Require the existing kit, renderers and
+installation jobs as well. Merge UI PR 2 only after the complete proof passes,
+verify the resulting main commit, create the absent `v0.1.0` tag on that commit,
+and post the immutable identities and named-variants decision in issue 1.
+Do not move an existing tag or begin Phase 5.

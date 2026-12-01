@@ -125,11 +125,13 @@ try {
   }
   assert.match(summary.tools.go, /^go version go1\.26\.11 /)
   assert.equal(summary.tools.pnpm, '10.11.0')
-  const core = JSON.parse(run('resolve-core', 'go', ['list', '-m', '-json', `github.com/gorazana/core@${revisions.core.commit}`]))
+  // Final acceptance selects the stable release name while anchoring its
+  // origin to the recorded immutable commit. Rehearsals select a commit.
+  const coreQuery = revisions.core.release ?? revisions.core.commit
+  const core = JSON.parse(run('resolve-core', 'go', ['list', '-m', '-json', `github.com/gorazana/core@${coreQuery}`]))
   assert.equal(core.Origin?.Hash, revisions.core.commit, 'Core must resolve to the recorded immutable commit')
   if (revisions.core.release) {
-    const release = JSON.parse(run('resolve-core-release', 'go', ['list', '-m', '-json', `github.com/gorazana/core@${revisions.core.release}`]))
-    assert.equal(release.Origin?.Hash, revisions.core.commit, 'The released Core tag must match its recorded merge commit')
+    assert.equal(core.Version, revisions.core.release, 'Final acceptance must install the actual stable Core release')
   }
   run('install-cli', 'go', ['install', `github.com/gorazana/core/cmd/gorazana@${core.Version}`])
   const cli = join(bin, 'gorazana')
