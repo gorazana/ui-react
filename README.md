@@ -6,7 +6,9 @@ a new visual type is a kit plugin composed from the kit's parts and tokens.
 
 Phase 2 extracts the complete shared component/layout inventory from the approved
 Core Phase 1 source. It preserves the current appearance and compiles Tailwind
-over the canonical design tokens. No business package is converted in this phase.
+over the canonical design tokens. Phase 3 adds Core page-schema renderers and
+the seven workspace plugin skeletons. Phase 4 defines installation and generated
+application acceptance. Business-package conversion remains Phase 5 work.
 
 ## Development
 
@@ -42,9 +44,13 @@ at the top when tabbed to.
 
 ## Consuming the built kit
 
-This private repository is not published to the public npm registry. Build and
-pack it with `npm run build && npm pack`, then install the resulting archive in
-the host. React, React DOM and Inertia are peer dependencies. The package ships
+This public Git repository is not published to the npm registry. Published Git
+installation needs no repository token; private forks can use optional Git
+credentials. See the [Core CLI handoff](docs/phase4/C1-HANDOFF.md) and
+[acceptance status](docs/phase4/STATUS.md) for the verified installation flow.
+For an isolated package consumer, build and pack with `npm run build && npm pack`,
+then install the resulting archive in the host. React, React DOM and Inertia are
+peer dependencies. The package ships
 ES modules, ES2020-compatible TypeScript declarations, compiled CSS, role icons,
 identity assets and the existing locales.
 
@@ -70,8 +76,9 @@ synthetic data. The host supplies real routes, CSRF protection and authorization
 
 The React composition surface is for the kit and its plugins. Application modules
 use Core's neutral page descriptions; they do not gain a React or CSS escape
-hatch from this package. Production description renderers and installer wiring
-belong to later phases.
+hatch from this package. The [renderer proof](docs/phase3/renderer-proof-method.md)
+and [installation format](docs/phase4/installation-format.md) describe those
+shared boundaries.
 
 ## Source and scope
 
@@ -81,9 +88,10 @@ Core main and released as `v0.3.0` at `aa5c7fd8a546c403e655b6eba0f49dcb034a15d9`
 See [the inventory](docs/phase2/component-inventory.md) and
 [implementation plan](docs/superpowers/plans/2026-11-30-ui-phase2.md).
 
-Phase 3 page-schema renderers, the complete special-workspace plugins, installer
-discovery and package conversion remain later work. This repository's gallery
-uses synthetic data; authorization remains the host application's responsibility.
+The [workspace plugins](docs/phase3/workspace-plugins.md) provide typed skeletons
+for the seven special pages. Their business workflows and package conversion
+remain separate work. This repository's gallery uses synthetic data;
+authorization remains the host application's responsibility.
 
 See [the Phase 2 verification report](docs/phase2/README.md),
 [the architecture](docs/phase2/architecture.md),

@@ -127,9 +127,11 @@ preflight and file ownership conflict rules.
    `node --version`, `npm --version`, `go version` and the candidate Core,
    CLI, kit and fixture Git SHAs (also record `pnpm --version` when selected). Run `npm ci`, `npm test`,
    `npm run verify:package` and `node scripts/verify-git-install.mjs HEAD`.
-   The Git verifier mirrors a commit into a temporary local remote and installs
-   it using npm's Git preparation. Run the genuine authenticated remote
-   installation separately on the approved CI or developer host.
+   The Git verifier mirrors a commit into a temporary local remote by default.
+   Add `--remote` to fetch and install the published Git source with a fresh npm
+   cache. The public repositories need no token; private forks may use normal
+   Git credentials. Both modes verify npm preparation and Go 1.26.11 consumer
+   compatibility with `go mod tidy` and `go build ./...`.
 2. Run `gorazana new <empty-app> --ui react` with the selected installer
    implementation. Confirm package lock and UI lock revisions and hashes.
    Install and register the [described fixture](../../fixtures/described-module/README.md)
@@ -159,6 +161,8 @@ The kit workspace entries are skeletons providing typed previews and authorized
 named actions. Production language and claims should reflect which workflow each
 proof exercises. This handoff is durably available in the kit revision. The CLI lane’s delivery and evidence thread is
 [ui-react issue 1](https://github.com/gorazana/ui-react/issues/1), for
-`cli/modern-command-surface`. The local Git verifier currently proves npm
-preparation; pnpm and the authenticated private remote must be verified by the
-CLI integration proof before claiming those paths pass.
+`cli/modern-command-surface`. The Git verifier proves npm preparation and the
+installed package's compatibility with Go module discovery. Actual published
+CLI creation, UI selection and package add/remove with npm and pnpm are separate
+generated-application gates, recorded in [STATUS.md](STATUS.md). Do not treat
+a local consumer or an unmerged CLI rehearsal as final application acceptance.

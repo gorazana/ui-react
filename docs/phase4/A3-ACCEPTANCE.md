@@ -111,3 +111,10 @@ preserved.
   actual PR head (or event commit for non-PR runs), records both identities,
   and uses the checked-out candidate for the Go and npm installation proof.
   Kit and renderer integration checks keep their existing checkout behavior.
+- Both [push 46615019231](https://github.com/gorazana/ui-react/actions/runs/46615019231)
+  and [PR 46615031093](https://github.com/gorazana/ui-react/actions/runs/46615031093)
+  passed all three jobs at `77bc182671a8d7b8b34a76c99ca5f0844e0bafa8`:
+  869 unit tests, 360 kit browser cases, 72 renderer browser cases and public
+  installation including the Go consumer regression. The repository README and
+  C1 handoff now describe public Git access and the implemented Phase 3/4 scope;
+  historical A2 evidence remains explicitly historical.
