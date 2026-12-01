@@ -9,8 +9,8 @@ const kit = fileURLToPath(new URL('../', import.meta.url))
 const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm'
 const packageName = '@gorazana/ui-react'
 
-function run(command, args, cwd = kit) {
-  const result = spawnSync(command, args, { cwd, encoding: 'utf8', windowsHide: true })
+function run(command, args, cwd = kit, env = process.env) {
+  const result = spawnSync(command, args, { cwd, env, encoding: 'utf8', windowsHide: true })
   if (result.status !== 0) {
     process.stderr.write(result.stdout ?? '')
     process.stderr.write(result.stderr ?? '')
@@ -64,6 +64,17 @@ try {
   // published source. Normal Git configuration owns authentication.
   const cache = fromRemote ? ['--cache', join(scratch, 'npm-cache')] : []
   run(npm, ['install', '--no-audit', '--no-fund', '--foreground-scripts', ...cache], consumer)
+
+  // Go scans the application's installed npm tree during tidy/build. Prepared
+  // frontend assets must not introduce Go packages under scoped node_modules.
+  const goEnv = { ...process.env, GOWORK: 'off', GOTOOLCHAIN: 'local' }
+  const goVersion = run('go', ['env', 'GOVERSION'], consumer, goEnv)
+  assert.equal(goVersion, 'go1.26.11', 'Git installation verification requires Go 1.26.11')
+  const goModule = 'example.com/gorazana-kit-consumer'
+  await writeFile(join(consumer, 'go.mod'), `module ${goModule}\n\ngo 1.26.11\n`)
+  await writeFile(join(consumer, 'main.go'), 'package main\n\nfunc main() {}\n')
+  run('go', ['mod', 'tidy'], consumer, goEnv)
+  run('go', ['build', './...'], consumer, goEnv)
 
   const lock = JSON.parse(await readFile(join(consumer, 'package-lock.json'), 'utf8'))
   assert.equal(lock.packages[''].dependencies[packageName], dependencySource)
@@ -148,13 +159,15 @@ export default {
 
   console.log(JSON.stringify({
     result: 'pass',
-    scope: fromRemote ? 'published Git remote fetched and installed by npm with a fresh cache, then compiled by Vite'
-      : 'pristine local Git remote installed by npm and compiled by Vite',
+    scope: fromRemote ? 'published Git remote fetched and installed by npm with a fresh cache, then compiled by Vite and Go'
+      : 'pristine local Git remote installed by npm and compiled by Vite and Go',
     ...(fromRemote ? { repository: source.href } : {}),
-    revision, node: process.version, npm: run(npm, ['--version']),
+    revision, node: process.version, npm: run(npm, ['--version']), go: goVersion,
+    goConsumer: { module: goModule, commands: ['go mod tidy', 'go build ./...'] },
     package: packageName, version: install.version, contractDigest: install.clientContractDigest,
     entry, workspaceChunks: install.plugins.length,
-    checks: ['Git prepare from source', 'exact revision in npm lock', 'installed manifest',
+    checks: ['Git prepare from source', 'Go 1.26.11 toolchain', 'installed npm tree passes Go tidy and build',
+      'exact revision in npm lock', 'installed manifest',
       'strict public registry and virtual loader composition', 'Core app entry and CSS', 'lazy workspace chunks'],
   }, null, 2))
 } finally {

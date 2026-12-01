@@ -9,7 +9,16 @@ Its kit job found two disclosure-geometry assertion races among 360 browser
 cases; the trace-supported assertion correction is pushed at
 `8b1c5bc25b91e948a2e507ffbedf2e0d43827326`. All three required jobs — kit,
 renderers and installation — passed in [run 46610190360](https://github.com/gorazana/ui-react/actions/runs/46610190360).
-No kit implementation, contract digest, dependency or fixture changed.
+At that checkpoint, no kit implementation, contract digest, dependency or
+fixture changed.
+
+C1's subsequent actual npm application run exposed Go source accidentally
+published in `dist/locales/lang.go`. The JSON-only locale packaging correction
+keeps the Go embed source in the Go module and keeps both frontend catalogues
+byte-identical. The packed-package check rejects Go source, and the published
+Git consumer gate now runs `go mod tidy` and `go build ./...` with Go 1.26.11.
+Core must select the corrected kit revision coherently for npm, Go and the
+described fixture before final application acceptance.
 
 C1's actual UI commands are implemented in [Core PR 3](https://github.com/gorazana/core/pull/3).
 The merged/released Core handoff and complete generated-app acceptance remain
@@ -19,6 +28,12 @@ described list's schema/search/paging, idempotency and a restarted application
 after removal. `revisions.json` explicitly labels a prerelease rehearsal until
 the released C1 merge commit is selected. A passing rehearsal is not final
 Phase 4 acceptance.
+
+The first hosted rehearsal, [run 46612305795](https://github.com/gorazana/ui-react/actions/runs/46612305795),
+stopped in both managers at Core's compatibility check: the unreleased
+`v0.6.1-0.20261201084227-8d61eb2aec52` pseudo-version is not accepted by the
+stable `>=0.3.0` range. No browser pass is claimed from that run. Final acceptance
+will select C1's actual stable release; the compatibility range is unchanged.
 
 The [A3 continuation plan](A3-ACCEPTANCE.md) records current gates. The
 [named-variants API and compatibility policy](NAMED-VARIANTS.md) is agreed by

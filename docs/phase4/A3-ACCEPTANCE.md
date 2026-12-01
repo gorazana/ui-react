@@ -79,3 +79,21 @@ preserved.
   schema/data and restarts after normal package removal. The current revision
   manifest says `pre-merge-rehearsal`; final acceptance requires C1's merged
   and released Core identity and a fresh pass with both managers.
+- The first rehearsal [46612305795](https://github.com/gorazana/ui-react/actions/runs/46612305795)
+  stopped both managers at the stable Core compatibility range, before browser
+  execution: its explicitly selected `8d61eb2` resolves to an unreleased Go
+  pseudo-version. The final proof must use C1's stable release. No compatibility
+  range or acceptance assertion was relaxed.
+- C1's [real npm app finding](https://github.com/gorazana/ui-react/issues/1#issuecomment-7306081034)
+  identified `dist/locales/lang.go` in the npm artifact. A new packed-artifact
+  assertion failed on that exact file before the JSON-only packaging change.
+  Afterward, the packed ES2020 consumer and SSR passed with 355 files; English
+  and French catalogues remain byte-identical to source. A fresh `/tmp` consumer
+  installed the real tarball using npm's warmed offline cache, then passed
+  actual Go 1.26.11 `go mod tidy` and `go build ./...`; its installed locales
+  were exactly `en.json` and `fr.json`. The initial online install was terminated,
+  so Git acquisition remains a hosted gate. The Git installation
+  gate now also runs actual Go 1.26.11 `go mod tidy` and `go build ./...` over
+  the installed npm tree. The local full unit run, including a one-worker
+  retry, ended with `ERR_IPC_CHANNEL_CLOSED` rather than an assertion result;
+  the unchanged source suite must still pass in the fresh hosted kit job.
