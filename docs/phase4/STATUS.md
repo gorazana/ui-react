@@ -43,11 +43,32 @@ Go regression remain covered by the green installation gate. The
 [named-variants decision](NAMED-VARIANTS.md) is implemented and released in
 Core v0.6.2, with the optional-interface consumer preserving older-Core support.
 
+### A3 Core correction PRs
+
+A3 has now committed and pushed two independently reviewed fixes:
+[Core PR 13](https://github.com/gorazana/core/pull/13) at
+`8d2bf6edf68929c613c6bb1055b1b1f6e837bd30` carries the authorized compiled
+page owner into catalogue selection; [Core PR 14](https://github.com/gorazana/core/pull/14)
+at `7ba03f1a925fee87aed4167784500d40d3e70bc7` repairs the supported shell-less
+layout. The catalogue race/vet/architecture gates and all 28 layout component
+tests, full TypeScript check and production build pass locally. Its initial
+test-fixture type error was corrected in a forward commit; the report retains
+the original hosted failure. Local browser geometry is not
+claimed. C1's generated startup i18n/product bridge and a coordinated stable
+Core release remain required.
+
+[The correction report](CORE-INTEGRATION-FIXES.md) records exact scope,
+verification and the [C1 handoff](https://github.com/gorazana/ui-react/issues/1#issuecomment-7326935125).
+These PRs do not change the failed v0.6.2 acceptance result or unlock UI PR 2.
+
 The [acceptance procedure and continuation](A3-ACCEPTANCE.md#released-core-acceptance--2026-12-01)
 records the next gate. Architecture owner decisions are merged on Core main at
 `4147f37813923571c20eab1c8f309be4a41d7c80`: all A–F are authorized, all tags
 use three numbers, and no v1.x tag is permitted. P-C3 Data still requires B3's
-P-B step 5 on main; P-X4 belongs with P-E2 in Phase E. These architecture tasks
+P-B step 5 on main. At current Core main
+`a8f0dbfb2058114e74062fc8b6d88e7da58f7cca`, B3's PR 12 is an unmerged
+step-4 checkpoint, so P-C3 remains NOT RUN. P-X4 belongs with P-E2 in Phase E.
+These architecture tasks
 do not authorize unrelated Defender/Tenancy page conversion.
 
 ## Historical A2 checkpoint

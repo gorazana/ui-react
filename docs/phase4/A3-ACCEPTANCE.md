@@ -223,7 +223,8 @@ failure. The source trace in
 identifies three Core integration corrections: use the trusted compiled owner
 for its catalogue, synchronize the kit's message state in generated startup,
 and repair the supported shell-less layout fallback. C1's accepted kit pin can
-be preserved; A3 has not changed Core-owned implementation files.
+be preserved; at that acceptance checkpoint A3 had not changed Core-owned
+implementation files.
 
 Schema/data assertions after the heading, search/paging, the complete
 light/dark desktop/mobile matrix, accessibility, normal package removal,
@@ -240,6 +241,24 @@ proof passes as well. Coordinate a corrected immutable Core release with C1;
 do not move the v0.6.2 tag, silently substitute a local Core, or weaken the
 browser expectations.
 
+### Focused Core corrections prepared by A3
+
+The subsequent continuation produced two independent draft Core PRs outside
+the protected CLI/installer and workflow paths:
+[PR 13](https://github.com/gorazana/core/pull/13), catalogue owner,
+`8d2bf6edf68929c613c6bb1055b1b1f6e837bd30`; and
+[PR 14](https://github.com/gorazana/core/pull/14), shell-less layout,
+`7ba03f1a925fee87aed4167784500d40d3e70bc7`. Each item was committed and
+pushed separately. [CORE-INTEGRATION-FIXES.md](CORE-INTEGRATION-FIXES.md)
+records the passing focused tests, independent reviews, local browser limit,
+and remaining C1-generated i18n/product bridge. C1 was notified in
+[issue 1](https://github.com/gorazana/ui-react/issues/1#issuecomment-7326935125).
+
+These fixes do not alter the immutable v0.6.2 result. Await C1's coordinated
+stable release before explicitly changing the manifest and rerunning the
+complete npm/pnpm procedure. Existing kit identities and browser expectations
+remain intact.
+
 ## Architecture continuation and owner rules
 
 Core PR 4 merged at `4147f37813923571c20eab1c8f309be4a41d7c80`. Its
@@ -253,8 +272,9 @@ continue to work. Read the current owner file before each implementation step.
 
 After this UI release, run P-C3 Data (step 10) from Core's
 [implementation prompts](https://github.com/gorazana/core/blob/main/docs/architecture/implementation-prompts.md)
-only once B3's P-B step 5 is on Core main. At the inspected main commit above,
-the new registry/extension-point prerequisite is absent, so A3 has not started
+only once B3's P-B step 5 is on Core main. At the latest inspected main commit,
+`a8f0dbfb2058114e74062fc8b6d88e7da58f7cca`, the new registry/extension-point
+prerequisite is absent. B3's draft PR 12 covers step 4 only. A3 has not started
 P-C3 implementation or guessed its API. P-X4 is the later UI companion prompt
 in Phase E, coordinated with P-E2 after the stated earlier prerequisites.
 Neither assignment includes the unassigned UI Phase 5 business-page conversion.
