@@ -104,3 +104,10 @@ preserved.
   The controlled private-source probe failed before the correction and passed
   afterward, including fallback from a stale CI token to the read token. Public
   no-token and stale-token cases continue to select anonymous access.
+- Opening PR 2 exposed another installation-job issue: pull-request events set
+  `GITHUB_SHA` to an unpublished synthetic merge commit, which Go cannot resolve.
+  [Job 142527461580](https://github.com/gorazana/ui-react/actions/runs/46614363061/job/142527461580)
+  failed on that unknown revision. The installation job now checks out the
+  actual PR head (or event commit for non-PR runs), records both identities,
+  and uses the checked-out candidate for the Go and npm installation proof.
+  Kit and renderer integration checks keep their existing checkout behavior.
