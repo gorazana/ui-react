@@ -39,8 +39,11 @@ green CI on the exact pushed SHA, covering the build, unit tests, inventory,
 packed consumer, production gallery, strict CSP, and axe checks. Preserve the
 scope and qualifications of the manual accessibility review.
 
-CI exposes `GORAZANA_CI_TOKEN`, then `GORAZANA_READ_TOKEN`, as `GH_TOKEN` for
-private dependency access. Its own-repository checkout uses the job's
+CI first verifies anonymous access to the public Core and kit repositories.
+Only when that fails does it try `GORAZANA_CI_TOKEN`, then `GORAZANA_READ_TOKEN`,
+as `GH_TOKEN` for private dependency access. Public installation does not
+require either secret, and stale secrets must not break it.
+Its own-repository checkout uses the job's
 `github.token`, matching Core's CI pattern and repository permissions.
 Keep checkout credentials out of the working tree and never record token values.
 
