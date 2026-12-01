@@ -16,7 +16,7 @@ supersedes their historical private-repository blocker.
 
 ## Work and evidence
 
-- [ ] Public installation: remove the mandatory-token preflight in
+- [x] Public installation: remove the mandatory-token preflight in
   `.github/workflows/ci.yml`, try anonymous HTTPS first, retain optional private
   token fallback and preserve a hard failure if no access method works.
   Validate shell/YAML, exercise anonymous access with absent and stale secrets,
@@ -31,7 +31,7 @@ supersedes their historical private-repository blocker.
   the hosted kit, renderers and installation gates plus generated-app evidence,
   merge the branch, then create the absent `v0.1.0` tag without moving any tag.
   Report the release SHA and results in `gorazana/ui-react` issue 1.
-- [ ] Named variants: agree with C1 on `(*CompiledPage).Variants() []VariantID`
+- [x] Named variants: agree with C1 on `(*CompiledPage).Variants() []VariantID`
   semantics and the generated-code compatibility policy. Record the API's first
   supported Core release when it exists; do not silently raise the kit's
   existing `>=0.3.0` floor or imply the API exists in PR 3.
@@ -61,9 +61,21 @@ preserved.
   The assertion now polls the same four bounds, with the same one-pixel
   tolerance and configured timeout. Runtime code is unchanged. Independent
   local checks passed 869 unit tests, typecheck and four-project test discovery;
-  a fresh hosted browser gate remains required for the correction.
+  the corrected head `8b1c5bc25b91e948a2e507ffbedf2e0d43827326` passed all three
+  hosted jobs in [run 46610190360](https://github.com/gorazana/ui-react/actions/runs/46610190360):
+  kit 142513120980, renderers 142513121615 and installation 142513121601.
 - C1's [compatibility proposal](https://github.com/gorazana/ui-react/issues/1#issuecomment-7305369075)
   and [A3's acceptance](https://github.com/gorazana/ui-react/issues/1#issuecomment-7305404382)
   agree on the accessor and optional-interface generated consumer. The kit
   remains compatible with the existing neutral Core floor; named generation
   requires a Core release that actually contains the additive accessor.
+  C1 [confirmed the full decision](https://github.com/gorazana/ui-react/issues/1#issuecomment-7305831808);
+  [NAMED-VARIANTS.md](NAMED-VARIANTS.md) records its semantics and follow-up tests.
+- The generated-application workflow and `scripts/phase4/` run the actual
+  published CLI separately with npm and pnpm. Independent review strengthened
+  bytewise idempotency to include Core and package ownership/publication files,
+  and added independent installed Go and JavaScript revision checks. The
+  browser proof uses normal Defender login, verifies the real described
+  schema/data and restarts after normal package removal. The current revision
+  manifest says `pre-merge-rehearsal`; final acceptance requires C1's merged
+  and released Core identity and a fresh pass with both managers.

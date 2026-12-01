@@ -101,6 +101,10 @@ all pagination, action routes and CSRF behavior not encoded in Core's neutral
 contract. Keep the application DTO decoders separate from the kit's install
 manifest and embed only the shipped client manifest for startup.
 
+The [named-variants decision](NAMED-VARIANTS.md) records the additive accessor
+and optional-interface consumer agreed by C1 and A3 on 2026-12-01. It preserves
+the neutral Core floor while keeping unsupported named references fail-closed.
+
 ## Core ownership
 
 | Area | Core paths |

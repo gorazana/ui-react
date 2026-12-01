@@ -1,5 +1,31 @@
 # Phase 4 installation status
 
+## A3 continuation, 2026-12-01
+
+The Gorazana repositories are public. A3's public-first installation change at
+`1a0da964d0c059dd635fdb3a13bc9c284b0f8bc6` passed hosted installation and
+renderer verification in [run 46607360049](https://github.com/gorazana/ui-react/actions/runs/46607360049).
+Its kit job found two disclosure-geometry assertion races among 360 browser
+cases; the trace-supported assertion correction is pushed at
+`8b1c5bc25b91e948a2e507ffbedf2e0d43827326`. All three required jobs — kit,
+renderers and installation — passed in [run 46610190360](https://github.com/gorazana/ui-react/actions/runs/46610190360).
+No kit implementation, contract digest, dependency or fixture changed.
+
+C1's actual UI commands are implemented in [Core PR 3](https://github.com/gorazana/core/pull/3).
+The merged/released Core handoff and complete generated-app acceptance remain
+required. The new `scripts/phase4/` harness exercises actual published CLI
+creation and package operations with npm and pnpm, real Defender login, the
+described list's schema/search/paging, idempotency and a restarted application
+after removal. `revisions.json` explicitly labels a prerelease rehearsal until
+the released C1 merge commit is selected. A passing rehearsal is not final
+Phase 4 acceptance.
+
+The [A3 continuation plan](A3-ACCEPTANCE.md) records current gates. The
+[named-variants API and compatibility policy](NAMED-VARIANTS.md) is agreed by
+both lanes; its Core implementation remains C1's separate follow-up.
+
+## Historical A2 checkpoint
+
 The version 1 kit installation contract and the prepared private Git npm package
 are implemented. The actual Core CLI-generated application proof is **not yet
 accepted**. This file records the observed dependency boundary; it does not turn

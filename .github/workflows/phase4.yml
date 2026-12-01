@@ -1,0 +1,57 @@
+name: Phase 4 generated application acceptance
+
+on:
+  push:
+    paths:
+      - '.github/workflows/phase4.yml'
+      - 'scripts/phase4/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phase4-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  application:
+    strategy:
+      fail-fast: false
+      matrix:
+        pm: [npm, pnpm]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      GIT_TERMINAL_PROMPT: '0'
+      GOWORK: 'off'
+      GOTOOLCHAIN: local
+      GOMAXPROCS: '2'
+      GOFLAGS: '-p=2'
+      NO_COLOR: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.3'
+          cache: npm
+      - name: Prepare the acceptance tools
+        run: |
+          npm ci --no-audit --no-fund
+          npm install --global pnpm@10.11.0
+          go install github.com/gzuidhof/tygo@v0.2.21
+          npx playwright install --with-deps chromium
+      - name: Verify real CLI creation, authenticated rendering and package lifecycle
+        run: node scripts/phase4/lifecycle.mjs --pm '${{ matrix.pm }}'
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: phase4-application-${{ matrix.pm }}
+          path: test-results/phase4/${{ matrix.pm }}/
+          if-no-files-found: error
+          retention-days: 14

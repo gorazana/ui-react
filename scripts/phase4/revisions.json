@@ -1,0 +1,14 @@
+{
+  "scope": "pre-merge-rehearsal",
+  "core": {
+    "commit": "8d61eb2aec52d5e6bd8dc3e7dec3cf3be638987e",
+    "release": null
+  },
+  "kit": {
+    "commit": "d4cd580804eb8ba35229fead91023d3774d76e63",
+    "build": "0.2.0"
+  },
+  "defender": {
+    "commit": "bd72d42f9be092522b717bb4ec2abd62d3bae629"
+  }
+}
