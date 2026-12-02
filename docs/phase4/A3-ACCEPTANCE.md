@@ -17,10 +17,12 @@ supersedes their historical private-repository blocker.
 - Merge only with every required job green on the candidate. Tag `v0.1.0`
   on the resulting UI main commit, then report that exact SHA to C1 in issue 1.
 - Read Core's binding [owner decisions](https://github.com/gorazana/core/blob/main/docs/architecture/owner-decisions.md)
-  before every step. The latest instruction authorizes all architecture phases
-  A–F now, using full `v0.MINOR.PATCH` tags and no v1.x tag. Breaking removals
-  belong only to the coordinated Phase F release with upgrade rules and updated
-  companions; earlier steps remain additive.
+  before every step. All architecture phases A–F proceed, using full
+  `v0.MINOR.PATCH` tags and no v1.x tag. The 2026-12-02 **No legacy** override
+  requires final names directly and removal of superseded forms in the same
+  step. Each breaking step ships as the next `v0.MINOR.0` with matching
+  companion changes and upgrade rules; no deprecation/alias period is kept.
+  Phase F is the end state, not a separate cleanup gate.
 
 ## Work and evidence
 
@@ -267,18 +269,34 @@ Read the current owner decisions before each step; preserve C2's CLI/CI edits.
    before rendering children; regression tests cover navigation/back and
    missing/null i18n/product reset behavior. C2 was notified in
    [the PR](https://github.com/gorazana/core/pull/27#issuecomment-7329995018).
-3. **NOT RUN — publish Core v0.6.3 through the manual full gate.** Current
-   main at `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949` passes
+3. **FAIL — manual Core v0.6.3 gate; publication remains blocked.** The
+   bridge merge candidate `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949` passes
    [all 10 Core push jobs](https://github.com/gorazana/core/actions/runs/46779195326)
    and [all 3 CLI push jobs](https://github.com/gorazana/core/actions/runs/46779195344).
-   Dispatch `ci.yml` on `main` with `release_minor=false`. Require all 17
-   current verification jobs, including Windows Core, Windows npm/pnpm and
-   Windows Native, on the exact candidate. Do not count skipped jobs as passes
-   or enable the minor-tag helper for a patch. If main advances, verify the
-   new candidate rather than tagging an untested commit. Only then create the
-   absent immutable three-part `v0.6.3` tag and resolve its public Go origin.
-   At this checkpoint, no manual run exists on that SHA and the tag is absent;
-   dispatch needs an authenticated surface unavailable through the connector.
+   The owner dispatched [full manual run 46833122256](https://github.com/gorazana/core/actions/runs/46833122256)
+   on that SHA with `release_minor=false`: **16 of 17 verification jobs PASS**,
+   but [Windows Core 143294902049](https://github.com/gorazana/core/actions/runs/46833122256/job/143294902049)
+   fails its complete Go suite after `testing/archtest` times out at 600 seconds.
+   The archived trace and a 4096-byte pipe reproduction confirm a Git archive
+   stdout-padding deadlock: the tar reader reaches EOF before Git finishes
+   writing, and the parent waits without draining the remaining stdout.
+   Windows vet and app/standalone-package checks are not reached. Both Windows
+   npm/pnpm CLI jobs, Windows Native and the bridge's Windows `internal/appui`
+   suite pass; those successes do not override the failed release gate.
+   The archive-reader correction and regression tests are committed and pushed
+   on `a3/phase4-archive-drain` at `09cb05efb599b3a18bcb8f77556f9e147a1d9915`,
+   [Core PR 31](https://github.com/gorazana/core/pull/31). Focused race tests,
+   vet, independent review and the full local architecture race suite pass.
+   The remaining hosted PR checks, merge and replacement manual run are pending.
+   See the
+   [failure and correction record](CORE-INTEGRATION-FIXES.md#manual-release-failure-and-pending-correction).
+   Current main is `7ff38b37463a304500cab92e65e4e2f310eab4bf`, not a passing
+   release candidate. After merging the correction, dispatch `ci.yml` on the
+   exact main candidate with `release_minor=false` and require all 17 jobs,
+   including Windows Core, Windows npm/pnpm and Windows Native. Do not count
+   skipped jobs as passes or enable the minor-tag helper for a patch. Only
+   after the complete gate passes create the absent immutable three-part
+   `v0.6.3` tag and resolve its public Go origin.
 4. **NOT RUN — rerun the complete npm/pnpm procedure and publish UI.** After
    verifying the stable Core tag, explicitly change only its version/commit in
    `scripts/phase4/revisions.json`, commit and push. Preserve the accepted
@@ -294,26 +312,33 @@ Read the current owner decisions before each step; preserve C2's CLI/CI edits.
 [CORE-INTEGRATION-FIXES.md](CORE-INTEGRATION-FIXES.md) records the exact source
 and merge identities, focused tests, independent reviews and verification
 limits. Every finished correction was committed and pushed without rewriting
-history. These fixes do not alter the immutable v0.6.2 failure, the kit's
-older-Core compatibility floor or the named-variants decision.
+history. These Phase 4 fixes do not alter the immutable v0.6.2 failure, the
+current kit's older-Core compatibility floor or its named-variants decision.
+The subsequent architecture steps follow the newer owner override below.
 
 ## Architecture continuation and owner rules
 
-Core PR 4 merged at `4147f37813923571c20eab1c8f309be4a41d7c80`. Its
-[owner decisions](https://github.com/gorazana/core/blob/main/docs/architecture/owner-decisions.md)
-supersede the earlier instruction to postpone Phase F. All A–F proceed now;
-every release tag has three components and stays on 0.x. Phase F performs
-the coordinated removals, CLI separation and surface freeze as a
-`v0.MINOR.0` release with upgrade rules and updated companions. No v1.x
-tag is authorized. Until that coordinated release, deprecated names and aliases
-continue to work. Read the current owner file before each implementation step.
+Core PR 4 merged at `4147f37813923571c20eab1c8f309be4a41d7c80`. The later
+[owner decisions](https://github.com/gorazana/core/blob/main/docs/architecture/owner-decisions.md),
+including the **2026-12-02 No legacy** section, supersede both the earlier
+postponement and the additive/alias/keep-until-F rules. All A–F proceed now.
+Each architecture step implements its final names and deletes the old forms
+in that step; no compatibility aliases or forwarding packages are retained.
+Every breaking step ships as the next three-part `v0.MINOR.0`, with companion
+PRs merged in lockstep and an upgrade rule set for third-party packages.
+Phase F is the final state: no deprecated surface, frozen snapshots, separate
+CLI module and only the four security ports. No v1.x tag is authorized.
+Read the current owner file and revised prompt before every implementation step.
 
 After this UI release, run P-C3 Data (step 10) from Core's
 [implementation prompts](https://github.com/gorazana/core/blob/main/docs/architecture/implementation-prompts.md)
-only once B3's P-B step 5 is on Core main. At the inspected main checkpoint,
-`ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`, the new registry/extension-point
-prerequisite is absent. B3's PR 12 covers step 4; the later validation and
-container-binding slices do not establish completed step 5. A3 has not started
-P-C3 implementation or guessed its API. P-X4 is the later UI companion prompt
-in Phase E, coordinated with P-E2 after the stated earlier prerequisites.
-Neither assignment includes the unassigned UI Phase 5 business-page conversion.
+only once B3's complete P-B step 5 is on Core main and the revised plan's
+prerequisites are met. At inspected main
+`7ff38b37463a304500cab92e65e4e2f310eab4bf`, the final extension-point registry
+is not implemented. The revised design places points in `kernel/extension`;
+partial validation, container-binding and kernel-error slices do not complete
+step 5. A3 has not started P-C3 implementation or guessed its API. The revised
+P-C3 prompt replaces the old data contracts and requires matching Defender and
+Tenancy changes. P-X4 now also names companion fixture changes at earlier
+breaking steps; its later UI work remains coordinated with P-E2. Neither
+assignment includes the unassigned UI Phase 5 business-page conversion.

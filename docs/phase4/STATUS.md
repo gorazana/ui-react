@@ -2,10 +2,11 @@
 
 ## Current A3 integration checkpoint
 
-**Core corrections are merged; the v0.6.3 release gate and fresh application
-acceptance remain pending.** The owner authorized A3 to finish the Core work
-without waiting for C1/C2. Each correction was committed and pushed, reviewed,
-and merged only after its applicable Core and CLI checks passed.
+**Core corrections are merged; the full v0.6.3 release gate fails in Windows
+architecture verification.** The release fix and fresh application acceptance
+remain pending. The owner authorized A3 to finish the Core work
+without waiting for C1/C2. The four application corrections were committed
+and pushed, reviewed, and merged only after their applicable checks passed.
 
 | Owner item | Result | Exact identity |
 | --- | --- | --- |
@@ -13,7 +14,7 @@ and merged only after its applicable Core and CLI checks passed.
 | Merge Core PR 14, shell-less layout | PASS | `fa6ea80df7831b40d6b9885eeb1b3b8f4d37c91e` |
 | Merge Core PR 20, missing-theme default | PASS | `29639b03f2f6e8290639e91db99e6df70cf78afc` |
 | Implement and merge Core PR 27, generated i18n/product bridge | PASS | Source `7f0aca397b6b18da46ea098127248e17e6d4ad9c`; merge `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949` |
-| Publish immutable Core v0.6.3 | NOT RUN; manual gate pending | Tag absent at this checkpoint |
+| Publish immutable Core v0.6.3 | FAIL at manual verification; publication blocked | Run `46833122256`, candidate `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`; tag absent |
 | Rerun actual npm/pnpm acceptance, merge UI PR 2 and tag v0.1.0 | NOT RUN; awaiting verified v0.6.3 | PR 2 remains draft; tag absent |
 | P-C3 Data step 10 | NOT RUN; prerequisite absent | B3's complete P-B step 5 is not on inspected Core main |
 
@@ -24,17 +25,36 @@ i18n/product reset tests pass. C2 was notified in
 the change does not edit `cmd/gorazana` or CI. The
 [Core correction report](CORE-INTEGRATION-FIXES.md) records its scope and evidence.
 
-At Core main `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`,
+On the bridge merge candidate `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`,
 [Core push 46779195326](https://github.com/gorazana/core/actions/runs/46779195326)
 passes all **10** applicable jobs and
 [CLI push 46779195344](https://github.com/gorazana/core/actions/runs/46779195344)
-passes all **3** applicable jobs. Windows and the reusable release matrix are
-skipped by push policy; those are not passes. No manual release run exists on
-this SHA at the checkpoint. The next step is `ci.yml` on verified `main` with
-`release_minor=false`: all **17** current verification jobs, including Windows,
-must pass before the immutable `v0.6.3` tag is created. The tag-only minor-release
-helper must remain disabled for this patch release. An authenticated workflow
-dispatch surface is required; the connected GitHub tool does not expose dispatch.
+passes all **3** applicable jobs. Windows and the reusable release matrix were
+skipped by push policy; those are not passes.
+
+The owner then dispatched [manual run 46833122256](https://github.com/gorazana/core/actions/runs/46833122256)
+on that exact SHA with `release_minor=false`. **16 of 17 verification jobs PASS;
+Windows Core FAILS.** Both Windows package-manager cases and Windows Native
+cancellation pass. Windows job
+[143294902049](https://github.com/gorazana/core/actions/runs/46833122256/job/143294902049)
+times out in `testing/archtest` after 600 seconds; its subsequent vet and
+app/standalone-package checks are not reached. The archived test trace and a
+4096-byte pipe reproduction identify the cause: Git is still writing trailing
+archive padding after the tar reader reaches EOF, while the parent waits for
+Git without draining stdout. The bridge's `internal/appui` Windows suite passes.
+
+The archive-reader correction and regression tests are committed and pushed at
+`09cb05efb599b3a18bcb8f77556f9e147a1d9915`,
+[Core PR 31](https://github.com/gorazana/core/pull/31), branch
+`a3/phase4-archive-drain`. Focused race tests, vet, independent review and the
+full local architecture race suite pass. The remaining hosted PR checks, merge
+and fresh manual gate are pending. See
+[the release failure and correction record](CORE-INTEGRATION-FIXES.md#manual-release-failure-and-pending-correction).
+Current main has advanced to `7ff38b37463a304500cab92e65e4e2f310eab4bf`;
+that later SHA is not release-verified by the failed run. After the correction
+is merged, rerun `ci.yml` on the exact main candidate with `release_minor=false`
+and require all **17** verification jobs, including Windows, before creating
+the immutable `v0.6.3` tag. The minor-tag helper remains disabled for this patch.
 
 The UI checkpoint `96a7c21d7e846afd30db76da26498f6dd7795ad2` passes kit,
 renderers and installation on both
@@ -46,11 +66,16 @@ its exact commit are published and verified. The accepted kit/fixture revision,
 Defender revision, all application assertions, and the original failure evidence
 remain unchanged. See [the continuation procedure](A3-ACCEPTANCE.md#owner-authorized-core-completion).
 
-Owner decisions were reread. All architecture A–F proceed under the coordinated
-0.x release rules; no v1.x tag or unassigned UI Phase 5 conversion is authorized.
-At the inspected Core main above, `module/extension` is absent. Partial B3
-validation/container fixes do not satisfy step 5. P-X4 remains paired with P-E2
-in Phase E.
+Owner decisions were reread, including the **2026-12-02 No legacy** override.
+Architecture steps now introduce the final names and remove superseded forms
+in the same step; there is no additive-only or keep-aliases-until-F rule.
+Each breaking step uses the next three-part `v0.MINOR.0` with matching companion
+PRs and upgrade rules. Phase F describes the end state. No v1.x tag or unrelated
+UI Phase 5 conversion is authorized. The completed B3 step-5 extension-point
+registry is still absent from inspected main; partial validation, container
+and kernel-error work does not satisfy it. P-C3 remains unstarted. Read the
+revised prompts before continuation, including the P-X4 companion changes at
+earlier breaking steps and its later UI work coordinated with P-E2.
 
 ## Recorded v0.6.2 application acceptance, 2026-12-01
 

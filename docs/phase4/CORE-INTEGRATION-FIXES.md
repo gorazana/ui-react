@@ -228,21 +228,63 @@ passes all three applicable jobs.
 
 ## A3 stable release and application gate
 
-**Core v0.6.3 is NOT PUBLISHED at this checkpoint.** No `workflow_dispatch`
-run exists on inspected main `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`.
-Windows/reusable release jobs skipped on push are not passes. The manual
-release path requires `ci.yml` on verified `main` with `release_minor=false`.
-Its current 17 verification jobs comprise Go/race, architecture, Staticcheck,
-govulncheck, UI contracts, five Linux package proofs, Windows Core, four
-npm/pnpm CLI platform cases, and Linux/Windows Native cancellation. The
-minor-tag helper is intentionally skipped for this patch release.
+**Core v0.6.3 is NOT PUBLISHED at this checkpoint.** The owner dispatched the
+full manual release path with `release_minor=false`; it failed as recorded
+below. Windows/reusable release jobs skipped on the earlier push runs are not
+passes. The manual gate has 17 verification jobs: Go/race, architecture,
+Staticcheck, govulncheck, UI contracts, five Linux package proofs, Windows Core,
+four npm/pnpm CLI platform cases, and Linux/Windows Native cancellation.
+The minor-tag helper is intentionally skipped for this patch release.
 
-All required jobs must pass on the exact release candidate before A3 creates
-the absent immutable three-part `v0.6.3` tag. If main moves, inspect and verify
-the new candidate. The GitHub connector cannot dispatch a workflow; an
-authenticated dispatch surface is the current operational prerequisite.
-The owner has already authorized the release; no additional C1/C2 permission
-is needed.
+### Manual release failure and pending correction
+
+[Run 46833122256](https://github.com/gorazana/core/actions/runs/46833122256)
+is `workflow_dispatch` on `main` at exact candidate
+`ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`, attempt 1. It completed with
+**FAIL: 16 verification jobs pass and Windows Core fails**. Both Windows
+npm/pnpm CLI cases and Windows Native cancellation pass; the minor-tag job is
+skipped as intended.
+
+Windows job
+[143294902049](https://github.com/gorazana/core/actions/runs/46833122256/job/143294902049)
+fails at `Test the complete Go suite`: `testing/archtest` times out after
+600 seconds (`600.072s` package result). The bridge's `internal/appui` suite
+passes in `135.968s`. Windows vet and app/standalone-package verification are
+not reached. The console summary records 3,074 individual passes and 13 skips;
+its zero named-test assertion failures do not negate the package timeout.
+
+The full `go-tests.jsonl` is retained in
+[artifact 15582042806](https://github.com/gorazana/core/actions/runs/46833122256/artifacts/15582042806),
+`windows-core-go-results.zip`, 166,043 bytes, SHA-256
+`01b2f188eb804b5fd00ab17c5753bc79ea6215994884834d08777003e1f51cd6`.
+Investigation of that trace and a 4096-byte pipe reproduction confirm the
+historical archive reader's stdout-padding deadlock. `tar.Reader` reaches its
+end marker before Git has finished writing the archive's final record padding.
+The parent then waits for Git while Git is blocked writing the undrained pipe.
+This is an archive-process lifecycle defect; increasing the test timeout would
+not correct the missing drain.
+
+A3's correction is committed and pushed on `a3/phase4-archive-drain` at
+`09cb05efb599b3a18bcb8f77556f9e147a1d9915`,
+[Core PR 31](https://github.com/gorazana/core/pull/31). It changes only
+`testing/archtest/history.go` and `testing/archtest/archive_test.go`. It drains
+the remaining archive stream before the caller waits for Git, including after
+an extraction error, and adds regressions for that lifecycle. Focused race
+regressions, vet and independent review pass. **PASS — full local architecture
+suite with the race detector**, historical v0.6.2 comparison base, actual Go
+1.26.11, `198.897s`. Hosted PR 31 `architecture` and `ui_contract`
+pass; the remaining Core/CLI jobs, merge SHA and replacement manual release run
+are **PENDING**. No full Go-suite or Windows pass is claimed for this correction.
+No CI condition, timeout or architecture baseline is weakened.
+
+Current main has advanced to `7ff38b37463a304500cab92e65e4e2f310eab4bf`,
+including later architecture documents and the kernel-error slice; neither
+those additions nor the pending correction are verified by the failed run on
+`ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`. Merge the correction only after
+its applicable checks pass, then rerun `ci.yml` on the exact main candidate
+with `release_minor=false`. All 17 required verification jobs must pass before
+the absent immutable three-part `v0.6.3` tag is created. Recheck main if it moves.
+The owner has already authorized the release; no further C1/C2 approval is needed.
 
 After that stable tag and public Go origin are verified, explicitly update only
 the Core version/commit in `scripts/phase4/revisions.json`, commit and push,
@@ -255,18 +297,21 @@ application proof and all standard UI gates pass.
 
 ## Architecture gate
 
-Owner decisions were reread before each item. All architecture A–F proceed
-using full three-component 0.x tags, with no v1.x tag. Removals and changes to
-named DTO identities belong to coordinated Phase F with upgrade rules and
-updated companions; current client manifests remain intact.
+Owner decisions were reread before this checkpoint, including the
+**2026-12-02 No legacy** override. All architecture A–F proceed with
+three-component 0.x tags and no v1.x tag. Final names replace old forms in each
+step, with no deprecation period, aliases or forwarding packages. Every breaking
+step is the next `v0.MINOR.0` with companion PRs merged in lockstep and a
+third-party upgrade rule set. Phase F is the final state rather than a separate
+removal release. The historical compatibility evidence above remains the
+record of the nonbreaking Phase 4 corrections; it does not override this rule
+for future architecture work.
 
-The latest owner decisions are merged at
-`0d24c2db5d14e48baaf099a8385d478d9d7f61c0`; they explicitly defer named UI
-type relocation to coordinated Phase F while preserving current identities.
-At inspected Core main `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`,
-`module/extension` is still absent. B3's
-[PR 12](https://github.com/gorazana/core/pull/12) is a step-4 checkpoint;
-the validation/container-binding slices and test-only prerequisite fixes do
-not satisfy P-C3's requirement for **complete P-B step 5 on main**.
-P-C3 is NOT RUN. P-X4 remains coordinated with P-E2 in Phase E. Neither scope
-includes unassigned UI Phase 5 Defender/Tenancy page conversion.
+At inspected Core main `7ff38b37463a304500cab92e65e4e2f310eab4bf`, B3's
+complete step-5 registry is still absent. Revised ADR-19 places points in
+`kernel/extension`; validation/container-binding slices and the kernel-error
+addition do not satisfy P-C3's requirement for **complete P-B step 5 on main**.
+P-C3 is NOT RUN and must use the revised prompt and prerequisites. P-X4's later
+UI work remains coordinated with P-E2; its revised companion row also names
+fixture changes at earlier breaking steps. Neither scope includes unassigned
+UI Phase 5 Defender/Tenancy page conversion.
