@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-02",
+  "result": "FAIL",
+  "scope": "merged-release-acceptance",
+  "acceptanceCommit": "01e81ea57c08f434e0486f904658efa01048ff5a",
+  "core": {
+    "release": "v0.6.3",
+    "commit": "e4ee89e0bd1cb6607fbdc38901b03bbcecda367a",
+    "fullGateRun": 46851218380
+  },
+  "kit": {
+    "commit": "721d35bad219275f3689dadbcb191befec805d87",
+    "build": "0.2.0"
+  },
+  "defender": {
+    "commit": "bd72d42f9be092522b717bb4ec2abd62d3bae629",
+    "version": "v0.3.0"
+  },
+  "runtime": {
+    "go": "1.26.11",
+    "goravel": "1.18.0",
+    "node": "24.22.3",
+    "react": "19.3.1",
+    "inertia": "3.11.0",
+    "replacements": [],
+    "embeddedAndInstalledManifestSHA256": "ae155f5df68f4fe175c6a4e3fbcc68c83c25e31f77fa0a9d6e029ddd6a47d95f"
+  },
+  "run": 46870993692,
+  "standard": {
+    "push": {
+      "run": 46870993812,
+      "passed": 3
+    },
+    "pr": {
+      "run": 46871002466,
+      "passed": 3
+    }
+  },
+  "jobs": [
+    {
+      "manager": "npm@11.19.1",
+      "id": 143424804600,
+      "artifact": 15599106540,
+      "artifactGitHubSHA256": "87c8473af64f7e685ded9dbd1f65f6a153442bc5430935c215e1a21fa945a5d3",
+      "browserSummarySHA256": "5644fb88560bdc5d977257147f7f283a5be9f00fb69995ac07db7bfe05517cab",
+      "result": "FAIL",
+      "failedStep": "browser-installed",
+      "idempotencyFiles": [
+        548,
+        548,
+        878
+      ],
+      "screenshots": 2,
+      "axeScans": 1,
+      "violations": 1,
+      "initialAndFailureScreenshotSHA256": "66450c77ff0acc5aef16a3e89f60243bb7ce3fc82869f52d6727ead3cf30c6c6",
+      "axeJSONSHA256": "79bdc90a4070bd0dc467c6c3e67984a405d5040811d16e2a4d4a5e785456eb70"
+    },
+    {
+      "manager": "pnpm@10.11.0",
+      "id": 143424804115,
+      "artifact": 15599096021,
+      "artifactGitHubSHA256": "eb6dc9aab80f312b6d6f8b5b801010e5de6fdd78552a26732554742d4bbda5e8",
+      "browserSummarySHA256": "84a3ed90bd71b60911e45804a9641f95de09e3c06f0a3ba541cd5b33bca87d43",
+      "result": "FAIL",
+      "failedStep": "browser-installed",
+      "idempotencyFiles": [
+        548,
+        548,
+        878
+      ],
+      "screenshots": 2,
+      "axeScans": 1,
+      "violations": 1,
+      "initialAndFailureScreenshotSHA256": "66450c77ff0acc5aef16a3e89f60243bb7ce3fc82869f52d6727ead3cf30c6c6",
+      "axeJSONSHA256": "79bdc90a4070bd0dc467c6c3e67984a405d5040811d16e2a4d4a5e785456eb70"
+    }
+  ],
+  "commonObserved": {
+    "login": {
+      "result": "pass",
+      "status": 303,
+      "destination": "/dashboard"
+    },
+    "anonymousPageDataSchema": [
+      403,
+      403,
+      403
+    ],
+    "heading": "Described fixture records",
+    "component": "kit/DescribedPage",
+    "schemaStatus": 200,
+    "schemaRef": {
+      "id": "fa182f7ce787f9542830b48a3ed8b801aa63ca93ad81df1f870342bfe565a2bd",
+      "version": 2
+    },
+    "initialRows": [
+      "flora",
+      "idris"
+    ],
+    "total": 3,
+    "page": 1,
+    "appearance": {
+      "theme": "system",
+      "colorScheme": "light",
+      "viewport": 1366,
+      "document": 1366,
+      "body": 1350
+    },
+    "problems": {
+      "page": [],
+      "console": [],
+      "http": [],
+      "csp": []
+    },
+    "axe": {
+      "rule": "document-title",
+      "impact": "serious",
+      "target": [
+        "html"
+      ],
+      "assertion": "Full axe scan",
+      "location": "scripts/phase4/browser.mjs:249 (initial capture, line 291)"
+    }
+  },
+  "notReached": [
+    "page-2",
+    "search",
+    "empty",
+    "remaining theme/viewport scenarios",
+    "normal package removal",
+    "fourth bytewise idempotency stage",
+    "fresh server page/data/schema 404"
+  ],
+  "diagnosis": {
+    "confirmed": "Both real app jobs reach authenticated described rendering, initial schema/data and viewport checks. The first full axe scan finds a missing or empty document title. Core app.gohtml uses .page.Props.title; the pinned kit DescribedPage has no Inertia Head and the generated host only wraps and syncs the renderer. Investigate server title prop and Inertia head lifecycle before assigning or implementing fix; source observations alone do not prove the precise cause.",
+    "constraints": "No assertion weakening, no local replacement, no retagging v0.6.3; coordinate any subsequent Core or kit release boundary with other lanes."
+  },
+  "hashProvenance": "Archive digests from GitHub metadata; individual file SHA256 values calculated on extracted artifact files on authorized desktop; both summary JSON and job logs inspected."
+}
