@@ -1,8 +1,8 @@
 {
   "scope": "merged-release-acceptance",
   "core": {
-    "commit": "eac40b6d5fcd95525d9b69a4486378ff240191d6",
-    "release": "v0.6.2"
+    "commit": "e4ee89e0bd1cb6607fbdc38901b03bbcecda367a",
+    "release": "v0.6.3"
   },
   "kit": {
     "commit": "721d35bad219275f3689dadbcb191befec805d87",
