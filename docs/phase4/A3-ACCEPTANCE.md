@@ -269,7 +269,7 @@ Read the current owner decisions before each step; preserve C2's CLI/CI edits.
    before rendering children; regression tests cover navigation/back and
    missing/null i18n/product reset behavior. C2 was notified in
    [the PR](https://github.com/gorazana/core/pull/27#issuecomment-7329995018).
-3. **FAIL — manual Core v0.6.3 gate; publication remains blocked.** The
+3. **BLOCKED — prior manual Core gate FAIL; correction merged, replacement NOT RUN.** The
    bridge merge candidate `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949` passes
    [all 10 Core push jobs](https://github.com/gorazana/core/actions/runs/46779195326)
    and [all 3 CLI push jobs](https://github.com/gorazana/core/actions/runs/46779195344).
@@ -287,16 +287,28 @@ Read the current owner decisions before each step; preserve C2's CLI/CI edits.
    on `a3/phase4-archive-drain` at `09cb05efb599b3a18bcb8f77556f9e147a1d9915`,
    [Core PR 31](https://github.com/gorazana/core/pull/31). Focused race tests,
    vet, independent review and the full local architecture race suite pass.
-   The remaining hosted PR checks, merge and replacement manual run are pending.
-   See the
-   [failure and correction record](CORE-INTEGRATION-FIXES.md#manual-release-failure-and-pending-correction).
-   Current main is `7ff38b37463a304500cab92e65e4e2f310eab4bf`, not a passing
-   release candidate. After merging the correction, dispatch `ci.yml` on the
-   exact main candidate with `release_minor=false` and require all 17 jobs,
-   including Windows Core, Windows npm/pnpm and Windows Native. Do not count
-   skipped jobs as passes or enable the minor-tag helper for a patch. Only
-   after the complete gate passes create the absent immutable three-part
-   `v0.6.3` tag and resolve its public Go origin.
+   On that exact source, [Core 46839287885](https://github.com/gorazana/core/actions/runs/46839287885)
+   passes all 10 applicable jobs and
+   [CLI 46839212616](https://github.com/gorazana/core/actions/runs/46839212616)
+   passes all 3. PR 31 merged as `20a3851397d4cdec4ee36e319571e85c82eac700`,
+   the current main candidate. Its
+   [Core push 46841096064](https://github.com/gorazana/core/actions/runs/46841096064)
+   and [CLI push 46841096022](https://github.com/gorazana/core/actions/runs/46841096022)
+   remain pending; no replacement manual run exists yet. See the
+   [failure and merged correction](CORE-INTEGRATION-FIXES.md#manual-release-failure-and-merged-correction).
+   The GitHub connector cannot dispatch workflows. The owner requested this
+   command from an authenticated `gh` session, with no browser sign-in:
+
+   ```sh
+   gh workflow run ci.yml --repo gorazana/core --ref main -f release_minor=false
+   ```
+
+   Record the dispatched run and exact main SHA. Require all 17 verification
+   jobs, including Windows Core, Windows npm/pnpm and Windows Native; do not
+   count skipped jobs as passes or enable the minor-tag helper for a patch.
+   If main changes, inspect and verify the actual candidate. Only after the
+   complete gate passes create the absent immutable three-part `v0.6.3` tag
+   and resolve its public Go origin.
 4. **NOT RUN — rerun the complete npm/pnpm procedure and publish UI.** After
    verifying the stable Core tag, explicitly change only its version/commit in
    `scripts/phase4/revisions.json`, commit and push. Preserve the accepted
@@ -334,7 +346,7 @@ After this UI release, run P-C3 Data (step 10) from Core's
 [implementation prompts](https://github.com/gorazana/core/blob/main/docs/architecture/implementation-prompts.md)
 only once B3's complete P-B step 5 is on Core main and the revised plan's
 prerequisites are met. At inspected main
-`7ff38b37463a304500cab92e65e4e2f310eab4bf`, the final extension-point registry
+`20a3851397d4cdec4ee36e319571e85c82eac700`, the final extension-point registry
 is not implemented. The revised design places points in `kernel/extension`;
 partial validation, container-binding and kernel-error slices do not complete
 step 5. A3 has not started P-C3 implementation or guessed its API. The revised

@@ -2,9 +2,9 @@
 
 ## Current A3 integration checkpoint
 
-**Core corrections are merged; the full v0.6.3 release gate fails in Windows
-architecture verification.** The release fix and fresh application acceptance
-remain pending. The owner authorized A3 to finish the Core work
+**The Core corrections and Windows release-gate fix are merged; a fresh full
+manual release gate and application acceptance remain pending.** The earlier
+manual run remains a recorded failure. The owner authorized A3 to finish the Core work
 without waiting for C1/C2. The four application corrections were committed
 and pushed, reviewed, and merged only after their applicable checks passed.
 
@@ -14,7 +14,8 @@ and pushed, reviewed, and merged only after their applicable checks passed.
 | Merge Core PR 14, shell-less layout | PASS | `fa6ea80df7831b40d6b9885eeb1b3b8f4d37c91e` |
 | Merge Core PR 20, missing-theme default | PASS | `29639b03f2f6e8290639e91db99e6df70cf78afc` |
 | Implement and merge Core PR 27, generated i18n/product bridge | PASS | Source `7f0aca397b6b18da46ea098127248e17e6d4ad9c`; merge `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949` |
-| Publish immutable Core v0.6.3 | FAIL at manual verification; publication blocked | Run `46833122256`, candidate `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`; tag absent |
+| Repair Windows archive drain, Core PR 31 | PASS; merged after green source checks | Source `09cb05efb599b3a18bcb8f77556f9e147a1d9915`; merge `20a3851397d4cdec4ee36e319571e85c82eac700` |
+| Publish immutable Core v0.6.3 | BLOCKED; prior manual gate FAIL, replacement NOT RUN | Failed run `46833122256` at `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`; tag absent |
 | Rerun actual npm/pnpm acceptance, merge UI PR 2 and tag v0.1.0 | NOT RUN; awaiting verified v0.6.3 | PR 2 remains draft; tag absent |
 | P-C3 Data step 10 | NOT RUN; prerequisite absent | B3's complete P-B step 5 is not on inspected Core main |
 
@@ -47,19 +48,29 @@ The archive-reader correction and regression tests are committed and pushed at
 `09cb05efb599b3a18bcb8f77556f9e147a1d9915`,
 [Core PR 31](https://github.com/gorazana/core/pull/31), branch
 `a3/phase4-archive-drain`. Focused race tests, vet, independent review and the
-full local architecture race suite pass. The remaining hosted PR checks, merge
-and fresh manual gate are pending. See
-[the release failure and correction record](CORE-INTEGRATION-FIXES.md#manual-release-failure-and-pending-correction).
-Current main has advanced to `7ff38b37463a304500cab92e65e4e2f310eab4bf`;
-that later SHA is not release-verified by the failed run. After the correction
-is merged, rerun `ci.yml` on the exact main candidate with `release_minor=false`
-and require all **17** verification jobs, including Windows, before creating
-the immutable `v0.6.3` tag. The minor-tag helper remains disabled for this patch.
+full local architecture race suite pass. Exact-source hosted
+[Core 46839287885](https://github.com/gorazana/core/actions/runs/46839287885)
+passes all **10** applicable jobs and
+[CLI 46839212616](https://github.com/gorazana/core/actions/runs/46839212616)
+passes all **3**. PR 31 then merged as
+`20a3851397d4cdec4ee36e319571e85c82eac700`. See
+[the release failure and merged correction](CORE-INTEGRATION-FIXES.md#manual-release-failure-and-merged-correction).
 
-The UI checkpoint `96a7c21d7e846afd30db76da26498f6dd7795ad2` passes kit,
-renderers and installation on both
-[push 46759700383](https://github.com/gorazana/ui-react/actions/runs/46759700383)
-and [PR 46759710570](https://github.com/gorazana/ui-react/actions/runs/46759710570).
+Current main is that merge SHA; its
+[Core push 46841096064](https://github.com/gorazana/core/actions/runs/46841096064)
+and [CLI push 46841096022](https://github.com/gorazana/core/actions/runs/46841096022)
+are pending at this checkpoint. A replacement manual run has not been
+dispatched. The owner-requested command is
+`gh workflow run ci.yml --repo gorazana/core --ref main -f release_minor=false`;
+the connected GitHub tool cannot dispatch it, and no browser sign-in is requested.
+Record the new run's exact main SHA and require all **17** verification jobs,
+including Windows, before creating the immutable `v0.6.3` tag. The minor-tag
+helper remains disabled for this patch.
+
+The published UI checkpoint `1ce7d5c1bb5d562a25aa8bae329d8f7862474279`
+passes kit, renderers and installation on both
+[push 46839874813](https://github.com/gorazana/ui-react/actions/runs/46839874813)
+and [PR run 46839882873](https://github.com/gorazana/ui-react/actions/runs/46839882873).
 These standard checks do not replace the actual generated-app proof. The
 acceptance manifest still selects v0.6.2; it will change only after v0.6.3 and
 its exact commit are published and verified. The accepted kit/fixture revision,

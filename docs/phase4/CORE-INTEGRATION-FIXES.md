@@ -230,13 +230,14 @@ passes all three applicable jobs.
 
 **Core v0.6.3 is NOT PUBLISHED at this checkpoint.** The owner dispatched the
 full manual release path with `release_minor=false`; it failed as recorded
-below. Windows/reusable release jobs skipped on the earlier push runs are not
+below. The archive-reader correction is now merged, but a replacement manual
+run has not been dispatched. Windows/reusable release jobs skipped on push are not
 passes. The manual gate has 17 verification jobs: Go/race, architecture,
 Staticcheck, govulncheck, UI contracts, five Linux package proofs, Windows Core,
 four npm/pnpm CLI platform cases, and Linux/Windows Native cancellation.
 The minor-tag helper is intentionally skipped for this patch release.
 
-### Manual release failure and pending correction
+### Manual release failure and merged correction
 
 [Run 46833122256](https://github.com/gorazana/core/actions/runs/46833122256)
 is `workflow_dispatch` on `main` at exact candidate
@@ -272,19 +273,36 @@ the remaining archive stream before the caller waits for Git, including after
 an extraction error, and adds regressions for that lifecycle. Focused race
 regressions, vet and independent review pass. **PASS — full local architecture
 suite with the race detector**, historical v0.6.2 comparison base, actual Go
-1.26.11, `198.897s`. Hosted PR 31 `architecture` and `ui_contract`
-pass; the remaining Core/CLI jobs, merge SHA and replacement manual release run
-are **PENDING**. No full Go-suite or Windows pass is claimed for this correction.
-No CI condition, timeout or architecture baseline is weakened.
+1.26.11, `198.897s`. Hosted exact-source
+[Core 46839287885](https://github.com/gorazana/core/actions/runs/46839287885)
+passes all **10** applicable jobs, including the complete Go/race gate, and
+[CLI 46839212616](https://github.com/gorazana/core/actions/runs/46839212616)
+passes all **3** applicable jobs. PR 31 merged after these green checks as
+`20a3851397d4cdec4ee36e319571e85c82eac700`. No CI condition, timeout or
+architecture baseline was weakened; no new Windows pass is claimed.
 
-Current main has advanced to `7ff38b37463a304500cab92e65e4e2f310eab4bf`,
-including later architecture documents and the kernel-error slice; neither
-those additions nor the pending correction are verified by the failed run on
-`ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`. Merge the correction only after
-its applicable checks pass, then rerun `ci.yml` on the exact main candidate
-with `release_minor=false`. All 17 required verification jobs must pass before
-the absent immutable three-part `v0.6.3` tag is created. Recheck main if it moves.
-The owner has already authorized the release; no further C1/C2 approval is needed.
+The merge's parents are current-main base
+`a572151f85f74e08e07383465c8831fedc54509f` and source
+`09cb05efb599b3a18bcb8f77556f9e147a1d9915`. The base includes PR 30's
+directed-pair architecture cycle correction and the earlier kernel-error slice
+at `7ff38b37463a304500cab92e65e4e2f310eab4bf`. Actual main is now
+`20a3851397d4cdec4ee36e319571e85c82eac700`; its
+[Core push 46841096064](https://github.com/gorazana/core/actions/runs/46841096064)
+and [CLI push 46841096022](https://github.com/gorazana/core/actions/runs/46841096022)
+are **PENDING**. The failed manual run at
+`ae21b43535e8bfc5e6d5cad1de8b128bd02ec949` does not verify this later tree.
+
+The GitHub connector cannot dispatch workflows. The owner requested the
+following command for an authenticated `gh` session, with no browser sign-in:
+
+```sh
+gh workflow run ci.yml --repo gorazana/core --ref main -f release_minor=false
+```
+
+Record the replacement run's exact main SHA and require all 17 verification
+jobs, including Windows, before creating the absent immutable three-part
+`v0.6.3` tag. Recheck the actual candidate if main moves. The owner has already
+authorized the release; no further C1/C2 approval is needed.
 
 After that stable tag and public Go origin are verified, explicitly update only
 the Core version/commit in `scripts/phase4/revisions.json`, commit and push,
@@ -307,10 +325,11 @@ removal release. The historical compatibility evidence above remains the
 record of the nonbreaking Phase 4 corrections; it does not override this rule
 for future architecture work.
 
-At inspected Core main `7ff38b37463a304500cab92e65e4e2f310eab4bf`, B3's
+At inspected Core main `20a3851397d4cdec4ee36e319571e85c82eac700`, B3's
 complete step-5 registry is still absent. Revised ADR-19 places points in
 `kernel/extension`; validation/container-binding slices and the kernel-error
-addition do not satisfy P-C3's requirement for **complete P-B step 5 on main**.
+addition and architecture-test fixes do not satisfy P-C3's requirement for
+**complete P-B step 5 on main**.
 P-C3 is NOT RUN and must use the revised prompt and prerequisites. P-X4's later
 UI work remains coordinated with P-E2; its revised companion row also names
 fixture changes at earlier breaking steps. Neither scope includes unassigned
