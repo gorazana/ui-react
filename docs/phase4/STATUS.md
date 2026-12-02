@@ -1,6 +1,58 @@
 # Phase 4 installation status
 
-## Current A3 result, 2026-12-01
+## Current A3 integration checkpoint
+
+**Core corrections are merged; the v0.6.3 release gate and fresh application
+acceptance remain pending.** The owner authorized A3 to finish the Core work
+without waiting for C1/C2. Each correction was committed and pushed, reviewed,
+and merged only after its applicable Core and CLI checks passed.
+
+| Owner item | Result | Exact identity |
+| --- | --- | --- |
+| Merge Core PR 13, catalogue owner | PASS | `b883f6858b81e06fa775e0030f4c6ea2dd4f5796` |
+| Merge Core PR 14, shell-less layout | PASS | `fa6ea80df7831b40d6b9885eeb1b3b8f4d37c91e` |
+| Merge Core PR 20, missing-theme default | PASS | `29639b03f2f6e8290639e91db99e6df70cf78afc` |
+| Implement and merge Core PR 27, generated i18n/product bridge | PASS | Source `7f0aca397b6b18da46ea098127248e17e6d4ad9c`; merge `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949` |
+| Publish immutable Core v0.6.3 | NOT RUN; manual gate pending | Tag absent at this checkpoint |
+| Rerun actual npm/pnpm acceptance, merge UI PR 2 and tag v0.1.0 | NOT RUN; awaiting verified v0.6.3 | PR 2 remains draft; tag absent |
+| P-C3 Data step 10 | NOT RUN; prerequisite absent | B3's complete P-B step 5 is not on inspected Core main |
+
+The bridge synchronizes both real message stores before the initial render
+and on every described/special-page render. Navigation/back and missing/null
+i18n/product reset tests pass. C2 was notified in
+[PR 27](https://github.com/gorazana/core/pull/27#issuecomment-7329995018);
+the change does not edit `cmd/gorazana` or CI. The
+[Core correction report](CORE-INTEGRATION-FIXES.md) records its scope and evidence.
+
+At Core main `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`,
+[Core push 46779195326](https://github.com/gorazana/core/actions/runs/46779195326)
+passes all **10** applicable jobs and
+[CLI push 46779195344](https://github.com/gorazana/core/actions/runs/46779195344)
+passes all **3** applicable jobs. Windows and the reusable release matrix are
+skipped by push policy; those are not passes. No manual release run exists on
+this SHA at the checkpoint. The next step is `ci.yml` on verified `main` with
+`release_minor=false`: all **17** current verification jobs, including Windows,
+must pass before the immutable `v0.6.3` tag is created. The tag-only minor-release
+helper must remain disabled for this patch release. An authenticated workflow
+dispatch surface is required; the connected GitHub tool does not expose dispatch.
+
+The UI checkpoint `96a7c21d7e846afd30db76da26498f6dd7795ad2` passes kit,
+renderers and installation on both
+[push 46759700383](https://github.com/gorazana/ui-react/actions/runs/46759700383)
+and [PR 46759710570](https://github.com/gorazana/ui-react/actions/runs/46759710570).
+These standard checks do not replace the actual generated-app proof. The
+acceptance manifest still selects v0.6.2; it will change only after v0.6.3 and
+its exact commit are published and verified. The accepted kit/fixture revision,
+Defender revision, all application assertions, and the original failure evidence
+remain unchanged. See [the continuation procedure](A3-ACCEPTANCE.md#owner-authorized-core-completion).
+
+Owner decisions were reread. All architecture A–F proceed under the coordinated
+0.x release rules; no v1.x tag or unassigned UI Phase 5 conversion is authorized.
+At the inspected Core main above, `module/extension` is absent. Partial B3
+validation/container fixes do not satisfy step 5. P-X4 remains paired with P-E2
+in Phase E.
+
+## Recorded v0.6.2 application acceptance, 2026-12-01
 
 **Phase 4 application acceptance fails against released Core v0.6.2.**
 UI PR 2 remains draft; its main merge and `v0.1.0` tag are gated on the complete
@@ -43,9 +95,9 @@ Go regression remain covered by the green installation gate. The
 [named-variants decision](NAMED-VARIANTS.md) is implemented and released in
 Core v0.6.2, with the optional-interface consumer preserving older-Core support.
 
-### A3 Core correction PRs
+### Historical correction preparation
 
-A3 has now committed and pushed three independently reviewed fixes:
+At that checkpoint, A3 had committed and pushed three independently reviewed fixes:
 [Core PR 13](https://github.com/gorazana/core/pull/13) at
 `8d2bf6edf68929c613c6bb1055b1b1f6e837bd30` carries the authorized compiled
 page owner into catalogue selection; [Core PR 14](https://github.com/gorazana/core/pull/14)
@@ -63,11 +115,12 @@ missing-theme fallback to `system`. The exact-source DOM check passes 10/10,
 the existing PublicLayout tests pass 3/3, and full TypeScript checking passes.
 This additional source/DOM finding is distinct from the earlier browser
 failure; the actual dark-mode application cases were not reached. Its hosted
-checks are pending at this publication checkpoint. C1's generated startup
-i18n/product bridge and a coordinated stable Core release remain required.
+checks were pending when this preparation checkpoint was recorded. At that
+time, the generated startup i18n/product bridge and a stable Core release
+remained required. The current integration result above supersedes that handoff.
 
 [The correction report](CORE-INTEGRATION-FIXES.md) records exact scope,
-verification and the [C1 handoff](https://github.com/gorazana/ui-react/issues/1#issuecomment-7326935125).
+verification and the [original C1 handoff](https://github.com/gorazana/ui-react/issues/1#issuecomment-7326935125).
 These PRs do not change the failed v0.6.2 acceptance result or unlock UI PR 2.
 
 The [acceptance procedure and continuation](A3-ACCEPTANCE.md#released-core-acceptance--2026-12-01)

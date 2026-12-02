@@ -9,7 +9,10 @@ supersedes their historical private-repository blocker.
 
 - Goravel exactly v1.18.0, Go 1.26.11, React 19 and Inertia 3.
 - Preserve kit ownership, concrete DTOs, strict CSP and the seven workspace
-  skeletons. Do not begin UI Phase 5 or modify C1/B2 implementation files.
+  skeletons. Do not begin UI Phase 5. The subsequent owner instruction explicitly
+  authorizes A3's Core corrections, generated `internal/appui` bridge, merges
+  and v0.6.3 release without waiting for C1/C2. Preserve C2's `cmd/gorazana` and
+  CI ownership and concurrent B2 work.
 - Commit and push every finished item. Never force-push.
 - Merge only with every required job green on the candidate. Tag `v0.1.0`
   on the resulting UI main commit, then report that exact SHA to C1 in issue 1.
@@ -26,8 +29,9 @@ supersedes their historical private-repository blocker.
   token fallback and preserve a hard failure if no access method works.
   Validate shell/YAML, exercise anonymous access with absent and stale secrets,
   and run all three hosted jobs on the pushed branch head.
-- [ ] CLI acceptance: after Core PR 3 merges, record its merge and release
-  identities. Use its actual `new --ui react`, `add`, `remove` and `ui use react`
+- [ ] CLI acceptance: Core PR 3's merge and release identities are recorded in
+  the v0.6.2 result; the corrected acceptance target is v0.6.3. Use its actual
+  `new --ui react`, `add`, `remove` and `ui use react`
   commands with npm and pnpm. Record matching Go/npm kit revisions, the running
   described fixture list, search/paging, same-revision idempotency, removal,
   production build and browser evidence. Distinguish any prerelease rehearsal
@@ -237,29 +241,61 @@ All three standard UI jobs pass at the same tested head on
 [push 46668902689](https://github.com/gorazana/ui-react/actions/runs/46668902689)
 and [PR 46668917888](https://github.com/gorazana/ui-react/actions/runs/46668917888).
 PR 2 remains draft and `v0.1.0` remains uncreated until the complete generated-app
-proof passes as well. Coordinate a corrected immutable Core release with C1;
+proof passes as well. A corrected immutable Core release is required;
 do not move the v0.6.2 tag, silently substitute a local Core, or weaken the
 browser expectations.
 
-### Focused Core corrections prepared by A3
+### Owner-authorized Core completion
 
-The subsequent continuation produced three independent draft Core PRs outside
-the protected CLI/installer and workflow paths:
-[PR 13](https://github.com/gorazana/core/pull/13), catalogue owner,
-`8d2bf6edf68929c613c6bb1055b1b1f6e837bd30`;
-[PR 14](https://github.com/gorazana/core/pull/14), shell-less layout,
-`7ba03f1a925fee87aed4167784500d40d3e70bc7`; and
-[PR 20](https://github.com/gorazana/core/pull/20), missing-theme startup default,
-`4fdca4dd16b4dffeddcce4c3e82e5739029c7b30`. Each item was committed and
-pushed separately. [CORE-INTEGRATION-FIXES.md](CORE-INTEGRATION-FIXES.md)
-records the passing focused tests, independent reviews, local browser limit,
-and remaining C1-generated i18n/product bridge. C1 was notified in
-[issue 1](https://github.com/gorazana/ui-react/issues/1#issuecomment-7326935125).
+The owner explicitly transferred the remaining Core work to A3. There is no
+remaining C1/C2 approval dependency for these corrections or the release.
+Read the current owner decisions before each step; preserve C2's CLI/CI edits.
 
-These fixes do not alter the immutable v0.6.2 result. Await C1's coordinated
-stable release before explicitly changing the manifest and rerunning the
-complete npm/pnpm procedure. Existing kit identities and browser expectations
-remain intact.
+1. **PASS — merge the three reviewed fixes after green checks.** Core PR 13
+   merged as `b883f6858b81e06fa775e0030f4c6ea2dd4f5796`; PR 14 as
+   `fa6ea80df7831b40d6b9885eeb1b3b8f4d37c91e`; PR 20 as
+   `29639b03f2f6e8290639e91db99e6df70cf78afc`. The combined main passed
+   [Core 46766501814](https://github.com/gorazana/core/actions/runs/46766501814)
+   and [CLI 46766501686](https://github.com/gorazana/core/actions/runs/46766501686).
+2. **PASS — implement and merge the generated i18n/product bridge.**
+   [Core PR 27](https://github.com/gorazana/core/pull/27), source
+   `7f0aca397b6b18da46ea098127248e17e6d4ad9c`, merged as
+   `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949` after
+   [Core 46774704597](https://github.com/gorazana/core/actions/runs/46774704597)
+   and [CLI 46774704591](https://github.com/gorazana/core/actions/runs/46774704591)
+   passed. Startup and each described/special render synchronize both stores
+   before rendering children; regression tests cover navigation/back and
+   missing/null i18n/product reset behavior. C2 was notified in
+   [the PR](https://github.com/gorazana/core/pull/27#issuecomment-7329995018).
+3. **NOT RUN — publish Core v0.6.3 through the manual full gate.** Current
+   main at `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949` passes
+   [all 10 Core push jobs](https://github.com/gorazana/core/actions/runs/46779195326)
+   and [all 3 CLI push jobs](https://github.com/gorazana/core/actions/runs/46779195344).
+   Dispatch `ci.yml` on `main` with `release_minor=false`. Require all 17
+   current verification jobs, including Windows Core, Windows npm/pnpm and
+   Windows Native, on the exact candidate. Do not count skipped jobs as passes
+   or enable the minor-tag helper for a patch. If main advances, verify the
+   new candidate rather than tagging an untested commit. Only then create the
+   absent immutable three-part `v0.6.3` tag and resolve its public Go origin.
+   At this checkpoint, no manual run exists on that SHA and the tag is absent;
+   dispatch needs an authenticated surface unavailable through the connector.
+4. **NOT RUN — rerun the complete npm/pnpm procedure and publish UI.** After
+   verifying the stable Core tag, explicitly change only its version/commit in
+   `scripts/phase4/revisions.json`, commit and push. Preserve the accepted
+   kit/fixture revision `721d35bad219275f3689dadbcb191befec805d87` and Defender
+   pin. That change triggers both actual application jobs in `phase4.yml`.
+   Inspect the identities, bytewise idempotency, described page, search/paging,
+   CSP, light/dark desktop/mobile cases, accessibility, ordinary removal and
+   restarted-server proof. Record new v0.6.3 evidence without overwriting the
+   failed v0.6.2 record. Require the standard kit/renderers/installation jobs as
+   well, merge UI PR 2 only when all pass, verify resulting main, then create
+   the absent `v0.1.0` tag on that main commit and report in issue 1.
+
+[CORE-INTEGRATION-FIXES.md](CORE-INTEGRATION-FIXES.md) records the exact source
+and merge identities, focused tests, independent reviews and verification
+limits. Every finished correction was committed and pushed without rewriting
+history. These fixes do not alter the immutable v0.6.2 failure, the kit's
+older-Core compatibility floor or the named-variants decision.
 
 ## Architecture continuation and owner rules
 
@@ -275,8 +311,9 @@ continue to work. Read the current owner file before each implementation step.
 After this UI release, run P-C3 Data (step 10) from Core's
 [implementation prompts](https://github.com/gorazana/core/blob/main/docs/architecture/implementation-prompts.md)
 only once B3's P-B step 5 is on Core main. At the inspected main checkpoint,
-`52b913586554bdeae876d2c6c7083b8232cbe52c`, the new registry/extension-point
-prerequisite is absent. B3's draft PR 12 covers step 4 only. A3 has not started
+`ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`, the new registry/extension-point
+prerequisite is absent. B3's PR 12 covers step 4; the later validation and
+container-binding slices do not establish completed step 5. A3 has not started
 P-C3 implementation or guessed its API. P-X4 is the later UI companion prompt
 in Phase E, coordinated with P-E2 after the stated earlier prerequisites.
 Neither assignment includes the unassigned UI Phase 5 business-page conversion.

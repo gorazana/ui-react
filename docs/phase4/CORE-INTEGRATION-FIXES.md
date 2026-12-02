@@ -8,8 +8,11 @@ These focused Core fixes do not change that historical result or establish a
 new stable acceptance target. UI PR 2 and `v0.1.0` remain gated on the complete
 application procedure and every required UI job.
 
-A3 prepared three independent Core branches outside C1's protected CLI/installer
-paths and C2's workflow paths. The catalogue and layout branches start from
+A3 prepared three independent Core fixes and then, with explicit owner
+authorization, implemented the generated `internal/appui` bridge. All four
+PRs are now merged after their applicable Core and CLI checks passed. The
+bridge preserves C2's `cmd/gorazana` and CI ownership; no further C1/C2 approval
+is required for the authorized release. The catalogue and layout branches start from
 `4ae70527ff0b1506385c14222f343b66a10885d4`; main at their PR creation was
 `a8f0dbfb2058114e74062fc8b6d88e7da58f7cca`, adding only B3's unrelated
 Staticcheck fixture conversion. The theme branch starts from the subsequently
@@ -17,13 +20,14 @@ merged owner decisions at `0d24c2db5d14e48baaf099a8385d478d9d7f61c0`.
 Each fix was committed and pushed separately; no branch history or release
 tag was rewritten.
 
-| Correction | Published SHA | Review |
+| Correction | Published source SHA | Merge SHA |
 | --- | --- | --- |
-| [Core PR 13: authorized owner catalogue](https://github.com/gorazana/core/pull/13) | `8d2bf6edf68929c613c6bb1055b1b1f6e837bd30` | PASS, independent focused review |
-| [Core PR 14: shell-less workspace content frame](https://github.com/gorazana/core/pull/14) | `7ba03f1a925fee87aed4167784500d40d3e70bc7` | PASS, independent focused review |
-| [Core PR 20: missing-theme startup default](https://github.com/gorazana/core/pull/20) | `4fdca4dd16b4dffeddcce4c3e82e5739029c7b30` | PASS, independent focused review |
+| [Core PR 13: authorized owner catalogue](https://github.com/gorazana/core/pull/13) | `8d2bf6edf68929c613c6bb1055b1b1f6e837bd30` | `b883f6858b81e06fa775e0030f4c6ea2dd4f5796` |
+| [Core PR 14: shell-less workspace content frame](https://github.com/gorazana/core/pull/14) | `7ba03f1a925fee87aed4167784500d40d3e70bc7` | `fa6ea80df7831b40d6b9885eeb1b3b8f4d37c91e` |
+| [Core PR 20: missing-theme startup default](https://github.com/gorazana/core/pull/20) | `4fdca4dd16b4dffeddcce4c3e82e5739029c7b30` | `29639b03f2f6e8290639e91db99e6df70cf78afc` |
+| [Core PR 27: generated i18n/product bridge](https://github.com/gorazana/core/pull/27) | `7f0aca397b6b18da46ea098127248e17e6d4ad9c` | `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949` |
 
-All three PRs are draft for coordinated Core integration. They close only the
+All four independent focused reviews **PASS**. These changes close the
 identified Phase 4 defects; they do not claim architecture P-E2 or P-X4
 completion. No existing public name or alias is removed. No upgrade rewrite
 entry is needed. The accepted kit/npm/Go/fixture revision stays
@@ -101,7 +105,7 @@ The follow-up `7ba03f1a925fee87aed4167784500d40d3e70bc7` uses the contract's
 two reported errors before the correction and **PASS** afterward. All **28**
 layout tests also **PASS** again. Production code and assertions are unchanged.
 This follow-up was committed and pushed without rewriting the first commit.
-Fresh hosted checks on the corrected head are required.
+Fresh hosted checks on the corrected head pass, as recorded below.
 
 ## Hosted verification checkpoint
 
@@ -116,8 +120,11 @@ applicable CLI jobs (npm, pnpm and Native).
 
 PR 20's [Core run 46758481652](https://github.com/gorazana/core/actions/runs/46758481652)
 and [CLI run 46758408329](https://github.com/gorazana/core/actions/runs/46758408329)
-are pending at this publication checkpoint. Their result must be checked on
-the exact `4fdca4dd16b4dffeddcce4c3e82e5739029c7b30` head.
+both **PASS** on `4fdca4dd16b4dffeddcce4c3e82e5739029c7b30`.
+The three fixes were merged without rewriting either shell-layout commit.
+Combined main `29639b03f2f6e8290639e91db99e6df70cf78afc` then passed
+[Core 46766501814](https://github.com/gorazana/core/actions/runs/46766501814)
+and [CLI 46766501686](https://github.com/gorazana/core/actions/runs/46766501686).
 
 PR-triggered Core verification intentionally skips Windows and the reusable
 release acceptance; these skips are not counted as passes.
@@ -134,7 +141,7 @@ Core PR 20 changes only that missing-theme fallback to `system`, matching
 `DefaultWorkspaceSettings()`. Explicit account `light`, `dark` and `system`
 choices keep precedence. PublicLayout retains its separate plain-light,
 branded-system and preview policies. The generated React host copies these
-startup statements from the installed Core; no C1 generator file was edited.
+startup statements from the installed Core; PR 20 did not edit generator files.
 
 The portable [DOM diagnostic](startup-theme-dom.mjs) executes the actual
 selection statements extracted from a supplied Core `app.tsx`, records the
@@ -161,40 +168,90 @@ lockfile. The diagnostic proves DOM attribute selection; it does not measure
 browser CSS, geometry or full generated-application behavior. The real
 light/dark npm/pnpm acceptance remains required after the coordinated release.
 
-## Remaining C1 bridge and release handoff
+## Generated i18n/product bridge
 
-[A3's issue 1 handoff](https://github.com/gorazana/ui-react/issues/1#issuecomment-7326935125)
-asks C1 to integrate/release all three fixes with the remaining generated startup
-bridge. The accepted kit already exports `syncI18n(i18n, product)` from
-`@gorazana/ui-react`; generated startup currently updates Core's separate
-store only. The host's `translate` uses Core's `t`, while kit primitives also
-read the kit's global store.
+The owner superseded [the original C1 handoff](https://github.com/gorazana/ui-react/issues/1#issuecomment-7326935125)
+and authorized A3 to finish this change. Core PR 27 adds a generated helper
+that passes the current page's i18n and product values to both Core's real
+`syncI18n` and the accepted kit's `syncI18n` from `@gorazana/ui-react`.
+Generated startup calls it at the existing synchronization point, before
+`root.render`. The described-page wrapper also calls it synchronously before
+creating its renderer child, including the seven special-page entries.
+Missing/null arguments reach each store's reset behavior on every invocation.
 
-Use actual page props to update both stores before initial rendering and at
-the generated described-page render boundary. Current generated special page
-entries also resolve through that boundary. A setup-only call cannot cover
-later Inertia visits, and an effect runs after the first child render. Both
-current arguments must be supplied even when absent, so missing i18n/product
-resets rather than retains the preceding page's state.
+`host.go` requires exactly one recognized Core startup sync statement before
+replacing it. Missing, changed or duplicate statements fail without producing
+a partially rewritten host. Existing startup hooks, C2's narrow Staticcheck
+ignore and older-Core bootstrap compatibility remain intact. The production
+change is limited to `internal/appui/host.go` and its application template;
+the remaining files are regression tests and fixture documentation. It changes
+no public API, dependency, contract hash or deprecated alias. C2 received the
+scope and no-conflict notice in
+[PR comment 7329995018](https://github.com/gorazana/core/pull/27#issuecomment-7329995018).
 
-The generated-output regression should use real kit `t()` and Core host
-translation, verify the first render and subsequent locale/product changes,
-navigation back, missing/null i18n, missing product defaults and document
-language. A `useT()`-only test could hide the global-store defect because that
-hook reads Inertia props independently. C1's template and startup files are
-unchanged by A3.
+The generated-output test executes the actual generated app and host, Core's
+real page resolver and message modules, and separate byte-exact kit message
+stores from accepted revision `721d35bad219275f3689dadbcb191befec805d87`.
+It asserts Core `t`, kit global `t` and the host translator, including direct
+rendering that bypasses the resolver's own sync. React/Inertia transport is
+stubbed; the stores and generated synchronization are real.
 
-B3's draft step-4 PR 12 also changes `http/i18n.go` and
-`testing/archtest/api/http.txt`. Preserve both additive changes when integrating
-the branches and rerun the combined gates; an earlier independent PR pass does
-not establish the later combined result.
+Recorded local verification on source `7f0aca397b6b18da46ea098127248e17e6d4ad9c`:
 
-After C1 identifies a verified immutable stable release, explicitly update
-`scripts/phase4/revisions.json` and execute [the committed acceptance procedure](A3-ACCEPTANCE.md)
-with both managers. Keep the existing exact identity, text, CSP, theme,
-viewport, accessibility, ordinary removal and restarted-server checks. Do not
-move v0.6.2, substitute local Core replacements or rerun the unchanged failed
-release as if it contained these corrections.
+- **PASS:** all seven runtime scenarios, three invalid-startup cases and two
+  existing generator cases. The runtime and invalid-startup regressions were
+  observed failing before implementation and passing afterward. Coverage
+  includes first render, navigation/back with cached components, special pages,
+  direct rendering, missing/null i18n, missing/null product and combined resets;
+  localized plurals, document language and input immutability are checked.
+- **PASS:** the full `internal/appui` race suite and `go vet`, with actual
+  Go 1.26.11, Goravel v1.18.0 and Node 24.22.3. Existing generated-contract
+  checks, including the older Core v0.3.0 consumer, remain green.
+- **PASS:** full `go test -p=2 -buildvcs=false ./...`, 65 packages and zero
+  failures. Its first run identified the new fixture's generic `lib` directory;
+  the fixture moved to `testdata/react/messages`, preserving the strict F3
+  architecture gate and baseline. Formatting and `git diff --check` pass.
+- **PASS:** independent code review, targeted runtime execution and byte-for-byte
+  verification of the two accepted-kit store fixtures. That review also checked
+  the v0.3.0 startup shape. It does not substitute for browser or Windows proof.
+
+Hosted PR-head [Core 46774704597](https://github.com/gorazana/core/actions/runs/46774704597)
+passes all eight applicable jobs and
+[CLI 46774704591](https://github.com/gorazana/core/actions/runs/46774704591)
+passes npm, pnpm and Native, including generated-app TypeScript/build checks.
+PR 27 merged as `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`, preserving
+C2's newer strict-gate main parent. Actual-main
+[Core 46779195326](https://github.com/gorazana/core/actions/runs/46779195326)
+passes all ten applicable jobs and
+[CLI 46779195344](https://github.com/gorazana/core/actions/runs/46779195344)
+passes all three applicable jobs.
+
+## A3 stable release and application gate
+
+**Core v0.6.3 is NOT PUBLISHED at this checkpoint.** No `workflow_dispatch`
+run exists on inspected main `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`.
+Windows/reusable release jobs skipped on push are not passes. The manual
+release path requires `ci.yml` on verified `main` with `release_minor=false`.
+Its current 17 verification jobs comprise Go/race, architecture, Staticcheck,
+govulncheck, UI contracts, five Linux package proofs, Windows Core, four
+npm/pnpm CLI platform cases, and Linux/Windows Native cancellation. The
+minor-tag helper is intentionally skipped for this patch release.
+
+All required jobs must pass on the exact release candidate before A3 creates
+the absent immutable three-part `v0.6.3` tag. If main moves, inspect and verify
+the new candidate. The GitHub connector cannot dispatch a workflow; an
+authenticated dispatch surface is the current operational prerequisite.
+The owner has already authorized the release; no additional C1/C2 permission
+is needed.
+
+After that stable tag and public Go origin are verified, explicitly update only
+the Core version/commit in `scripts/phase4/revisions.json`, commit and push,
+and execute [the committed acceptance procedure](A3-ACCEPTANCE.md#owner-authorized-core-completion)
+with both managers. Keep the accepted kit/fixture and Defender pins and all
+identity, text, CSP, theme, viewport, accessibility, ordinary removal and
+restarted-server checks. Preserve v0.6.2 and its failed evidence; record v0.6.3
+separately. UI PR 2 remains draft, and `v0.1.0` is absent until this complete
+application proof and all standard UI gates pass.
 
 ## Architecture gate
 
@@ -206,10 +263,10 @@ updated companions; current client manifests remain intact.
 The latest owner decisions are merged at
 `0d24c2db5d14e48baaf099a8385d478d9d7f61c0`; they explicitly defer named UI
 type relocation to coordinated Phase F while preserving current identities.
-The later records move at `52b913586554bdeae876d2c6c7083b8232cbe52c`
-does not supply the registry prerequisite: `module/extension` is still absent,
-and B3's
-[PR 12](https://github.com/gorazana/core/pull/12) is an unmerged step-4
-checkpoint. It does not satisfy P-C3's requirement for **P-B step 5 on main**.
+At inspected Core main `ae21b43535e8bfc5e6d5cad1de8b128bd02ec949`,
+`module/extension` is still absent. B3's
+[PR 12](https://github.com/gorazana/core/pull/12) is a step-4 checkpoint;
+the validation/container-binding slices and test-only prerequisite fixes do
+not satisfy P-C3's requirement for **complete P-B step 5 on main**.
 P-C3 is NOT RUN. P-X4 remains coordinated with P-E2 in Phase E. Neither scope
 includes unassigned UI Phase 5 Defender/Tenancy page conversion.
