@@ -139,7 +139,7 @@ preflight and file ownership conflict rules.
    `gorazana add "github.com/gorazana/ui-react/fixtures/described-module@$KIT_SHA"`.
    Resolve the root kit Go module to the selected kit commit after adding the
    fixture (its minimum dependency is the published contract foundation).
-   Verify the selected Go and npm Git commits agree. The fixture declares `"ui": { "react": [] }` and uses Go descriptions
+   Verify the selected Go and npm Git commits agree. The Step-5 fixture declares schema 2 with `"ui": { "pages": true }` and uses Go descriptions
    without page-specific TSX or CSS.
 3. Run the generated app's normal contract generation, typecheck, production
    build and Go startup. Verify the shared Vite entry, brand asset URLs and

@@ -93,7 +93,7 @@ try {
   const modulePath = 'modules/group/proof'
   const module = join(consumer, modulePath)
   await mkdir(join(module, 'ui/react/admin'), { recursive: true })
-  await writeFile(join(module, 'module.json'), JSON.stringify({ ui: { react: ['admin/Board'] } }))
+  await writeFile(join(module, 'module.json'), JSON.stringify({ schema: 2, ui: { special: { react: ['admin/Board'] } } }))
   await writeFile(join(module, 'ui/react/manifest.json'), JSON.stringify({
     schema: 1, kit: 'react', pages: {
       'admin/Board': {

@@ -44,6 +44,11 @@ at the top when tabbed to.
 
 ## Consuming the built kit
 
+The Step-5 development branch targets Core `^0.8.0`; its application-bound
+fixture and schema-2 installer changes are coordinated in
+[the Step-5 handoff](docs/phase4/A4-STEP5.md). The released `v0.1.0` source
+and its verified Core `v0.7.2` pairing remain available at that immutable tag.
+
 This public Git repository is not published to the npm registry. Published Git
 installation needs no repository token; private forks can use optional Git
 credentials. See the [acceptance status](docs/phase4/STATUS.md) and

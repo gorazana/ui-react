@@ -4,15 +4,16 @@ This standalone Go module registers the test-only `described_fixture` module,
 an authenticated read-only records list with named route
 `described_fixture.records.list`. Its Core UI provider describes concrete
 rows, search and page-number controls using the kit Go contract. The package
-has no page-specific TypeScript or CSS. It declares `"ui": { "react": [] }`.
+has no page-specific TypeScript or CSS. Its schema-2 manifest declares
+`"ui": { "pages": true }` without kit-specific special pages.
 
-The supported Core release range is `core: "^0.7.0"`, matching the kit installer
-and the fixture's Go requirement. Schema 1 also requires the existing
-`starter: ">=0.3.0"` declaration. That field compares against Core's separate
-`module.StarterVersion` compatibility value, not its Git release tag; it uses
-comparison syntax and cannot hold the caret Core range. The descriptor and
-the checked-in manifest declare both fields consistently. Step 5 replaces
-this schema-1 metadata with the approved schema-2 manifest.
+The Step-5 Core compatibility range is `core: "^0.8.0"`, matching the kit
+installer. `Module()` embeds these exact manifest bytes in `module.New`.
+The provider contributes pages, permission declarations, routes, route keys
+and the owner catalogue through their typed points with `module.For(app, Key)`.
+The schema-1 metadata and duplicate Go catalogue declarations are removed.
+The cohort's published Go dependency pin and full generated-application
+acceptance are tracked in [the Step-5 handoff](../../docs/phase4/A4-STEP5.md).
 
 ## Install into a C1 proof application
 
@@ -47,16 +48,21 @@ Both transport modes remain subject to the same Core permission.
 
 ## Source-level verification
 
-`TestManifestPassesReleasedCorePreflight` runs the real catalogue preflight
-against the selected Core's `module.StarterVersion` and checks that the
-descriptor and manifest agree on their Core and starter ranges. It catches
-metadata that decodes successfully but would make the ordinary CLI `add` fail.
+`TestManifestPassesSelectedCorePreflight` uses Core's strict schema-2 decoder,
+checks complete agreement with the embedded descriptor and the Go module
+identity, and constructs the real registry to validate the selected Core
+compatibility. The full CLI installation proof follows the coordinated
+published Core candidate; a focused source test does not claim that proof.
 
 `TestInstalledModuleBootCompilesDescribedList` registers the module's provider
 and exact route with the Core registry, finalizes Core startup inputs and
 compiles the installed React client manifest against its Go descriptions.
-The test uses framework registration doubles, then the real Core compiler and
-`uihttp.Adapter`. It loads the kit's generated source manifest relative to
+The test uses `fakes.App`'s real isolated container with route/Gate registration
+doubles, then the real Core compiler and application-bound `uihttp.Adapter`.
+It checks that pages and permission declarations do not appear in a second
+application. `TestPermissionCheckerUsesOwningApplication` verifies independent
+host grants and fail-closed resolution. The compiler test loads the kit's
+generated source manifest relative to
 this repository by default. Set `GORAZANA_UI_REACT_CLIENT_MANIFEST` to an
 absolute path to exercise the bytes from an installed npm package.
 
