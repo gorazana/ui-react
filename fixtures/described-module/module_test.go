@@ -72,6 +72,32 @@ func (a *routeAction) Name(name string) route.Action {
 	return a
 }
 
+func TestManifestPassesReleasedCorePreflight(t *testing.T) {
+	metadata, err := os.Open("module.json")
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer metadata.Close()
+	spec, err := catalogue.DecodeManifest(metadata)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if diagnostics := catalogue.CheckManifests([]catalogue.Manifest{spec}, catalogue.ManifestCheckOptions{
+		StarterVersion: module.StarterVersion,
+	}); len(diagnostics) != 0 {
+		t.Fatalf("fixture is not installable on the selected released Core: %+v", diagnostics)
+	}
+	provider, ok := Module().(module.MetadataProvider)
+	if !ok {
+		t.Fatal("fixture descriptor must expose its catalogue metadata")
+	}
+	live := provider.Metadata()
+	if spec.Core != "^0.7.0" || live.Core != spec.Core || live.Starter != spec.Starter {
+		t.Fatalf("Core and starter compatibility metadata differ: manifest Core=%q Starter=%q; descriptor Core=%q Starter=%q",
+			spec.Core, spec.Starter, live.Core, live.Starter)
+	}
+}
+
 func TestInstalledModuleBootCompilesDescribedList(t *testing.T) {
 	descriptor := Module()
 	metadata, err := os.Open("module.json")

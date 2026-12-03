@@ -6,6 +6,14 @@ an authenticated read-only records list with named route
 rows, search and page-number controls using the kit Go contract. The package
 has no page-specific TypeScript or CSS. It declares `"ui": { "react": [] }`.
 
+The supported Core release range is `core: "^0.7.0"`, matching the kit installer
+and the fixture's Go requirement. Schema 1 also requires the existing
+`starter: ">=0.3.0"` declaration. That field compares against Core's separate
+`module.StarterVersion` compatibility value, not its Git release tag; it uses
+comparison syntax and cannot hold the caret Core range. The descriptor and
+the checked-in manifest declare both fields consistently. Step 5 replaces
+this schema-1 metadata with the approved schema-2 manifest.
+
 ## Install into a C1 proof application
 
 Use [the C1 integration guide](../../docs/phase4/C1-HANDOFF.md) and its pinned
@@ -38,6 +46,11 @@ Search `Operations` to exercise a bounded result and reset to page one.
 Both transport modes remain subject to the same Core permission.
 
 ## Source-level verification
+
+`TestManifestPassesReleasedCorePreflight` runs the real catalogue preflight
+against the selected Core's `module.StarterVersion` and checks that the
+descriptor and manifest agree on their Core and starter ranges. It catches
+metadata that decodes successfully but would make the ordinary CLI `add` fail.
 
 `TestInstalledModuleBootCompilesDescribedList` registers the module's provider
 and exact route with the Core registry, finalizes Core startup inputs and
