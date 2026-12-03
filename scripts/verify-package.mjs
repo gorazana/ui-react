@@ -16,7 +16,9 @@ function run(command, args, cwd = process.cwd()) {
   return result.stdout
 }
 try {
-  const packed = JSON.parse(run(npm, ['pack', '--json', '--ignore-scripts', '--pack-destination', directory]))[0]
+  // npm 10 can print prepare output even with --json and --ignore-scripts.
+  // Keep lifecycle output out of the machine-readable pack manifest.
+  const packed = JSON.parse(run(npm, ['pack', '--json', '--ignore-scripts', '--foreground-scripts=false', '--pack-destination', directory]))[0]
   const paths = packed.files.map(file => file.path)
   for (const path of ['dist/index.js', 'dist/index.d.ts', 'dist/ui-react.css', 'dist/brand/identity/mark.svg', 'dist/locales/en.json', 'dist/locales/fr.json']) assert.ok(paths.includes(path), `Package asset missing: ${path}`)
   assert.ok(!paths.some(path => path.includes('node_modules') || path.startsWith('gallery/') || path.includes('.test.')), 'Runtime package excludes tests and gallery')
