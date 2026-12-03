@@ -124,6 +124,7 @@ try {
     npm: run('npm-version', 'npm', ['--version']), pnpm: run('pnpm-version', 'pnpm', ['--version']),
   }
   assert.match(summary.tools.go, /^go version go1\.26\.11 /)
+  assert.match(summary.tools.node, /^v22\./, 'Application acceptance requires Node 22')
   assert.equal(summary.tools.pnpm, '10.11.0')
   // Final acceptance selects the stable release name while anchoring its
   // origin to the recorded immutable commit. Rehearsals select a commit.

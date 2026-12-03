@@ -6,7 +6,7 @@
   "title": "Described fixture",
   "summary": "Synthetic records list for testing a described React application.",
   "defaultGroup": "proofs",
-  "starter": ">=0.3.0",
+  "starter": "^0.7.0",
   "requires": { "modules": [], "bindings": [] },
   "enhances": { "modules": [], "bindings": [] },
   "conflicts": [],

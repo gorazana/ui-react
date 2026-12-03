@@ -1,14 +1,14 @@
 {
   "scope": "merged-release-acceptance",
   "core": {
-    "commit": "e4ee89e0bd1cb6607fbdc38901b03bbcecda367a",
-    "release": "v0.6.3"
+    "commit": "38a77dca6dfa9843ae9e47d1c7288969cfe7caf8",
+    "release": "v0.7.0"
   },
   "kit": {
     "commit": "721d35bad219275f3689dadbcb191befec805d87",
     "build": "0.2.0"
   },
   "defender": {
-    "commit": "bd72d42f9be092522b717bb4ec2abd62d3bae629"
+    "commit": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b"
   }
 }
