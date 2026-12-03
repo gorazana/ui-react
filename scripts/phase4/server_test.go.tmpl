@@ -33,7 +33,7 @@ func TestPhase4BrowserServer(t *testing.T) {
 		// then apply Defender's normal explicit administrator grants.
 		if err := authz.SeedPermissions("described_fixture", []security.Permission{{
 			Name: "described_fixture.records.view", Label: "described_fixture.permissions.records_view",
-			Installation: true,
+			Available: security.InstallationOnly,
 		}}); err != nil {
 			t.Fatal(err)
 		}

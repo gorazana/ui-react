@@ -8,7 +8,8 @@ including the separately completed five-job tag verification.
 
 The governing owner decisions, ADR-14/15/19/20, migration plan, applicable
 implementation prompts and restart README were reread on Core main
-`30b23902d6eeb6f0afcb08ffcc2bb8824f2a2e6e`, including merged ADR-21. The
+`14072fb6ee83e5e46d0d015b8c86ce2b8672933a`, including merged ADR-21 and
+ADR-22. The
 specified historical UI integration checkpoint was reread separately.
 
 ## Changed and removed
@@ -24,7 +25,11 @@ specified historical UI integration checkpoint was reread separately.
 - `security.Permission` carries a translation label. Gate registration and
   persisted catalogue seeding use the explicit owner signatures. The ordinary
   Defender grants and sign-in requirements remain in the application proof;
-  `Installation: true` classifies the fixture's existing grant outside any tenant.
+  `Available: security.InstallationOnly` classifies the fixture's existing grant
+  outside any tenant, following ADR-22 R24. The historical fixture registered no
+  tenant permission, so `Everywhere` would broaden its availability. The browser
+  seeding template uses the same classification, and the existing registration
+  regression requires that exact value.
   Invalid and typed-nil host permission services fail closed with a typed
   unavailable error.
 - The kit requires Core `^0.8.0`. Its Vite reader accepts schema-2 `ui.pages`
@@ -36,17 +41,24 @@ specified historical UI integration checkpoint was reread separately.
   Installer/binding schema 1, UI wire schemas, renderer type identities,
   package/build identity 0.2.0 and generated contract bytes stay intact.
 
-The renderer fixture remains a neutral compiler proof. Its real application
+The renderer fixture remains a neutral compiler proof. Its permission declarations
+explicitly use `security.TenantOnly`, preserving their previous zero-value
+classification. They are compiler inputs, not evidence of historical tenant
+grants; their complete name collection remains unfiltered. Its real application
 container exercises descriptor and point registration; its static route
 definitions do not claim an HTTP boot, Gate or generated-host acceptance.
 
 ## Verification scope
 
-Focused Go checks use the unchanged published UI-transport source from
+The initial, pre-R24 focused Go checks used the unchanged published UI-transport source from
 [Core #74](https://github.com/gorazana/core/pull/74),
 `f707e3a1c2d8c59fc9f8a5a530fb0e86d3a7b38a`, through external temporary
-modfiles. These are prerelease source checks, with no replacement committed.
-The companion PR records exact test counts; hosted cohort checks remain pending.
+modfiles. These are historical prerelease source checks, with no replacement
+committed. That source still has the replaced permission field and cannot verify
+the `Available` conversion. Fresh Go execution of this follow-up requires B4's
+published R24 contract; complete application acceptance also requires C3's
+composed bootstrap and dependency target. The companion PR records each exact
+source, test count and hosted result separately.
 
 The installer regressions first reject the old reader, then pass with both
 npm and pnpm. The Go checks retain all existing descriptions and compiler
@@ -73,6 +85,10 @@ The same PR will receive those updates; no old API alias or local replacement
 will be published to make the integration appear complete.
 
 C3 supplies the v0.8.0 third-party upgrade rule set and Breaking entries;
-first-party sources convert directly. No Step-5 tag is created independently.
+first-party sources convert directly. R24 resolves the former permission-scope
+design question; the remaining hold is published implementation and integration.
+The `configureUI(app)` helper is called after `module.Bind` inside `WithProviders`
+in the complete generated bootstrap specified by ADR-22 R21; C3 owns that caller.
+No Step-5 tag is created independently.
 Data step 10 awaits released ports 14+15 and 17. UI/std, conformance, shells,
 areas and default pages remain the later P-E2/P-X4 steps 18–20.

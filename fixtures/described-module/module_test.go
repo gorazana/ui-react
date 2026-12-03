@@ -131,8 +131,8 @@ func TestInstalledModuleBootCompilesDescribedList(t *testing.T) {
 	if got := security.Declarations.All(registry); !reflect.DeepEqual(got, permissions()) {
 		t.Fatalf("fixture permission catalogue differs from its Gate registration: %+v", got)
 	}
-	if got := security.Declarations.All(registry); len(got) != 1 || !got[0].Installation {
-		t.Fatalf("fixture permission must remain grantable outside a tenant: %+v", got)
+	if got := security.Declarations.All(registry); len(got) != 1 || got[0].Available != security.InstallationOnly {
+		t.Fatalf("fixture permission must remain grantable only outside a tenant: %+v", got)
 	}
 	if pages := ui.Pages.All(registry); len(pages) != 1 || pages[0].ID != Key {
 		t.Fatalf("fixture pages were not registered under their owner: %+v", pages)

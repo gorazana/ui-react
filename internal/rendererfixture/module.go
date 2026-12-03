@@ -18,7 +18,7 @@ func (p fixtureProvider) Register(app foundation.Application) {
 	registrar := module.For(app, "fixture")
 	ui.Pages.Add(registrar, p.input.Modules...)
 	for _, permission := range p.input.Permissions {
-		security.Declarations.Add(registrar, security.Permission{Name: string(permission), Label: string(permission)})
+		security.Declarations.Add(registrar, security.Permission{Name: string(permission), Label: string(permission), Available: security.TenantOnly})
 	}
 	for _, route := range p.input.Routes {
 		if route.Exposed {
