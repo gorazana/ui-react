@@ -227,6 +227,8 @@ async function capture(page, report, name, theme, viewport) {
   })
   await expect.poll(() => page.evaluate(() => getComputedStyle(document.documentElement).colorScheme)).toBe(theme)
   const appearance = await page.evaluate(() => ({
+    title: document.title,
+    titleElements: document.head.querySelectorAll('title').length,
     theme: document.documentElement.dataset.uiTheme,
     colorScheme: getComputedStyle(document.documentElement).colorScheme,
     prefersDark: matchMedia('(prefers-color-scheme: dark)').matches,
@@ -246,6 +248,8 @@ async function capture(page, report, name, theme, viewport) {
     nodes: item.nodes.map(node => ({ target: node.target, failureSummary: node.failureSummary })) }))
   await json(`${prefix}-axe.json`, { violations: findings(axe.violations), incomplete: findings(axe.incomplete), passes: axe.passes.map(item => item.id) })
   report.states.push({ name, appearance, screenshot: `${prefix}.png`, axe: `${prefix}-axe.json`, violations: axe.violations.length })
+  await expect(page).toHaveTitle(report.initial.title)
+  await expect(page.locator('head > title')).toHaveCount(1)
   assert.deepEqual(axe.violations.map(item => ({ id: item.id, impact: item.impact, nodes: item.nodes.map(node => node.target) })), [], 'Full axe scan')
 }
 async function query(page, report, search, number, keys, total, action) {
@@ -274,9 +278,12 @@ async function installed(page, context, report, theme, viewport) {
   await expect(page.getByRole('heading', { name: 'Described fixture records', exact: true })).toBeVisible()
   const initial = await page.locator('script[data-page="app"]').evaluate(element => {
     const page = JSON.parse(element.textContent)
-    return { component: page.component, ui: typeof page.props.ui === 'string' ? JSON.parse(page.props.ui) : page.props.ui }
+    return { component: page.component, title: page.props.title,
+      ui: typeof page.props.ui === 'string' ? JSON.parse(page.props.ui) : page.props.ui }
   })
   assert.equal(initial.component, 'kit/DescribedPage')
+  assert.equal(typeof initial.title, 'string')
+  assert.ok(initial.title.trim(), 'The actual server response must supply a nonempty page title')
   checkData(initial.ui, ['flora', 'idris'], '', 1, 3)
   assert.equal(schema.status(), 200)
   const description = await schema.json()
@@ -285,7 +292,7 @@ async function installed(page, context, report, theme, viewport) {
   report.component = initial.component
   report.schemaRef = description.ref
   report.schema = { url: urlLabel(schema.url()), status: schema.status(), page: description.page.id }
-  report.initial = { schemaRef: initial.ui.schemaRef, data: initial.ui.data }
+  report.initial = { title: initial.title, schemaRef: initial.ui.schemaRef, data: initial.ui.data }
   report.csp = documentResponse.headers()['content-security-policy']
   await visibleRows(page, ['flora', 'idris'])
   await capture(page, report, 'initial', theme, viewport)
