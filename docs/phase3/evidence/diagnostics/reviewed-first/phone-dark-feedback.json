@@ -1,0 +1,54 @@
+{
+  "method": "trusted input/click event.timeStamp to second requestAnimationFrame; committed UI checked at first frame",
+  "samples": [
+    {
+      "kind": "selection",
+      "ms": 26.799999997019768,
+      "stateVisible": true,
+      "serverReplies": 0
+    },
+    {
+      "kind": "selection",
+      "ms": 25.5,
+      "stateVisible": true,
+      "serverReplies": 0
+    },
+    {
+      "kind": "selection",
+      "ms": 23.400000005960464,
+      "stateVisible": true,
+      "serverReplies": 0
+    },
+    {
+      "kind": "selection",
+      "ms": 402.6000000014901,
+      "stateVisible": true,
+      "serverReplies": 0
+    },
+    {
+      "kind": "input",
+      "ms": 56,
+      "stateVisible": true,
+      "serverReplies": 0
+    },
+    {
+      "kind": "input",
+      "ms": 24.100000001490116,
+      "stateVisible": true,
+      "serverReplies": 0
+    },
+    {
+      "kind": "input",
+      "ms": 25.400000005960464,
+      "stateVisible": true,
+      "serverReplies": 0
+    },
+    {
+      "kind": "input",
+      "ms": 20.899999998509884,
+      "stateVisible": true,
+      "serverReplies": 0
+    }
+  ],
+  "maxMs": 100
+}

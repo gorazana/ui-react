@@ -1,7 +1,8 @@
 import type { ChangeEvent } from 'react'
 import { Select } from '../Select'
 import { nativeName } from '../LanguageSwitch'
-import { useI18n, useT } from '../../lib/i18n'
+import { t as defaultTranslate, useI18n, useT } from '../../lib/i18n'
+import type { I18nView } from '../../types/generated'
 
 /** Field values; empty strings (and week start "0") mean automatic. */
 export interface RegionalValues {
@@ -29,20 +30,31 @@ function example(format: () => string): string | undefined {
 }
 
 /** Language, time zone, date and number formats and week start, with live examples. */
-export function RegionalFields({
-  values,
-  errors = {},
-  onChange,
-  idPrefix = 'regional',
-}: {
+interface RegionalFieldProps {
   values: RegionalValues
   errors?: Partial<Record<keyof RegionalValues, string>>
   onChange: (e: ChangeEvent<HTMLSelectElement>) => void
   idPrefix?: string
-}) {
-  const t = useT()
+  automatic?: boolean
+  required?: boolean
+}
+
+export function RegionalFields(props: RegionalFieldProps) {
   const i18n = useI18n()
-  const automatic = { value: '', label: t('core.region_automatic') }
+  const translate = useT()
+  return <RegionalInputs {...props} preferences={i18n} translate={translate} />
+}
+
+/** The same controls for hosts that supply their own locale context. */
+export function RegionalInputs({
+  values, errors = {}, onChange, idPrefix = 'regional', automatic = true, required,
+  preferences: i18n, translate: t = defaultTranslate,
+}: RegionalFieldProps & {
+  preferences: Pick<I18nView, 'locale' | 'locales' | 'timeZone' | 'numberFormat' | 'dateFormat'>
+  translate?: typeof defaultTranslate
+}) {
+  const automaticOption = { value: '', label: t('core.region_automatic') }
+  const defaults = automatic ? [automaticOption] : []
   const languages = i18n.locales.map((locale) => ({ value: locale, label: nativeName(locale) }))
   const dateExample = example(() => new Intl.DateTimeFormat(values.language || i18n.locale, {
     dateStyle: (values.date_format || i18n.dateFormat) as 'short' | 'medium' | 'long',
@@ -56,17 +68,17 @@ export function RegionalFields({
   const id = (name: string) => `${idPrefix}-${name}`
   return (
     <>
-      <Select id={id('language')} name="language" label={t('core.region_language')} value={values.language} error={errors.language} onChange={onChange} options={[automatic, ...languages]} />
-      <Select
+      <Select required={required} id={id('language')} name="language" label={t('core.region_language')} value={values.language} error={errors.language} onChange={onChange} options={[...defaults, ...languages]} />
+      <Select required={required}
         id={id('time_zone')}
         name="time_zone"
         label={t('core.region_time_zone')}
         value={values.time_zone}
         error={errors.time_zone}
         onChange={onChange}
-        options={[automatic, ...timeZones().map((zone) => ({ value: zone, label: zone.replace(/_/g, ' ') }))]}
+        options={[...defaults, ...timeZones().map((zone) => ({ value: zone, label: zone.replace(/_/g, ' ') }))]}
       />
-      <Select
+      <Select required={required}
         id={id('date_format')}
         name="date_format"
         label={t('core.region_date_format')}
@@ -74,9 +86,9 @@ export function RegionalFields({
         error={errors.date_format}
         onChange={onChange}
         help={dateExample ? t('core.region_example', { example: dateExample }) : undefined}
-        options={[automatic, ...['short', 'medium', 'long'].map((style) => ({ value: style, label: t(`core.region_date_${style}`) }))]}
+        options={[...defaults, ...['short', 'medium', 'long'].map((style) => ({ value: style, label: t(`core.region_date_${style}`) }))]}
       />
-      <Select
+      <Select required={required}
         id={id('number_format')}
         name="number_format"
         label={t('core.region_number_format')}
@@ -84,16 +96,16 @@ export function RegionalFields({
         error={errors.number_format}
         onChange={onChange}
         help={numberExample ? t('core.region_example', { example: numberExample }) : undefined}
-        options={[automatic, ...languages]}
+        options={[...defaults, ...languages]}
       />
-      <Select
+      <Select required={required}
         id={id('week_start')}
         name="week_start"
         label={t('core.region_week_start')}
         value={values.week_start}
         error={errors.week_start}
         onChange={onChange}
-        options={[{ value: '0', label: automatic.label }, ...weekdays]}
+        options={[...(automatic ? [{ ...automaticOption, value: '0' }] : []), ...weekdays]}
       />
     </>
   )

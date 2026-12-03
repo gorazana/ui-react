@@ -4,10 +4,13 @@
 @import "./workspace.css";
 @import "./auth.css";
 @import "./geometry.css";
+@import "../renderers/renderers.css";
 
 @source "../components";
 @source "../layouts";
 @source "../primitives";
+@source "../renderers";
+@source "../workspaces";
 
 /* This adapter contains references only. Values remain in the canonical source. */
 @theme inline {

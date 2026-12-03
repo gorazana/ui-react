@@ -7,3 +7,6 @@ coverage/
 *.tgz
 *.tsbuildinfo
 __pycache__/
+renderer-dist/
+renderer-test-results/
+node_modules

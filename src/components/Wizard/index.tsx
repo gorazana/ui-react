@@ -9,6 +9,7 @@ export interface WizardProps {
   steps: WizardStep[]
   current: number
   onStepChange: (step: number) => void
+  headingLevel?: 2 | 3
   nextLabel: string
   backLabel: string
   /** Caller owns validation and persistence; no hidden network or form submission. */
@@ -18,14 +19,15 @@ export interface WizardProps {
 }
 /** Controlled composition, usable inline or inside a Modal. Step content stays
  * mounted so moving backwards preserves file inputs and local drafts. */
-export function Wizard({ label, steps, current, onStepChange, nextLabel, backLabel, canContinue = true, busy = false, finish }: WizardProps) {
+export function Wizard({ label, steps, current, onStepChange, headingLevel = 3, nextLabel, backLabel, canContinue = true, busy = false, finish }: WizardProps) {
+  const Heading = headingLevel === 2 ? 'h2' : 'h3'
   const id = useId()
   const panel = useRef<HTMLHeadingElement>(null)
   const prior = useRef(current)
   useEffect(() => { if (prior.current !== current) panel.current?.focus(); prior.current = current }, [current])
   return <div className="ui-wizard">
     <Stepper label={label} steps={steps.map((step, i) => ({ label: step.label, state: i === current ? 'current' : i < current ? 'done' : 'todo' }))} />
-    <h3 ref={panel} tabIndex={-1} id={`${id}-step`}>{steps[current]?.label}</h3>
+    <Heading ref={panel} tabIndex={-1} id={`${id}-step`}>{steps[current]?.label}</Heading>
     {steps.map((step, i) => <section className="ui-wizard-panel" key={step.id} hidden={i !== current} aria-labelledby={i === current ? `${id}-step` : undefined}>{step.content}</section>)}
     <div className="ui-wizard-actions">
       {current > 0 && <Button label={backLabel} emphasis="ghost" disabled={busy} onClick={() => onStepChange(current - 1)} />}

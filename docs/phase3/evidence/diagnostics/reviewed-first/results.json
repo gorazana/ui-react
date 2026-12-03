@@ -1,0 +1,2796 @@
+{
+  "config": {
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "/workspace/scratch/94bde239ed1a/ui-react-phase34/node_modules/.bin/playwright",
+      "test",
+      "--config",
+      "playwright.renderers.config.ts"
+    ],
+    "configFile": "/workspace/scratch/94bde239ed1a/ui-react-phase34/playwright.renderers.config.ts",
+    "rootDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "desktop-light",
+        "name": "desktop-light",
+        "testDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 75000
+      },
+      {
+        "outputDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "desktop-dark",
+        "name": "desktop-dark",
+        "testDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 75000
+      },
+      {
+        "outputDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "phone-light",
+        "name": "phone-light",
+        "testDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 75000
+      },
+      {
+        "outputDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "phone-dark",
+        "name": "phone-dark",
+        "testDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 75000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "desktop-light",
+        "testDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers",
+        "snapshotDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 75000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4174",
+          "browserName": "chromium",
+          "actionTimeout": 10000,
+          "navigationTimeout": 20000,
+          "launchOptions": {
+            "executablePath": "/workspace/scratch/d84a17434751/release-browser-tools/runtime/chromium"
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "viewport": {
+            "width": 1366,
+            "height": 900
+          },
+          "colorScheme": "light"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desktop-light"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "desktop-dark",
+        "testDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers",
+        "snapshotDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 75000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4174",
+          "browserName": "chromium",
+          "actionTimeout": 10000,
+          "navigationTimeout": 20000,
+          "launchOptions": {
+            "executablePath": "/workspace/scratch/d84a17434751/release-browser-tools/runtime/chromium"
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "viewport": {
+            "width": 1366,
+            "height": 900
+          },
+          "colorScheme": "dark"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desktop-dark"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "phone-light",
+        "testDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers",
+        "snapshotDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 75000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4174",
+          "browserName": "chromium",
+          "actionTimeout": 10000,
+          "navigationTimeout": 20000,
+          "launchOptions": {
+            "executablePath": "/workspace/scratch/d84a17434751/release-browser-tools/runtime/chromium"
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "colorScheme": "light",
+          "isMobile": true,
+          "hasTouch": true
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "phone-light"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "phone-dark",
+        "testDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers",
+        "snapshotDir": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 75000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4174",
+          "browserName": "chromium",
+          "actionTimeout": 10000,
+          "navigationTimeout": 20000,
+          "launchOptions": {
+            "executablePath": "/workspace/scratch/d84a17434751/release-browser-tools/runtime/chromium"
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "colorScheme": "dark",
+          "isMobile": true,
+          "hasTouch": true
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "phone-dark"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/renderers/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 1,
+    "webServer": {
+      "command": "node_modules/.bin/vite build --config vite.renderers.config.ts && node scripts/serve-renderers.mjs",
+      "url": "http://127.0.0.1:4174/__renderer/health",
+      "reuseExistingServer": false,
+      "timeout": 180000
+    }
+  },
+  "suites": [
+    {
+      "title": "renderer.spec.ts",
+      "file": "renderer.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "branding renders its generated fixture and meets axe/CSP gates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3944,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:25.967Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-branding",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-branding-renders--ccea8-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-branding-dff515e64fbffea4b82537789cce40656293c1e2.json"
+                    },
+                    {
+                      "name": "axe-branding-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-branding-renders--ccea8-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-branding-items-42ee322f797cd07dd6c49d2109f03f46f551c062.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3086,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:14.688Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-branding",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-branding-renders--ccea8-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-branding-14de11749d219d873756007a37dba4845a85645c.json"
+                    },
+                    {
+                      "name": "axe-branding-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-branding-renders--ccea8-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-branding-items-c3a21b5a9cd55d0d879626f0e5e8d944eef8bef5.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2710,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:01.830Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-branding",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-branding-renders--ccea8-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-branding-fc02db8ba370e25d45959f1b9d271dc1075d5ed4.json"
+                    },
+                    {
+                      "name": "axe-branding-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-branding-renders--ccea8-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-branding-items-aead83035004cc7a8674507725de6c254059363a.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3467,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:50.233Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-branding",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-branding-renders--ccea8-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-branding-fcb572f53ed07da68a8b7eab2a9cf746958c753f.json"
+                    },
+                    {
+                      "name": "axe-branding-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-branding-renders--ccea8-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-branding-items-38501e5d97379bac12c6c8c367306cb11d44d9fe.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-917df08c4564edc85e95",
+          "file": "renderer.spec.ts",
+          "line": 59,
+          "column": 3
+        },
+        {
+          "title": "cms renders its generated fixture and meets axe/CSP gates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2929,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:30.014Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-cms",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-cms-renders-its-g-ca1f3-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-cms-6663acf5d5a3ca55d8386da2b7f45680806b35bd.json"
+                    },
+                    {
+                      "name": "axe-cms-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-cms-renders-its-g-ca1f3-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-cms-items-cff76b5d7556a21ea589fd4f46995bd087713fef.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2474,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:17.997Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-cms",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-cms-renders-its-g-ca1f3-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-cms-85ce2be65841bc7032ecee948926b62424615d58.json"
+                    },
+                    {
+                      "name": "axe-cms-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-cms-renders-its-g-ca1f3-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-cms-items-55de00ad74e2c43959a8bbf74525653e519fdf99.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2657,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:04.607Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-cms",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-cms-renders-its-g-ca1f3-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-cms-c6c67df0f38c18cfe652bbc55756a8d81d56c0f4.json"
+                    },
+                    {
+                      "name": "axe-cms-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-cms-renders-its-g-ca1f3-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-cms-items-f25f3bce4e845c070ea184cdfaba3a32f58ac3d8.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2600,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:53.775Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-cms",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-cms-renders-its-g-ca1f3-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-cms-19717a608e409ef3687ce19c37a200111cc98df6.json"
+                    },
+                    {
+                      "name": "axe-cms-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-cms-renders-its-g-ca1f3-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-cms-items-2016aaf4409643f586235638c80b81592786d339.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-9454fd669ba5e7405703",
+          "file": "renderer.spec.ts",
+          "line": 59,
+          "column": 3
+        },
+        {
+          "title": "dashboard renders its generated fixture and meets axe/CSP gates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1560,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:32.958Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-dashboard",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-dashboard-renders-939f0-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-dashboard-afebcfdfcd1d3963d332df7160f38810a7ae6553.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1504,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:20.506Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-dashboard",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-dashboard-renders-939f0-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-dashboard-e3e8621e71802171a181e99c069b722b4adab306.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1554,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:07.272Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-dashboard",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-dashboard-renders-939f0-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-dashboard-6af4ea576cb28545522cc8c06688aa4d7ed955d3.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1358,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:56.384Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-dashboard",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-dashboard-renders-939f0-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-dashboard-05eb1947a0d22e32dd4231d235fbd5b90a26ed05.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-9f20e6dc520f33bfd986",
+          "file": "renderer.spec.ts",
+          "line": 59,
+          "column": 3
+        },
+        {
+          "title": "detail renders its generated fixture and meets axe/CSP gates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2390,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:34.533Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-detail",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-detail-renders-it-510ae-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-detail-b3399ab1849231cdef83b0149bcd6407b8e54da0.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1978,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:22.019Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-detail",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-detail-renders-it-510ae-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-detail-2e032b17cdf2cfcc241b9d4c70a1bf1423b4fb59.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2433,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:08.834Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-detail",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-detail-renders-it-510ae-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-detail-f83197381edac9fbfb948b7d63eca66a278e4a3f.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2399,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:57.750Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-detail",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-detail-renders-it-510ae-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-detail-649fe50cbd5dc88d90e5faae6f39de9b84898cc5.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-a15a2c612a5ef31c9c57",
+          "file": "renderer.spec.ts",
+          "line": 59,
+          "column": 3
+        },
+        {
+          "title": "document renders its generated fixture and meets axe/CSP gates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2968,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:36.957Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-document",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-document-renders--d692e-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-document-8b4ebdf1fa51830406d0370bf1ddd5ade8daa796.json"
+                    },
+                    {
+                      "name": "axe-document-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-document-renders--d692e-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-document-items-5b0889912c021ceada3ca7d4b259c0346a04d0bf.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2376,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:24.007Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-document",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-document-renders--d692e-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-document-23485c7bd55bd6e24e4f43eb7904e881e2a2c976.json"
+                    },
+                    {
+                      "name": "axe-document-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-document-renders--d692e-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-document-items-14d8c250d08c26affef16710bdaacfaef41d0f48.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2315,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:11.274Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-document",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-document-renders--d692e-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-document-af15d80bc28fc1be800ea903f43236e8aa06459c.json"
+                    },
+                    {
+                      "name": "axe-document-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-document-renders--d692e-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-document-items-bf80413a1680aa5e2337862982d7c8ade527319c.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2289,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:00.155Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-document",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-document-renders--d692e-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-document-6f91af9c90f82366cce85402662decc40b3c9ec1.json"
+                    },
+                    {
+                      "name": "axe-document-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-document-renders--d692e-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-document-items-937fac53d6395fb9903ad7f72476a1c5873d9d66.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-b076190af709032c65af",
+          "file": "renderer.spec.ts",
+          "line": 59,
+          "column": 3
+        },
+        {
+          "title": "form renders its generated fixture and meets axe/CSP gates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1634,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:39.947Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-form",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-form-renders-its--1c5ff-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-form-d395d3e85e6a2bb2b6e6546f28c7016fe46b530e.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2170,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:26.391Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-form",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-form-renders-its--1c5ff-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-form-137927f9fc671a35a020739c4096c30d77490b7a.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1947,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:13.596Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-form",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-form-renders-its--1c5ff-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-form-95c3ea54c508f88fd01cfdb7ab4d2853008bcd3b.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1941,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:02.452Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-form",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-form-renders-its--1c5ff-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-form-745f3bd5683793dd684a7ffcea324161d2d3f86e.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-b7e06eeeb66c60a46fc9",
+          "file": "renderer.spec.ts",
+          "line": 59,
+          "column": 3
+        },
+        {
+          "title": "list renders its generated fixture and meets axe/CSP gates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2631,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:41.589Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-list",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-list-renders-its--b2cfd-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-list-da161447f40f23052697e94802ba7748f6ac9840.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3040,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:28.569Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-list",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-list-renders-its--b2cfd-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-list-b8321ab2bf219e71c27e49c7a9fe2028280d538f.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2650,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:15.550Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-list",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-list-renders-its--b2cfd-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-list-a3aef1a60119e24c4bf99ded2f2eafd7a9d515b5.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2483,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:04.400Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-list",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-list-renders-its--b2cfd-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-list-967119c31adecdd047a372b6d6054016bce82725.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-6ce54f6a9376ad78202c",
+          "file": "renderer.spec.ts",
+          "line": 59,
+          "column": 3
+        },
+        {
+          "title": "report renders its generated fixture and meets axe/CSP gates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2441,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:44.226Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-report",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-report-renders-it-5926a-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-report-9e38e13777059eeed3ca2ec79c4ab196f5b32829.json"
+                    },
+                    {
+                      "name": "axe-report-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-report-renders-it-5926a-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-report-items-5f2198216a4faddb184fee3898c82adff73c6b6c.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2707,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:31.618Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-report",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-report-renders-it-5926a-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-report-c2b24686e1eb23c24aef3c06982465b4e44e96ff.json"
+                    },
+                    {
+                      "name": "axe-report-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-report-renders-it-5926a-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-report-items-503036a653b4d42e7d0b5c6fee521e19d00bc036.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3019,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:18.208Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-report",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-report-renders-it-5926a-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-report-323f4ffb083e01ead58c54268ccce55e11cf021d.json"
+                    },
+                    {
+                      "name": "axe-report-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-report-renders-it-5926a-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-report-items-4a7dd988bc35384b5b4d70ccf1f7a5444ffb2d46.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2893,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:06.891Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-report",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-report-renders-it-5926a-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-report-730986486f35a175d8addb45670e7a8f31670b90.json"
+                    },
+                    {
+                      "name": "axe-report-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-report-renders-it-5926a-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-report-items-69ee5f6695e7dc9c17f5e4293c889684111656b4.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-fd611b1cf11975a50c29",
+          "file": "renderer.spec.ts",
+          "line": 59,
+          "column": 3
+        },
+        {
+          "title": "scheduling renders its generated fixture and meets axe/CSP gates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2434,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:46.675Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-scheduling",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-scheduling-render-0253d-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-scheduling-c46e50801136016c6c5d2f38a602373746162d48.json"
+                    },
+                    {
+                      "name": "axe-scheduling-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-scheduling-render-0253d-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-scheduling-items-462f08643c0ccd718871bd3fa90787a3293373d4.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2569,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:34.333Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-scheduling",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-scheduling-render-0253d-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-scheduling-8c21f618935ee89915da97161d8841a725a095f5.json"
+                    },
+                    {
+                      "name": "axe-scheduling-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-scheduling-render-0253d-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-scheduling-items-d632aedb1b93f0a6f45aa21437a701f0972668b6.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2435,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:21.235Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-scheduling",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-scheduling-render-0253d-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-scheduling-9565daef1d7a75ba6f7fbc3f503fb07f1f788106.json"
+                    },
+                    {
+                      "name": "axe-scheduling-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-scheduling-render-0253d-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-scheduling-items-a1e04253140ab417d5ecb6028789e7dd2420576f.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2553,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:09.793Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-scheduling",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-scheduling-render-0253d-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-scheduling-fde629149439400282652b8ad673eba320e7ac9f.json"
+                    },
+                    {
+                      "name": "axe-scheduling-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-scheduling-render-0253d-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-scheduling-items-98350782405d210c3dc8fde96ec9f4d2ec9f4dc0.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-c890efb30d8c63efeb8f",
+          "file": "renderer.spec.ts",
+          "line": 59,
+          "column": 3
+        },
+        {
+          "title": "settings renders its generated fixture and meets axe/CSP gates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2067,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:49.117Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-settings",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-settings-renders--1a614-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-settings-ea1add3a36837cdd3b440db930cbc902ba3b4e9c.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2170,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:36.911Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-settings",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-settings-renders--1a614-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-settings-a5410a41387450154eab69877983bb8268ddbe4e.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2248,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:23.678Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-settings",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-settings-renders--1a614-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-settings-22aaf7f9572f5fe03be3cb52779fad3550a868ba.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2254,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:12.355Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-settings",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-settings-renders--1a614-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-settings-18612aa15853bd5ab7e1f40ee49bcd98cdd63ae2.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-416da5b0773248cc7db7",
+          "file": "renderer.spec.ts",
+          "line": 59,
+          "column": 3
+        },
+        {
+          "title": "task_board renders its generated fixture and meets axe/CSP gates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2704,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:51.192Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-task_board",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-task-board-render-6ec05-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-task-board-559ebb70e0df048d58ef9a73bcb9a431270451a9.json"
+                    },
+                    {
+                      "name": "axe-task_board-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-task-board-render-6ec05-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-task-board-items-423b2224ff0b533b52e21934a2f0f12ab3b6f9eb.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2458,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:39.088Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-task_board",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-task-board-render-6ec05-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-task-board-2a21869bb0831ab9d5ba499c6d241b11ff7c7dbc.json"
+                    },
+                    {
+                      "name": "axe-task_board-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-task-board-render-6ec05-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-task-board-items-f04c2d9dd36b8e68f0b9c2ddc401f15dd538fe29.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2679,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:25.934Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-task_board",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-task-board-render-6ec05-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-task-board-df90742202a511dfddfbb9f3cd23e73861d7d66a.json"
+                    },
+                    {
+                      "name": "axe-task_board-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-task-board-render-6ec05-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-task-board-items-70900bc061ddd99fc6aa7931bab880bc1b2805fd.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2766,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:14.620Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-task_board",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-task-board-render-6ec05-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-task-board-28834c7eb510ae784111a925fd8d98481f960b51.json"
+                    },
+                    {
+                      "name": "axe-task_board-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-task-board-render-6ec05-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-task-board-items-b7e7bdaee3c96322d09873f686b3aee4dc8d2353.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-bf5dc46f4f00049cdea8",
+          "file": "renderer.spec.ts",
+          "line": 59,
+          "column": 3
+        },
+        {
+          "title": "timetable renders its generated fixture and meets axe/CSP gates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2717,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:53.902Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-timetable",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-timetable-renders-5da08-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-timetable-52a80139aeaad983d1928c9849894e426d3b76bd.json"
+                    },
+                    {
+                      "name": "axe-timetable-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-timetable-renders-5da08-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-timetable-items-23d465a6d63007cac90b8b855caac601cd7679af.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2790,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:41.555Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-timetable",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-timetable-renders-5da08-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-timetable-f887de5d03e81f44a6d4bf62a3a22021911a8dcd.json"
+                    },
+                    {
+                      "name": "axe-timetable-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-timetable-renders-5da08-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-timetable-items-b484e7ffc00ed1900f8d1dfd26aac2276c672d01.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2748,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:28.621Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-timetable",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-timetable-renders-5da08-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-timetable-fe9b526e0b195349e503be41a20f50c5d634742c.json"
+                    },
+                    {
+                      "name": "axe-timetable-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-timetable-renders-5da08-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-timetable-items-1eb089d2cd9a63fab31053058acf625c7bb5ba1a.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2845,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:17.402Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-timetable",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-timetable-renders-5da08-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-timetable-b8ff28db4e583249bbc9dc25614de2ebd380215d.json"
+                    },
+                    {
+                      "name": "axe-timetable-items",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-timetable-renders-5da08-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-timetable-items-bd512099fed20b994971cc6ecdab50660014c4e3.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-9cb61e0f2702b89ae77b",
+          "file": "renderer.spec.ts",
+          "line": 59,
+          "column": 3
+        },
+        {
+          "title": "wizard renders its generated fixture and meets axe/CSP gates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1371,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:56.628Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-wizard",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-wizard-renders-it-12023-ure-and-meets-axe-CSP-gates-desktop-light/attachments/axe-wizard-92c48f79e4dec90958b2c67b3441e4d975990e5a.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1475,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:44.353Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-wizard",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-wizard-renders-it-12023-ure-and-meets-axe-CSP-gates-desktop-dark/attachments/axe-wizard-c0c386b291f7a885fee123e1123d942e7ebc388e.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1707,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:31.378Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-wizard",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-wizard-renders-it-12023-ure-and-meets-axe-CSP-gates-phone-light/attachments/axe-wizard-c0eb971982e1a98823b0b638034fc1d4ee458a30.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1730,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:20.259Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-wizard",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-wizard-renders-it-12023-ure-and-meets-axe-CSP-gates-phone-dark/attachments/axe-wizard-2bea9fffaba8297c22557014155bcf75eda4d833.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-1f17f505c34a8009b0aa",
+          "file": "renderer.spec.ts",
+          "line": 59,
+          "column": 3
+        },
+        {
+          "title": "enforcement blocks deliberate inline script and style",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 797,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:58.010Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 352,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:45.836Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 389,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:33.093Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 376,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:21.997Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-ef07a4f8519f99cf834a",
+          "file": "renderer.spec.ts",
+          "line": 88,
+          "column": 1
+        },
+        {
+          "title": "list views, columns, bulk command, CSV and empty setup",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5641,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:50:58.815Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "csv-export",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-list-views-columns-bulk-command-CSV-and-empty-setup-desktop-light/attachments/csv-export-89a1f12fb7fcd288da76d0acd226fa843c893ffa.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4508,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:46.197Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "csv-export",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-list-views-columns-bulk-command-CSV-and-empty-setup-desktop-dark/attachments/csv-export-700f8822e8d7c400f9c0adac1b403bf3b0590a9d.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5802,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:33.492Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "csv-export",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-list-views-columns-bulk-command-CSV-and-empty-setup-phone-light/attachments/csv-export-2e4047201ba6938e722c40088c3532de635c0934.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7659,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:22.382Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "csv-export",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-list-views-columns-bulk-command-CSV-and-empty-setup-phone-dark/attachments/csv-export-455d23b24ff561e1f8404a15430af61377607b14.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-6f797edb69c4c01ee01e",
+          "file": "renderer.spec.ts",
+          "line": 114,
+          "column": 1
+        },
+        {
+          "title": "row drawer has its own record, validation, dirty guard and parent state",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4308,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:04.464Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-drawer-validation",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-row-drawer-has-it-91d9d-irty-guard-and-parent-state-desktop-light/attachments/axe-drawer-validation-a88fed4cb42ab3aa0c1a5899d72f7d532be43b86.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4243,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:50.713Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-drawer-validation",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-row-drawer-has-it-91d9d-irty-guard-and-parent-state-desktop-dark/attachments/axe-drawer-validation-b957626534fceb7093df46d7eebe756fd1d2b183.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4010,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:39.301Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-drawer-validation",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-row-drawer-has-it-91d9d-irty-guard-and-parent-state-phone-light/attachments/axe-drawer-validation-4ab2d33a1e973e77efcc9dfb3786b291fb08bea4.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6264,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:30.048Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-drawer-validation",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-row-drawer-has-it-91d9d-irty-guard-and-parent-state-phone-dark/attachments/axe-drawer-validation-aabf214e423b7f6409c14916f3756a134e44cf11.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-0b938ed7bd8ed4aab422",
+          "file": "renderer.spec.ts",
+          "line": 161,
+          "column": 1
+        },
+        {
+          "title": "million database rows, bounded responses, initial JS and local painted feedback",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1667,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m100\u001b[39m\nReceived:    \u001b[31m100.89999999850988\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m100\u001b[39m\nReceived:    \u001b[31m100.89999999850988\u001b[39m\n    at /workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers/renderer.spec.ts:263:28",
+                    "location": {
+                      "file": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers/renderer.spec.ts",
+                      "column": 28,
+                      "line": 263
+                    },
+                    "snippet": " \u001b[90m 261 |\u001b[39m     expect(observation\u001b[33m.\u001b[39mstateVisible)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\n \u001b[90m 262 |\u001b[39m     expect(observation\u001b[33m.\u001b[39mserverReplies)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 263 |\u001b[39m     expect(observation\u001b[33m.\u001b[39mms)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m100\u001b[39m)\n \u001b[90m     |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 264 |\u001b[39m   }\n \u001b[90m 265 |\u001b[39m   \u001b[36mconst\u001b[39m queryResponse \u001b[33m=\u001b[39m () \u001b[33m=>\u001b[39m page\u001b[33m.\u001b[39mwaitForResponse(r \u001b[33m=>\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(r\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m'/api/query'\u001b[39m)\n \u001b[90m 266 |\u001b[39m   \u001b[36mawait\u001b[39m expect(table(page)\u001b[33m.\u001b[39mgetByText(\u001b[32m'Ari Morgan'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers/renderer.spec.ts",
+                        "column": 28,
+                        "line": 263
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m100\u001b[39m\nReceived:    \u001b[31m100.89999999850988\u001b[39m\n\n  261 |     expect(observation.stateVisible).toBe(true)\n  262 |     expect(observation.serverReplies).toBe(0)\n> 263 |     expect(observation.ms).toBeLessThanOrEqual(100)\n      |                            ^\n  264 |   }\n  265 |   const queryResponse = () => page.waitForResponse(r => new URL(r.url()).pathname === '/api/query')\n  266 |   await expect(table(page).getByText('Ari Morgan')).toHaveCount(0)\n    at /workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers/renderer.spec.ts:263:28"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:08.781Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "list-initial-javascript",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-desktop-light/attachments/list-initial-javascript-2abcd87bc8be40ac95ba05509641edccbd17e058.json"
+                    },
+                    {
+                      "name": "local-feedback",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-desktop-light/attachments/local-feedback-f832a7699d69c22ddfe779736a3e29fdbe823643.json"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-desktop-light/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-desktop-light/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-desktop-light/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers/renderer.spec.ts",
+                    "column": 28,
+                    "line": 263
+                  }
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3853,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:54.963Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "list-initial-javascript",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-desktop-dark/attachments/list-initial-javascript-a825c6f07db5a149d679d999358102fe57c91ed1.json"
+                    },
+                    {
+                      "name": "local-feedback",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-desktop-dark/attachments/local-feedback-d54ef2ccc89b7f6d2a895bf09a5b4531077364cf.json"
+                    },
+                    {
+                      "name": "million-row",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-desktop-dark/attachments/million-row-1acaffcca62726578c9021649d7b0885c5757430.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4057,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:43.320Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "list-initial-javascript",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-phone-light/attachments/list-initial-javascript-f2842fd3411bfcfcd0735a8dd5322116fab4d683.json"
+                    },
+                    {
+                      "name": "local-feedback",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-phone-light/attachments/local-feedback-a0133122782c6c2ce9c485bb8f9bf2f0f60929b6.json"
+                    },
+                    {
+                      "name": "million-row",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-phone-light/attachments/million-row-e50a91dba6955cab3c5d352afd65a7d709fab9e8.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2664,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m100\u001b[39m\nReceived:    \u001b[31m402.6000000014901\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m100\u001b[39m\nReceived:    \u001b[31m402.6000000014901\u001b[39m\n    at /workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers/renderer.spec.ts:263:28",
+                    "location": {
+                      "file": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers/renderer.spec.ts",
+                      "column": 28,
+                      "line": 263
+                    },
+                    "snippet": " \u001b[90m 261 |\u001b[39m   \u001b[36mawait\u001b[39m artifact(info\u001b[33m,\u001b[39m \u001b[32m'local-feedback'\u001b[39m\u001b[33m,\u001b[39m { method\u001b[33m:\u001b[39m \u001b[32m'trusted input/click event.timeStamp to second requestAnimationFrame; committed UI checked at first frame'\u001b[39m\u001b[33m,\u001b[39m samples\u001b[33m,\u001b[39m maxMs\u001b[33m:\u001b[39m \u001b[35m100\u001b[39m })\n \u001b[90m 262 |\u001b[39m   \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m observation \u001b[36mof\u001b[39m samples) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 263 |\u001b[39m     expect(observation\u001b[33m.\u001b[39mstateVisible)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\n \u001b[90m     |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 264 |\u001b[39m     expect(observation\u001b[33m.\u001b[39mserverReplies)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\n \u001b[90m 265 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(observation\u001b[33m.\u001b[39mms\u001b[33m,\u001b[39m \u001b[32m'Every local feedback sample must meet the 100 ms budget'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m100\u001b[39m)\n \u001b[90m 266 |\u001b[39m   }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers/renderer.spec.ts",
+                        "column": 28,
+                        "line": 263
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m100\u001b[39m\nReceived:    \u001b[31m402.6000000014901\u001b[39m\n\n  261 |   await artifact(info, 'local-feedback', { method: 'trusted input/click event.timeStamp to second requestAnimationFrame; committed UI checked at first frame', samples, maxMs: 100 })\n  262 |   for (const observation of samples) {\n> 263 |     expect(observation.stateVisible).toBe(true)\n      |                            ^\n  264 |     expect(observation.serverReplies).toBe(0)\n  265 |     expect.soft(observation.ms, 'Every local feedback sample must meet the 100 ms budget').toBeLessThanOrEqual(100)\n  266 |   }\n    at /workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers/renderer.spec.ts:263:28"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:36.326Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "list-initial-javascript",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-phone-dark/attachments/list-initial-javascript-b76826604777e25a7eb0e14176c53de619204fe0.json"
+                    },
+                    {
+                      "name": "local-feedback",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-phone-dark/attachments/local-feedback-63b654a8168d42ba940e114f5066412f507acb26.json"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-phone-dark/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-phone-dark/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-million-database--1a044--and-local-painted-feedback-phone-dark/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/scratch/94bde239ed1a/ui-react-phase34/tests/browser-renderers/renderer.spec.ts",
+                    "column": 28,
+                    "line": 263
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-61d933f396c5ed628699",
+          "file": "renderer.spec.ts",
+          "line": 200,
+          "column": 1
+        },
+        {
+          "title": "settings accepts complete validations and wizard checks steps before finish",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-light",
+              "projectName": "desktop-light",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3149,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:11.037Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-wizard-review",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-settings-accepts--5d11b--checks-steps-before-finish-desktop-light/attachments/axe-wizard-review-98a9f6d6b6a72b219039c48f94968ac1fdaffce1.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-dark",
+              "projectName": "desktop-dark",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2514,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:51:58.824Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-wizard-review",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-settings-accepts--5d11b--checks-steps-before-finish-desktop-dark/attachments/axe-wizard-review-5be2f118f8e8e2e6bcc03cac182a75b2c6ff3ad5.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-light",
+              "projectName": "phone-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2357,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:52:47.384Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-wizard-review",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-settings-accepts--5d11b--checks-steps-before-finish-phone-light/attachments/axe-wizard-review-c814992863a3f9dc275586d2610bc20931f5951b.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "phone-dark",
+              "projectName": "phone-dark",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3549,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T18:53:39.637Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-wizard-review",
+                      "contentType": "application/json",
+                      "path": "/workspace/scratch/94bde239ed1a/ui-react-phase34/test-results/renderers/artifacts/renderer-settings-accepts--5d11b--checks-steps-before-finish-phone-dark/attachments/axe-wizard-review-2f289ec1f7b013418d69dff1d15d473db4c1350c.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2554cc55ec191e6d66a6-77dd0a306afb19801bda",
+          "file": "renderer.spec.ts",
+          "line": 307,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-30T18:50:20.502Z",
+    "duration": 202813.242,
+    "expected": 70,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

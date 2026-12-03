@@ -249,13 +249,20 @@ export async function audit(page: Page, info: TestInfo, state: string) {
 export async function visibleInsideViewport(page: Page, selector: string) {
   const element = page.locator(selector).last()
   await expect(element).toBeVisible()
-  const bounds = await element.boundingBox()
-  expect(bounds, `${selector} has a visible box`).not.toBeNull()
   const viewport = page.viewportSize()!
-  expect(bounds!.x).toBeGreaterThanOrEqual(-1)
-  expect(bounds!.x + bounds!.width).toBeLessThanOrEqual(viewport.width + 1)
-  expect(bounds!.y).toBeGreaterThanOrEqual(-1)
-  expect(bounds!.y + bounds!.height).toBeLessThanOrEqual(viewport.height + 1)
+  // A details panel is visible before its native toggle/ResizeObserver geometry
+  // callbacks settle. Retry the geometry, keeping the same one-pixel tolerance
+  // and configured assertion timeout so persistent overflow still fails.
+  await expect.poll(async () => {
+    const bounds = await element.boundingBox()
+    if (!bounds) return Number.NEGATIVE_INFINITY
+    return Math.min(
+      bounds.x,
+      viewport.width - bounds.x - bounds.width,
+      bounds.y,
+      viewport.height - bounds.y - bounds.height,
+    )
+  }, { message: `${selector} has a visible box with every edge inside the viewport` }).toBeGreaterThanOrEqual(-1)
 }
 
 /** Each declared action has an observable contract, rather than a click-only gate. */

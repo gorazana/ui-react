@@ -1,0 +1,5080 @@
+{
+  "branding": {
+    "schema": {
+      "ref": {
+        "id": "c52019ace1263f272306d1627ddb52b3ca95716a5cef1d229141212416a9ab4e",
+        "version": 2
+      },
+      "kitContract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.action.open_page",
+          "version": 1
+        },
+        {
+          "id": "react.workspace.branding",
+          "version": 1
+        }
+      ],
+      "modelSlots": [
+        {
+          "model": "fixture.records.workspace",
+          "slot": "workspace",
+          "cardinality": "one"
+        }
+      ],
+      "page": {
+        "id": "fixture.records.branding",
+        "resource": "fixture.records",
+        "kind": "special",
+        "title": {
+          "key": "Branding"
+        },
+        "layout": "workspace",
+        "special": {
+          "type": {
+            "id": "react.workspace.branding",
+            "version": 1
+          },
+          "data": "fixture.records.workspace",
+          "options": {
+            "title": {
+              "model": "fixture.records.workspace",
+              "property": "title"
+            },
+            "items": {
+              "model": "fixture.records.workspace",
+              "property": "items"
+            },
+            "mode": "preview"
+          }
+        }
+      }
+    },
+    "response": {
+      "schemaRef": {
+        "id": "c52019ace1263f272306d1627ddb52b3ca95716a5cef1d229141212416a9ab4e",
+        "version": 2
+      },
+      "data": {
+        "workspace": {
+          "title": "Branding",
+          "items": [
+            {
+              "key": "mark",
+              "title": "Primary mark",
+              "description": "Approved brand identity",
+              "status": "approved"
+            },
+            {
+              "key": "palette",
+              "title": "Color palette",
+              "description": "Brand color roles",
+              "status": "draft"
+            }
+          ]
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.branding",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [],
+        "records": [],
+        "bulk": [],
+        "fields": [],
+        "named": [
+          {
+            "slot": "workspace.refresh",
+            "action": {
+              "id": "fixture.records.branding.refresh",
+              "type": {
+                "id": "react.action.command",
+                "version": 1
+              },
+              "label": {
+                "key": "Refresh"
+              },
+              "placement": "page_menu",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.refresh",
+                "parameters": []
+              },
+              "options": {
+                "destructive": false,
+                "confirmation": {
+                  "key": ""
+                },
+                "intent": "neutral"
+              }
+            }
+          },
+          {
+            "slot": "workspace.primary",
+            "action": {
+              "id": "fixture.records.branding.open",
+              "type": {
+                "id": "react.action.open_page",
+                "version": 1
+              },
+              "label": {
+                "key": "Open directory"
+              },
+              "placement": "page_primary",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.list",
+                "parameters": []
+              },
+              "destination": {
+                "page": "fixture.records.list",
+                "surface": "page"
+              },
+              "options": {
+                "preserveParent": false
+              }
+            }
+          }
+        ]
+      },
+      "fieldErrors": []
+    }
+  },
+  "cms": {
+    "schema": {
+      "ref": {
+        "id": "fe7f71b7e6d67f4414affd9fbde8ae17e69cb63be690b589ef10d3eebdb95e35",
+        "version": 2
+      },
+      "kitContract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.action.open_page",
+          "version": 1
+        },
+        {
+          "id": "react.workspace.cms",
+          "version": 1
+        }
+      ],
+      "modelSlots": [
+        {
+          "model": "fixture.records.workspace",
+          "slot": "workspace",
+          "cardinality": "one"
+        }
+      ],
+      "page": {
+        "id": "fixture.records.cms",
+        "resource": "fixture.records",
+        "kind": "special",
+        "title": {
+          "key": "Content manager"
+        },
+        "layout": "workspace",
+        "special": {
+          "type": {
+            "id": "react.workspace.cms",
+            "version": 1
+          },
+          "data": "fixture.records.workspace",
+          "options": {
+            "title": {
+              "model": "fixture.records.workspace",
+              "property": "title"
+            },
+            "items": {
+              "model": "fixture.records.workspace",
+              "property": "items"
+            },
+            "mode": "design"
+          }
+        }
+      }
+    },
+    "response": {
+      "schemaRef": {
+        "id": "fe7f71b7e6d67f4414affd9fbde8ae17e69cb63be690b589ef10d3eebdb95e35",
+        "version": 2
+      },
+      "data": {
+        "workspace": {
+          "title": "Content manager",
+          "items": [
+            {
+              "key": "home",
+              "title": "Home page",
+              "description": "Site introduction",
+              "status": "published"
+            },
+            {
+              "key": "about",
+              "title": "About our team",
+              "description": "Company story",
+              "status": "draft"
+            }
+          ]
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.cms",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [],
+        "records": [],
+        "bulk": [],
+        "fields": [],
+        "named": [
+          {
+            "slot": "workspace.refresh",
+            "action": {
+              "id": "fixture.records.cms.refresh",
+              "type": {
+                "id": "react.action.command",
+                "version": 1
+              },
+              "label": {
+                "key": "Refresh"
+              },
+              "placement": "page_menu",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.refresh",
+                "parameters": []
+              },
+              "options": {
+                "destructive": false,
+                "confirmation": {
+                  "key": ""
+                },
+                "intent": "neutral"
+              }
+            }
+          },
+          {
+            "slot": "workspace.primary",
+            "action": {
+              "id": "fixture.records.cms.open",
+              "type": {
+                "id": "react.action.open_page",
+                "version": 1
+              },
+              "label": {
+                "key": "Open directory"
+              },
+              "placement": "page_primary",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.list",
+                "parameters": []
+              },
+              "destination": {
+                "page": "fixture.records.list",
+                "surface": "page"
+              },
+              "options": {
+                "preserveParent": false
+              }
+            }
+          }
+        ]
+      },
+      "fieldErrors": []
+    }
+  },
+  "dashboard": {
+    "schema": {
+      "ref": {
+        "id": "ceff8f4052ffe7ce1285fd6a67c53903e6ab7a22ef932a22d8f05674afa6a41f",
+        "version": 2
+      },
+      "kitContract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.open_page",
+          "version": 1
+        },
+        {
+          "id": "react.widget.chart",
+          "version": 1
+        },
+        {
+          "id": "react.widget.list",
+          "version": 1
+        },
+        {
+          "id": "react.widget.stat",
+          "version": 1
+        },
+        {
+          "id": "react.widget.status",
+          "version": 1
+        },
+        {
+          "id": "react.widget.timeline",
+          "version": 1
+        }
+      ],
+      "modelSlots": [
+        {
+          "model": "fixture.records.summary",
+          "slot": "summary",
+          "cardinality": "one"
+        },
+        {
+          "model": "fixture.records.activity",
+          "slot": "events",
+          "cardinality": "many"
+        }
+      ],
+      "page": {
+        "id": "fixture.records.dashboard",
+        "resource": "fixture.records",
+        "kind": "dashboard",
+        "title": {
+          "key": "Directory overview"
+        },
+        "layout": "workspace",
+        "dashboard": {
+          "widgets": [
+            {
+              "id": "total",
+              "type": {
+                "id": "react.widget.stat",
+                "version": 1
+              },
+              "label": {
+                "key": "Records"
+              },
+              "data": "fixture.records.summary",
+              "options": {
+                "value": {
+                  "model": "fixture.records.summary",
+                  "property": "total"
+                },
+                "caption": {
+                  "key": "Total records"
+                },
+                "tone": "primary"
+              }
+            },
+            {
+              "id": "volume",
+              "type": {
+                "id": "react.widget.chart",
+                "version": 1
+              },
+              "label": {
+                "key": "Activity volume"
+              },
+              "data": "fixture.records.activity",
+              "options": {
+                "label": {
+                  "model": "fixture.records.activity",
+                  "property": "title"
+                },
+                "value": {
+                  "model": "fixture.records.activity",
+                  "property": "count"
+                },
+                "kind": "bar",
+                "maxPoints": 8
+              }
+            },
+            {
+              "id": "updates",
+              "type": {
+                "id": "react.widget.list",
+                "version": 1
+              },
+              "label": {
+                "key": "Latest updates"
+              },
+              "data": "fixture.records.activity",
+              "options": {
+                "title": {
+                  "model": "fixture.records.activity",
+                  "property": "title"
+                },
+                "description": {
+                  "model": "fixture.records.activity",
+                  "property": "description"
+                },
+                "maxRows": 5
+              }
+            },
+            {
+              "id": "activity",
+              "type": {
+                "id": "react.widget.timeline",
+                "version": 1
+              },
+              "label": {
+                "key": "Recent activity"
+              },
+              "data": "fixture.records.activity",
+              "options": {
+                "title": {
+                  "model": "fixture.records.activity",
+                  "property": "title"
+                },
+                "description": {
+                  "model": "fixture.records.activity",
+                  "property": "description"
+                },
+                "occurredAt": {
+                  "model": "fixture.records.activity",
+                  "property": "occurredAt"
+                }
+              }
+            },
+            {
+              "id": "health",
+              "type": {
+                "id": "react.widget.status",
+                "version": 1
+              },
+              "label": {
+                "key": "Directory status"
+              },
+              "data": "fixture.records.summary",
+              "options": {
+                "value": {
+                  "model": "fixture.records.summary",
+                  "property": "status"
+                },
+                "statuses": [
+                  {
+                    "value": "active",
+                    "label": {
+                      "key": "Active"
+                    },
+                    "tone": "success"
+                  },
+                  {
+                    "value": "pending",
+                    "label": {
+                      "key": "Pending"
+                    },
+                    "tone": "warning"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "response": {
+      "schemaRef": {
+        "id": "ceff8f4052ffe7ce1285fd6a67c53903e6ab7a22ef932a22d8f05674afa6a41f",
+        "version": 2
+      },
+      "data": {
+        "summary": {
+          "total": 24,
+          "status": "active"
+        },
+        "events": [
+          {
+            "title": "Profile updated",
+            "description": "Contact information verified",
+            "occurredAt": "2026-11-28T16:00:00Z",
+            "count": 8
+          },
+          {
+            "title": "Assignment added",
+            "description": "Support rotation approved",
+            "occurredAt": "2026-11-26T09:15:00Z",
+            "count": 5
+          },
+          {
+            "title": "Record created",
+            "description": "Imported into the directory",
+            "occurredAt": "2026-11-21T10:30:00Z",
+            "count": 3
+          }
+        ]
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.dashboard",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [
+          {
+            "id": "fixture.records.dashboard.browse",
+            "type": {
+              "id": "react.action.open_page",
+              "version": 1
+            },
+            "label": {
+              "key": "Browse records"
+            },
+            "placement": "page_primary",
+            "enabled": true,
+            "target": {
+              "name": "fixture.records.list",
+              "parameters": []
+            },
+            "destination": {
+              "page": "fixture.records.list",
+              "surface": "page"
+            },
+            "options": {
+              "preserveParent": false
+            }
+          }
+        ],
+        "records": [],
+        "bulk": [],
+        "fields": [],
+        "named": []
+      },
+      "fieldErrors": []
+    },
+    "legacySchema": {
+      "schemaId": "b431a4af150afbf5ff61c596ec0ba443f93857b4f7afbbf93125ac2ac0c72736",
+      "schemaVersion": 1,
+      "contract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.open_page",
+          "version": 1
+        },
+        {
+          "id": "react.widget.chart",
+          "version": 1
+        },
+        {
+          "id": "react.widget.list",
+          "version": 1
+        },
+        {
+          "id": "react.widget.stat",
+          "version": 1
+        },
+        {
+          "id": "react.widget.status",
+          "version": 1
+        },
+        {
+          "id": "react.widget.timeline",
+          "version": 1
+        }
+      ],
+      "bindings": [
+        {
+          "model": "fixture.records.summary",
+          "slot": "summary",
+          "cardinality": "one"
+        },
+        {
+          "model": "fixture.records.activity",
+          "slot": "events",
+          "cardinality": "many"
+        }
+      ],
+      "definition": {
+        "id": "fixture.records.dashboard",
+        "resource": "fixture.records",
+        "kind": "dashboard",
+        "title": {
+          "key": "Directory overview"
+        },
+        "layout": "workspace",
+        "dashboard": {
+          "widgets": [
+            {
+              "id": "total",
+              "type": {
+                "id": "react.widget.stat",
+                "version": 1
+              },
+              "label": {
+                "key": "Records"
+              },
+              "data": "fixture.records.summary",
+              "options": {
+                "value": {
+                  "model": "fixture.records.summary",
+                  "property": "total"
+                },
+                "caption": {
+                  "key": "Total records"
+                },
+                "tone": "primary"
+              }
+            },
+            {
+              "id": "volume",
+              "type": {
+                "id": "react.widget.chart",
+                "version": 1
+              },
+              "label": {
+                "key": "Activity volume"
+              },
+              "data": "fixture.records.activity",
+              "options": {
+                "label": {
+                  "model": "fixture.records.activity",
+                  "property": "title"
+                },
+                "value": {
+                  "model": "fixture.records.activity",
+                  "property": "count"
+                },
+                "kind": "bar",
+                "maxPoints": 8
+              }
+            },
+            {
+              "id": "updates",
+              "type": {
+                "id": "react.widget.list",
+                "version": 1
+              },
+              "label": {
+                "key": "Latest updates"
+              },
+              "data": "fixture.records.activity",
+              "options": {
+                "title": {
+                  "model": "fixture.records.activity",
+                  "property": "title"
+                },
+                "description": {
+                  "model": "fixture.records.activity",
+                  "property": "description"
+                },
+                "maxRows": 5
+              }
+            },
+            {
+              "id": "activity",
+              "type": {
+                "id": "react.widget.timeline",
+                "version": 1
+              },
+              "label": {
+                "key": "Recent activity"
+              },
+              "data": "fixture.records.activity",
+              "options": {
+                "title": {
+                  "model": "fixture.records.activity",
+                  "property": "title"
+                },
+                "description": {
+                  "model": "fixture.records.activity",
+                  "property": "description"
+                },
+                "occurredAt": {
+                  "model": "fixture.records.activity",
+                  "property": "occurredAt"
+                }
+              }
+            },
+            {
+              "id": "health",
+              "type": {
+                "id": "react.widget.status",
+                "version": 1
+              },
+              "label": {
+                "key": "Directory status"
+              },
+              "data": "fixture.records.summary",
+              "options": {
+                "value": {
+                  "model": "fixture.records.summary",
+                  "property": "status"
+                },
+                "statuses": [
+                  {
+                    "value": "active",
+                    "label": {
+                      "key": "Active"
+                    },
+                    "tone": "success"
+                  },
+                  {
+                    "value": "pending",
+                    "label": {
+                      "key": "Pending"
+                    },
+                    "tone": "warning"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "legacyResponse": {
+      "schemaRef": {
+        "id": "b431a4af150afbf5ff61c596ec0ba443f93857b4f7afbbf93125ac2ac0c72736",
+        "version": 1
+      },
+      "data": {
+        "summary": {
+          "total": 24,
+          "status": "active"
+        },
+        "events": [
+          {
+            "title": "Profile updated",
+            "description": "Contact information verified",
+            "occurredAt": "2026-11-28T16:00:00Z",
+            "count": 8
+          },
+          {
+            "title": "Assignment added",
+            "description": "Support rotation approved",
+            "occurredAt": "2026-11-26T09:15:00Z",
+            "count": 5
+          },
+          {
+            "title": "Record created",
+            "description": "Imported into the directory",
+            "occurredAt": "2026-11-21T10:30:00Z",
+            "count": 3
+          }
+        ]
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.dashboard",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [
+          {
+            "id": "fixture.records.dashboard.browse",
+            "type": {
+              "id": "react.action.open_page",
+              "version": 1
+            },
+            "label": {
+              "key": "Browse records"
+            },
+            "placement": "page_primary",
+            "enabled": true,
+            "target": {
+              "name": "fixture.records.list",
+              "parameters": []
+            },
+            "destination": {
+              "page": "fixture.records.list",
+              "surface": "page"
+            },
+            "options": {
+              "preserveParent": false
+            }
+          }
+        ],
+        "records": [],
+        "bulk": [],
+        "fields": [],
+        "named": []
+      },
+      "fieldErrors": []
+    }
+  },
+  "detail": {
+    "schema": {
+      "ref": {
+        "id": "262945bd9f0066bfa987c3f60046fca8a051e11de3b5e02b6cdc1c8c6d6eb355",
+        "version": 2
+      },
+      "kitContract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.open_page",
+          "version": 1
+        },
+        {
+          "id": "react.field.text",
+          "version": 1
+        },
+        {
+          "id": "react.widget.status",
+          "version": 1
+        },
+        {
+          "id": "react.widget.timeline",
+          "version": 1
+        }
+      ],
+      "modelSlots": [
+        {
+          "model": "fixture.records.row",
+          "slot": "record",
+          "cardinality": "one"
+        },
+        {
+          "model": "fixture.records.activity",
+          "slot": "events",
+          "cardinality": "many"
+        }
+      ],
+      "page": {
+        "id": "fixture.records.detail",
+        "resource": "fixture.records",
+        "kind": "detail",
+        "recordKey": {
+          "model": "fixture.records.row",
+          "property": "key"
+        },
+        "title": {
+          "key": "Record details"
+        },
+        "layout": "workspace",
+        "detail": {
+          "record": "fixture.records.row",
+          "content": {
+            "sections": [
+              {
+                "id": "overview",
+                "title": {
+                  "key": "Profile"
+                },
+                "fields": [
+                  {
+                    "id": "name",
+                    "type": {
+                      "id": "react.field.text",
+                      "version": 1
+                    },
+                    "label": {
+                      "key": "Name"
+                    },
+                    "value": {
+                      "model": "fixture.records.row",
+                      "property": "name"
+                    },
+                    "required": false,
+                    "options": {
+                      "purpose": "plain",
+                      "maximum": 150,
+                      "multiline": false
+                    }
+                  },
+                  {
+                    "id": "email",
+                    "type": {
+                      "id": "react.field.text",
+                      "version": 1
+                    },
+                    "label": {
+                      "key": "Email"
+                    },
+                    "value": {
+                      "model": "fixture.records.row",
+                      "property": "email"
+                    },
+                    "required": false,
+                    "options": {
+                      "purpose": "email",
+                      "maximum": 150,
+                      "multiline": false
+                    }
+                  }
+                ],
+                "widgets": [
+                  {
+                    "id": "profile_status",
+                    "type": {
+                      "id": "react.widget.status",
+                      "version": 1
+                    },
+                    "label": {
+                      "key": "Status"
+                    },
+                    "data": "fixture.records.row",
+                    "options": {
+                      "value": {
+                        "model": "fixture.records.row",
+                        "property": "status"
+                      },
+                      "statuses": [
+                        {
+                          "value": "active",
+                          "label": {
+                            "key": "Active"
+                          },
+                          "tone": "success"
+                        },
+                        {
+                          "value": "pending",
+                          "label": {
+                            "key": "Pending"
+                          },
+                          "tone": "warning"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "history",
+                "title": {
+                  "key": "Activity history"
+                },
+                "fields": null,
+                "widgets": [
+                  {
+                    "id": "activity",
+                    "type": {
+                      "id": "react.widget.timeline",
+                      "version": 1
+                    },
+                    "label": {
+                      "key": "Recent activity"
+                    },
+                    "data": "fixture.records.activity",
+                    "options": {
+                      "title": {
+                        "model": "fixture.records.activity",
+                        "property": "title"
+                      },
+                      "description": {
+                        "model": "fixture.records.activity",
+                        "property": "description"
+                      },
+                      "occurredAt": {
+                        "model": "fixture.records.activity",
+                        "property": "occurredAt"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "related": [
+            {
+              "id": "directory",
+              "resource": "fixture.records",
+              "page": "fixture.records.list",
+              "label": {
+                "key": "Related records"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "response": {
+      "schemaRef": {
+        "id": "262945bd9f0066bfa987c3f60046fca8a051e11de3b5e02b6cdc1c8c6d6eb355",
+        "version": 2
+      },
+      "data": {
+        "record": {
+          "key": "rec_01",
+          "name": "Ari Morgan",
+          "email": "ari@example.test",
+          "status": "active",
+          "count": 12,
+          "date": "2026-09-18",
+          "active": true,
+          "amount": {
+            "amount": "125.50",
+            "currency": "USD"
+          }
+        },
+        "events": [
+          {
+            "title": "Profile updated",
+            "description": "Contact information verified",
+            "occurredAt": "2026-11-28T16:00:00Z",
+            "count": 8
+          },
+          {
+            "title": "Assignment added",
+            "description": "Support rotation approved",
+            "occurredAt": "2026-11-26T09:15:00Z",
+            "count": 5
+          },
+          {
+            "title": "Record created",
+            "description": "Imported into the directory",
+            "occurredAt": "2026-11-21T10:30:00Z",
+            "count": 3
+          }
+        ]
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.detail",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [
+          {
+            "id": "fixture.records.detail.open_form",
+            "type": {
+              "id": "react.action.open_page",
+              "version": 1
+            },
+            "label": {
+              "key": "Edit record"
+            },
+            "placement": "page_primary",
+            "enabled": true,
+            "target": {
+              "name": "fixture.records.form",
+              "parameters": [
+                {
+                  "name": "record",
+                  "value": "rec_01"
+                }
+              ]
+            },
+            "destination": {
+              "page": "fixture.records.form",
+              "surface": "drawer"
+            },
+            "options": {
+              "preserveParent": true
+            }
+          }
+        ],
+        "records": [],
+        "bulk": [],
+        "fields": [
+          {
+            "field": "name",
+            "visible": true,
+            "writable": false,
+            "required": false
+          },
+          {
+            "field": "email",
+            "visible": true,
+            "writable": false,
+            "required": false
+          }
+        ],
+        "named": []
+      },
+      "fieldErrors": []
+    }
+  },
+  "document": {
+    "schema": {
+      "ref": {
+        "id": "d0d6ff555b63404408cc19d1f458f3ea1aedfcf73158a553932d4a7ab4c20753",
+        "version": 2
+      },
+      "kitContract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.action.open_page",
+          "version": 1
+        },
+        {
+          "id": "react.workspace.document",
+          "version": 1
+        }
+      ],
+      "modelSlots": [
+        {
+          "model": "fixture.records.workspace",
+          "slot": "workspace",
+          "cardinality": "one"
+        }
+      ],
+      "page": {
+        "id": "fixture.records.document",
+        "resource": "fixture.records",
+        "kind": "special",
+        "title": {
+          "key": "Document editor"
+        },
+        "layout": "workspace",
+        "special": {
+          "type": {
+            "id": "react.workspace.document",
+            "version": 1
+          },
+          "data": "fixture.records.workspace",
+          "options": {
+            "title": {
+              "model": "fixture.records.workspace",
+              "property": "title"
+            },
+            "items": {
+              "model": "fixture.records.workspace",
+              "property": "items"
+            },
+            "mode": "preview"
+          }
+        }
+      }
+    },
+    "response": {
+      "schemaRef": {
+        "id": "d0d6ff555b63404408cc19d1f458f3ea1aedfcf73158a553932d4a7ab4c20753",
+        "version": 2
+      },
+      "data": {
+        "workspace": {
+          "title": "Document editor",
+          "items": [
+            {
+              "key": "intro",
+              "title": "Introduction",
+              "description": "Purpose and audience",
+              "status": "approved"
+            },
+            {
+              "key": "scope",
+              "title": "Scope",
+              "description": "Included services",
+              "status": "draft"
+            }
+          ]
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.document",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [],
+        "records": [],
+        "bulk": [],
+        "fields": [],
+        "named": [
+          {
+            "slot": "workspace.refresh",
+            "action": {
+              "id": "fixture.records.document.refresh",
+              "type": {
+                "id": "react.action.command",
+                "version": 1
+              },
+              "label": {
+                "key": "Refresh"
+              },
+              "placement": "page_menu",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.refresh",
+                "parameters": []
+              },
+              "options": {
+                "destructive": false,
+                "confirmation": {
+                  "key": ""
+                },
+                "intent": "neutral"
+              }
+            }
+          },
+          {
+            "slot": "workspace.primary",
+            "action": {
+              "id": "fixture.records.document.open",
+              "type": {
+                "id": "react.action.open_page",
+                "version": 1
+              },
+              "label": {
+                "key": "Open directory"
+              },
+              "placement": "page_primary",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.list",
+                "parameters": []
+              },
+              "destination": {
+                "page": "fixture.records.list",
+                "surface": "page"
+              },
+              "options": {
+                "preserveParent": false
+              }
+            }
+          }
+        ]
+      },
+      "fieldErrors": []
+    }
+  },
+  "form": {
+    "schema": {
+      "ref": {
+        "id": "7edf6d42de8b38497178945c29a33694334b19e026121136fbc9b028137c7416",
+        "version": 2
+      },
+      "kitContract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.field.boolean",
+          "version": 1
+        },
+        {
+          "id": "react.field.choice",
+          "version": 1
+        },
+        {
+          "id": "react.field.custom",
+          "version": 1
+        },
+        {
+          "id": "react.field.date",
+          "version": 1
+        },
+        {
+          "id": "react.field.document",
+          "version": 1
+        },
+        {
+          "id": "react.field.file",
+          "version": 1
+        },
+        {
+          "id": "react.field.money",
+          "version": 1
+        },
+        {
+          "id": "react.field.multichoice",
+          "version": 1
+        },
+        {
+          "id": "react.field.multifile",
+          "version": 1
+        },
+        {
+          "id": "react.field.number",
+          "version": 1
+        },
+        {
+          "id": "react.field.reference",
+          "version": 1
+        },
+        {
+          "id": "react.field.regional",
+          "version": 1
+        },
+        {
+          "id": "react.field.secret",
+          "version": 1
+        },
+        {
+          "id": "react.field.text",
+          "version": 1
+        }
+      ],
+      "modelSlots": [
+        {
+          "model": "fixture.records.row",
+          "slot": "record",
+          "cardinality": "one"
+        },
+        {
+          "model": "fixture.records.input",
+          "slot": "input",
+          "cardinality": "one"
+        }
+      ],
+      "page": {
+        "id": "fixture.records.form",
+        "resource": "fixture.records",
+        "kind": "form",
+        "recordKey": {
+          "model": "fixture.records.row",
+          "property": "key"
+        },
+        "title": {
+          "key": "Edit record"
+        },
+        "layout": "workspace",
+        "form": {
+          "mode": "edit",
+          "input": "fixture.records.input",
+          "content": {
+            "tabs": [
+              {
+                "id": "profile",
+                "label": {
+                  "key": "Profile"
+                },
+                "sections": [
+                  {
+                    "id": "identity",
+                    "title": {
+                      "key": "Identity"
+                    },
+                    "fields": [
+                      {
+                        "id": "name",
+                        "type": {
+                          "id": "react.field.text",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Name"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "name"
+                        },
+                        "required": true,
+                        "options": {
+                          "purpose": "plain",
+                          "maximum": 150,
+                          "multiline": false
+                        }
+                      },
+                      {
+                        "id": "password",
+                        "type": {
+                          "id": "react.field.secret",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "New password"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "password"
+                        },
+                        "required": false,
+                        "options": {
+                          "purpose": "new_password"
+                        }
+                      },
+                      {
+                        "id": "active",
+                        "type": {
+                          "id": "react.field.boolean",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Enabled"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "active"
+                        },
+                        "required": false,
+                        "options": {
+                          "presentation": "switch"
+                        }
+                      },
+                      {
+                        "id": "status",
+                        "type": {
+                          "id": "react.field.choice",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Status"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "status"
+                        },
+                        "required": true,
+                        "options": {
+                          "choices": [
+                            {
+                              "value": "active",
+                              "label": {
+                                "key": "Active"
+                              }
+                            },
+                            {
+                              "value": "pending",
+                              "label": {
+                                "key": "Pending"
+                              }
+                            }
+                          ],
+                          "multiple": false
+                        }
+                      },
+                      {
+                        "id": "owner",
+                        "type": {
+                          "id": "react.field.reference",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Owner"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "owner"
+                        },
+                        "required": false,
+                        "options": {
+                          "choices": [
+                            {
+                              "value": "owner_1",
+                              "label": {
+                                "key": "Ari Morgan"
+                              }
+                            },
+                            {
+                              "value": "owner_2",
+                              "label": {
+                                "key": "Sam Reed"
+                              }
+                            }
+                          ],
+                          "searchable": true
+                        }
+                      },
+                      {
+                        "id": "tags",
+                        "type": {
+                          "id": "react.field.multichoice",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Teams"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "tags"
+                        },
+                        "required": false,
+                        "options": {
+                          "choices": [
+                            {
+                              "value": "support",
+                              "label": {
+                                "key": "Support"
+                              }
+                            },
+                            {
+                              "value": "operations",
+                              "label": {
+                                "key": "Operations"
+                              }
+                            }
+                          ],
+                          "multiple": true
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  },
+                  {
+                    "id": "details",
+                    "title": {
+                      "key": "Account details"
+                    },
+                    "fields": [
+                      {
+                        "id": "date",
+                        "type": {
+                          "id": "react.field.date",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Join date"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "date"
+                        },
+                        "required": true,
+                        "options": {
+                          "kind": "date"
+                        }
+                      },
+                      {
+                        "id": "count",
+                        "type": {
+                          "id": "react.field.number",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Assignments"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "count"
+                        },
+                        "required": true,
+                        "options": {
+                          "integer": true,
+                          "minimum": 0,
+                          "maximum": 10000,
+                          "fractionDigits": 0
+                        }
+                      },
+                      {
+                        "id": "rate",
+                        "type": {
+                          "id": "react.field.number",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Hourly rate"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "rate"
+                        },
+                        "required": false,
+                        "options": {
+                          "integer": false,
+                          "minimum": 0,
+                          "fractionDigits": 2
+                        }
+                      },
+                      {
+                        "id": "amount",
+                        "type": {
+                          "id": "react.field.money",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Balance"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "amount"
+                        },
+                        "required": false,
+                        "options": {
+                          "currency": "USD",
+                          "fractionDigits": 2
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  }
+                ]
+              },
+              {
+                "id": "additional",
+                "label": {
+                  "key": "Additional information"
+                },
+                "sections": [
+                  {
+                    "id": "preferences",
+                    "title": {
+                      "key": "Preferences and files"
+                    },
+                    "fields": [
+                      {
+                        "id": "notes",
+                        "type": {
+                          "id": "react.field.document",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Notes"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "notes"
+                        },
+                        "required": false,
+                        "options": {
+                          "maximum": 2000
+                        }
+                      },
+                      {
+                        "id": "attachment",
+                        "type": {
+                          "id": "react.field.file",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Identity document"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "attachment"
+                        },
+                        "required": false,
+                        "options": {
+                          "accept": "pdf",
+                          "multiple": false
+                        }
+                      },
+                      {
+                        "id": "attachments",
+                        "type": {
+                          "id": "react.field.multifile",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Supporting images"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "attachments"
+                        },
+                        "required": false,
+                        "options": {
+                          "accept": "image",
+                          "multiple": true
+                        }
+                      },
+                      {
+                        "id": "regional",
+                        "type": {
+                          "id": "react.field.regional",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Regional preferences"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "regional"
+                        },
+                        "required": false,
+                        "options": {
+                          "automatic": true
+                        }
+                      },
+                      {
+                        "id": "custom",
+                        "type": {
+                          "id": "react.field.custom",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Service fields"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "custom"
+                        },
+                        "required": false,
+                        "options": {
+                          "fields": [
+                            {
+                              "key": "contact",
+                              "label": {
+                                "key": "Support contact"
+                              },
+                              "kind": "email",
+                              "required": false,
+                              "maximum": 254,
+                              "choices": []
+                            },
+                            {
+                              "key": "level",
+                              "label": {
+                                "key": "Service level"
+                              },
+                              "kind": "choice",
+                              "required": true,
+                              "maximum": 50,
+                              "choices": [
+                                {
+                                  "value": "standard",
+                                  "label": {
+                                    "key": "Standard"
+                                  }
+                                },
+                                {
+                                  "value": "priority",
+                                  "label": {
+                                    "key": "Priority"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "sections": [
+                            {
+                              "key": "service",
+                              "title": {
+                                "key": "Service information"
+                              },
+                              "fields": [
+                                "contact",
+                                "level"
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  }
+                ]
+              }
+            ]
+          },
+          "guardUnsaved": true
+        }
+      }
+    },
+    "response": {
+      "schemaRef": {
+        "id": "7edf6d42de8b38497178945c29a33694334b19e026121136fbc9b028137c7416",
+        "version": 2
+      },
+      "data": {
+        "record": {
+          "key": "rec_01",
+          "name": "Ari Morgan",
+          "email": "ari@example.test",
+          "status": "active",
+          "count": 12,
+          "date": "2026-09-18",
+          "active": true,
+          "amount": {
+            "amount": "125.50",
+            "currency": "USD"
+          }
+        },
+        "input": {
+          "name": "Ari Morgan",
+          "count": 12,
+          "rate": "42.75",
+          "active": true,
+          "status": "active",
+          "tags": [
+            "support"
+          ],
+          "date": "2026-09-18",
+          "owner": "owner_1",
+          "attachment": {
+            "name": "record.pdf",
+            "mediaType": "application/pdf",
+            "size": 4096,
+            "key": "file_01"
+          },
+          "attachments": [],
+          "amount": {
+            "amount": "125.50",
+            "currency": "USD"
+          },
+          "notes": {
+            "text": "Available for weekday appointments."
+          },
+          "regional": {
+            "language": "en",
+            "time_zone": "America/New_York",
+            "date_format": "medium",
+            "number_format": "en",
+            "week_start": "1"
+          },
+          "custom": {
+            "answers": [
+              {
+                "key": "contact",
+                "value": "support@example.test"
+              },
+              {
+                "key": "level",
+                "value": "standard"
+              }
+            ]
+          }
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.form",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [
+          {
+            "id": "fixture.records.form.save",
+            "type": {
+              "id": "react.action.command",
+              "version": 1
+            },
+            "label": {
+              "key": "Save changes"
+            },
+            "placement": "page_primary",
+            "enabled": true,
+            "target": {
+              "name": "fixture.records.form.save",
+              "parameters": [
+                {
+                  "name": "record",
+                  "value": "rec_01"
+                }
+              ]
+            },
+            "options": {
+              "destructive": false,
+              "confirmation": {
+                "key": ""
+              },
+              "intent": "primary"
+            }
+          }
+        ],
+        "records": [],
+        "bulk": [],
+        "fields": [
+          {
+            "field": "name",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "password",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "count",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "rate",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "active",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "status",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "tags",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "date",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "owner",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "attachment",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "attachments",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "amount",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "notes",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "regional",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "custom",
+            "visible": true,
+            "writable": true,
+            "required": false
+          }
+        ],
+        "named": []
+      },
+      "fieldErrors": []
+    },
+    "legacySchema": {
+      "schemaId": "356e33da614cc0ae77c6d64ae0342460f97897cc93108269eb904720872b79a5",
+      "schemaVersion": 1,
+      "contract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.field.boolean",
+          "version": 1
+        },
+        {
+          "id": "react.field.choice",
+          "version": 1
+        },
+        {
+          "id": "react.field.custom",
+          "version": 1
+        },
+        {
+          "id": "react.field.date",
+          "version": 1
+        },
+        {
+          "id": "react.field.document",
+          "version": 1
+        },
+        {
+          "id": "react.field.file",
+          "version": 1
+        },
+        {
+          "id": "react.field.money",
+          "version": 1
+        },
+        {
+          "id": "react.field.multichoice",
+          "version": 1
+        },
+        {
+          "id": "react.field.multifile",
+          "version": 1
+        },
+        {
+          "id": "react.field.number",
+          "version": 1
+        },
+        {
+          "id": "react.field.reference",
+          "version": 1
+        },
+        {
+          "id": "react.field.regional",
+          "version": 1
+        },
+        {
+          "id": "react.field.secret",
+          "version": 1
+        },
+        {
+          "id": "react.field.text",
+          "version": 1
+        }
+      ],
+      "bindings": [
+        {
+          "model": "fixture.records.row",
+          "slot": "record",
+          "cardinality": "one"
+        },
+        {
+          "model": "fixture.records.input",
+          "slot": "input",
+          "cardinality": "one"
+        }
+      ],
+      "definition": {
+        "id": "fixture.records.form",
+        "resource": "fixture.records",
+        "kind": "form",
+        "recordKey": {
+          "model": "fixture.records.row",
+          "property": "key"
+        },
+        "title": {
+          "key": "Edit record"
+        },
+        "layout": "workspace",
+        "form": {
+          "mode": "edit",
+          "input": "fixture.records.input",
+          "content": {
+            "tabs": [
+              {
+                "id": "profile",
+                "label": {
+                  "key": "Profile"
+                },
+                "sections": [
+                  {
+                    "id": "identity",
+                    "title": {
+                      "key": "Identity"
+                    },
+                    "fields": [
+                      {
+                        "id": "name",
+                        "type": {
+                          "id": "react.field.text",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Name"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "name"
+                        },
+                        "required": true,
+                        "options": {
+                          "purpose": "plain",
+                          "maximum": 150,
+                          "multiline": false
+                        }
+                      },
+                      {
+                        "id": "password",
+                        "type": {
+                          "id": "react.field.secret",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "New password"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "password"
+                        },
+                        "required": false,
+                        "options": {
+                          "purpose": "new_password"
+                        }
+                      },
+                      {
+                        "id": "active",
+                        "type": {
+                          "id": "react.field.boolean",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Enabled"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "active"
+                        },
+                        "required": false,
+                        "options": {
+                          "presentation": "switch"
+                        }
+                      },
+                      {
+                        "id": "status",
+                        "type": {
+                          "id": "react.field.choice",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Status"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "status"
+                        },
+                        "required": true,
+                        "options": {
+                          "choices": [
+                            {
+                              "value": "active",
+                              "label": {
+                                "key": "Active"
+                              }
+                            },
+                            {
+                              "value": "pending",
+                              "label": {
+                                "key": "Pending"
+                              }
+                            }
+                          ],
+                          "multiple": false
+                        }
+                      },
+                      {
+                        "id": "owner",
+                        "type": {
+                          "id": "react.field.reference",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Owner"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "owner"
+                        },
+                        "required": false,
+                        "options": {
+                          "choices": [
+                            {
+                              "value": "owner_1",
+                              "label": {
+                                "key": "Ari Morgan"
+                              }
+                            },
+                            {
+                              "value": "owner_2",
+                              "label": {
+                                "key": "Sam Reed"
+                              }
+                            }
+                          ],
+                          "searchable": true
+                        }
+                      },
+                      {
+                        "id": "tags",
+                        "type": {
+                          "id": "react.field.multichoice",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Teams"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "tags"
+                        },
+                        "required": false,
+                        "options": {
+                          "choices": [
+                            {
+                              "value": "support",
+                              "label": {
+                                "key": "Support"
+                              }
+                            },
+                            {
+                              "value": "operations",
+                              "label": {
+                                "key": "Operations"
+                              }
+                            }
+                          ],
+                          "multiple": true
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  },
+                  {
+                    "id": "details",
+                    "title": {
+                      "key": "Account details"
+                    },
+                    "fields": [
+                      {
+                        "id": "date",
+                        "type": {
+                          "id": "react.field.date",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Join date"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "date"
+                        },
+                        "required": true,
+                        "options": {
+                          "kind": "date"
+                        }
+                      },
+                      {
+                        "id": "count",
+                        "type": {
+                          "id": "react.field.number",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Assignments"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "count"
+                        },
+                        "required": true,
+                        "options": {
+                          "integer": true,
+                          "minimum": 0,
+                          "maximum": 10000,
+                          "fractionDigits": 0
+                        }
+                      },
+                      {
+                        "id": "rate",
+                        "type": {
+                          "id": "react.field.number",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Hourly rate"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "rate"
+                        },
+                        "required": false,
+                        "options": {
+                          "integer": false,
+                          "minimum": 0,
+                          "fractionDigits": 2
+                        }
+                      },
+                      {
+                        "id": "amount",
+                        "type": {
+                          "id": "react.field.money",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Balance"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "amount"
+                        },
+                        "required": false,
+                        "options": {
+                          "currency": "USD",
+                          "fractionDigits": 2
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  }
+                ]
+              },
+              {
+                "id": "additional",
+                "label": {
+                  "key": "Additional information"
+                },
+                "sections": [
+                  {
+                    "id": "preferences",
+                    "title": {
+                      "key": "Preferences and files"
+                    },
+                    "fields": [
+                      {
+                        "id": "notes",
+                        "type": {
+                          "id": "react.field.document",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Notes"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "notes"
+                        },
+                        "required": false,
+                        "options": {
+                          "maximum": 2000
+                        }
+                      },
+                      {
+                        "id": "attachment",
+                        "type": {
+                          "id": "react.field.file",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Identity document"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "attachment"
+                        },
+                        "required": false,
+                        "options": {
+                          "accept": "pdf",
+                          "multiple": false
+                        }
+                      },
+                      {
+                        "id": "attachments",
+                        "type": {
+                          "id": "react.field.multifile",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Supporting images"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "attachments"
+                        },
+                        "required": false,
+                        "options": {
+                          "accept": "image",
+                          "multiple": true
+                        }
+                      },
+                      {
+                        "id": "regional",
+                        "type": {
+                          "id": "react.field.regional",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Regional preferences"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "regional"
+                        },
+                        "required": false,
+                        "options": {
+                          "automatic": true
+                        }
+                      },
+                      {
+                        "id": "custom",
+                        "type": {
+                          "id": "react.field.custom",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Service fields"
+                        },
+                        "input": {
+                          "model": "fixture.records.input",
+                          "property": "custom"
+                        },
+                        "required": false,
+                        "options": {
+                          "fields": [
+                            {
+                              "key": "contact",
+                              "label": {
+                                "key": "Support contact"
+                              },
+                              "kind": "email",
+                              "required": false,
+                              "maximum": 254,
+                              "choices": []
+                            },
+                            {
+                              "key": "level",
+                              "label": {
+                                "key": "Service level"
+                              },
+                              "kind": "choice",
+                              "required": true,
+                              "maximum": 50,
+                              "choices": [
+                                {
+                                  "value": "standard",
+                                  "label": {
+                                    "key": "Standard"
+                                  }
+                                },
+                                {
+                                  "value": "priority",
+                                  "label": {
+                                    "key": "Priority"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "sections": [
+                            {
+                              "key": "service",
+                              "title": {
+                                "key": "Service information"
+                              },
+                              "fields": [
+                                "contact",
+                                "level"
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  }
+                ]
+              }
+            ]
+          },
+          "guardUnsaved": true
+        }
+      }
+    },
+    "legacyResponse": {
+      "schemaRef": {
+        "id": "356e33da614cc0ae77c6d64ae0342460f97897cc93108269eb904720872b79a5",
+        "version": 1
+      },
+      "data": {
+        "record": {
+          "key": "rec_01",
+          "name": "Ari Morgan",
+          "email": "ari@example.test",
+          "status": "active",
+          "count": 12,
+          "date": "2026-09-18",
+          "active": true,
+          "amount": {
+            "amount": "125.50",
+            "currency": "USD"
+          }
+        },
+        "input": {
+          "name": "Ari Morgan",
+          "count": 12,
+          "rate": "42.75",
+          "active": true,
+          "status": "active",
+          "tags": [
+            "support"
+          ],
+          "date": "2026-09-18",
+          "owner": "owner_1",
+          "attachment": {
+            "name": "record.pdf",
+            "mediaType": "application/pdf",
+            "size": 4096,
+            "key": "file_01"
+          },
+          "attachments": [],
+          "amount": {
+            "amount": "125.50",
+            "currency": "USD"
+          },
+          "notes": {
+            "text": "Available for weekday appointments."
+          },
+          "regional": {
+            "language": "en",
+            "time_zone": "America/New_York",
+            "date_format": "medium",
+            "number_format": "en",
+            "week_start": "1"
+          },
+          "custom": {
+            "answers": [
+              {
+                "key": "contact",
+                "value": "support@example.test"
+              },
+              {
+                "key": "level",
+                "value": "standard"
+              }
+            ]
+          }
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.form",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [
+          {
+            "id": "fixture.records.form.save",
+            "type": {
+              "id": "react.action.command",
+              "version": 1
+            },
+            "label": {
+              "key": "Save changes"
+            },
+            "placement": "page_primary",
+            "enabled": true,
+            "target": {
+              "name": "fixture.records.form.save",
+              "parameters": [
+                {
+                  "name": "record",
+                  "value": "rec_01"
+                }
+              ]
+            },
+            "options": {
+              "destructive": false,
+              "confirmation": {
+                "key": ""
+              },
+              "intent": "primary"
+            }
+          }
+        ],
+        "records": [],
+        "bulk": [],
+        "fields": [
+          {
+            "field": "name",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "password",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "count",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "rate",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "active",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "status",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "tags",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "date",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "owner",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "attachment",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "attachments",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "amount",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "notes",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "regional",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "custom",
+            "visible": true,
+            "writable": true,
+            "required": false
+          }
+        ],
+        "named": []
+      },
+      "fieldErrors": []
+    }
+  },
+  "list": {
+    "schema": {
+      "ref": {
+        "id": "0c0b907f34f6599e2754f8ab5b95a889f17e69e6e15628ed450e6cddace025e1",
+        "version": 2
+      },
+      "kitContract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.action.export",
+          "version": 1
+        },
+        {
+          "id": "react.action.open_page",
+          "version": 1
+        },
+        {
+          "id": "react.action.setup",
+          "version": 1
+        },
+        {
+          "id": "react.column.boolean",
+          "version": 1
+        },
+        {
+          "id": "react.column.date",
+          "version": 1
+        },
+        {
+          "id": "react.column.money",
+          "version": 1
+        },
+        {
+          "id": "react.column.number",
+          "version": 1
+        },
+        {
+          "id": "react.column.status",
+          "version": 1
+        },
+        {
+          "id": "react.column.text",
+          "version": 1
+        },
+        {
+          "id": "react.filter.boolean",
+          "version": 1
+        },
+        {
+          "id": "react.filter.choice",
+          "version": 1
+        },
+        {
+          "id": "react.filter.date",
+          "version": 1
+        },
+        {
+          "id": "react.filter.text",
+          "version": 1
+        },
+        {
+          "id": "react.widget.stat",
+          "version": 1
+        },
+        {
+          "id": "react.widget.status",
+          "version": 1
+        }
+      ],
+      "modelSlots": [
+        {
+          "model": "fixture.records.row",
+          "slot": "rows",
+          "cardinality": "many"
+        },
+        {
+          "model": "fixture.records.query",
+          "slot": "query",
+          "cardinality": "one"
+        },
+        {
+          "model": "fixture.records.summary",
+          "slot": "summary",
+          "cardinality": "one"
+        }
+      ],
+      "page": {
+        "id": "fixture.records.list",
+        "resource": "fixture.records",
+        "kind": "list",
+        "recordKey": {
+          "model": "fixture.records.row",
+          "property": "key"
+        },
+        "title": {
+          "key": "Records"
+        },
+        "layout": "workspace",
+        "list": {
+          "rows": "fixture.records.row",
+          "query": "fixture.records.query",
+          "columns": [
+            {
+              "id": "name",
+              "type": {
+                "id": "react.column.text",
+                "version": 1
+              },
+              "label": {
+                "key": "Name"
+              },
+              "value": {
+                "model": "fixture.records.row",
+                "property": "name"
+              },
+              "sortable": true,
+              "options": {
+                "truncate": true
+              }
+            },
+            {
+              "id": "email",
+              "type": {
+                "id": "react.column.text",
+                "version": 1
+              },
+              "label": {
+                "key": "Email"
+              },
+              "value": {
+                "model": "fixture.records.row",
+                "property": "email"
+              },
+              "sortable": true,
+              "options": {
+                "truncate": false
+              }
+            },
+            {
+              "id": "status",
+              "type": {
+                "id": "react.column.status",
+                "version": 1
+              },
+              "label": {
+                "key": "Status"
+              },
+              "value": {
+                "model": "fixture.records.row",
+                "property": "status"
+              },
+              "sortable": true,
+              "options": {
+                "statuses": [
+                  {
+                    "value": "active",
+                    "label": {
+                      "key": "Active"
+                    },
+                    "tone": "success"
+                  },
+                  {
+                    "value": "pending",
+                    "label": {
+                      "key": "Pending"
+                    },
+                    "tone": "warning"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "count",
+              "type": {
+                "id": "react.column.number",
+                "version": 1
+              },
+              "label": {
+                "key": "Assignments"
+              },
+              "value": {
+                "model": "fixture.records.row",
+                "property": "count"
+              },
+              "sortable": true,
+              "options": {
+                "fractionDigits": 0
+              }
+            },
+            {
+              "id": "date",
+              "type": {
+                "id": "react.column.date",
+                "version": 1
+              },
+              "label": {
+                "key": "Joined"
+              },
+              "value": {
+                "model": "fixture.records.row",
+                "property": "date"
+              },
+              "sortable": true,
+              "options": {
+                "kind": "date"
+              }
+            },
+            {
+              "id": "active",
+              "type": {
+                "id": "react.column.boolean",
+                "version": 1
+              },
+              "label": {
+                "key": "Enabled"
+              },
+              "value": {
+                "model": "fixture.records.row",
+                "property": "active"
+              },
+              "sortable": false,
+              "options": {
+                "trueLabel": {
+                  "key": "Yes"
+                },
+                "falseLabel": {
+                  "key": "No"
+                }
+              }
+            },
+            {
+              "id": "amount",
+              "type": {
+                "id": "react.column.money",
+                "version": 1
+              },
+              "label": {
+                "key": "Balance"
+              },
+              "value": {
+                "model": "fixture.records.row",
+                "property": "amount"
+              },
+              "sortable": true,
+              "options": {
+                "fractionDigits": 2
+              }
+            }
+          ],
+          "filters": [
+            {
+              "id": "filter_name",
+              "type": {
+                "id": "react.filter.text",
+                "version": 1
+              },
+              "label": {
+                "key": "Name contains"
+              },
+              "parameter": {
+                "model": "fixture.records.query",
+                "property": "name"
+              },
+              "operators": [
+                "contains",
+                "eq"
+              ],
+              "options": {
+                "maximum": 100
+              }
+            },
+            {
+              "id": "filter_status",
+              "type": {
+                "id": "react.filter.choice",
+                "version": 1
+              },
+              "label": {
+                "key": "Record status"
+              },
+              "parameter": {
+                "model": "fixture.records.query",
+                "property": "status"
+              },
+              "operators": [
+                "eq"
+              ],
+              "options": {
+                "choices": [
+                  {
+                    "value": "active",
+                    "label": {
+                      "key": "Active"
+                    }
+                  },
+                  {
+                    "value": "pending",
+                    "label": {
+                      "key": "Pending"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "filter_date",
+              "type": {
+                "id": "react.filter.date",
+                "version": 1
+              },
+              "label": {
+                "key": "Join date"
+              },
+              "parameter": {
+                "model": "fixture.records.query",
+                "property": "date"
+              },
+              "operators": [
+                "before",
+                "after",
+                "eq"
+              ],
+              "options": {
+                "kind": "date"
+              }
+            },
+            {
+              "id": "filter_active",
+              "type": {
+                "id": "react.filter.boolean",
+                "version": 1
+              },
+              "label": {
+                "key": "Enabled records"
+              },
+              "parameter": {
+                "model": "fixture.records.query",
+                "property": "active"
+              },
+              "operators": [
+                "eq"
+              ],
+              "options": {
+                "trueLabel": {
+                  "key": "Yes"
+                },
+                "falseLabel": {
+                  "key": "No"
+                }
+              }
+            }
+          ],
+          "search": {
+            "model": "fixture.records.query",
+            "property": "search"
+          },
+          "paging": "cursor",
+          "pageSize": 25,
+          "defaultSort": [
+            {
+              "column": "name",
+              "direction": "asc"
+            }
+          ],
+          "columnPicker": true,
+          "savedViews": true,
+          "empty": {
+            "title": {
+              "key": "No records"
+            },
+            "description": {
+              "key": "Add a record to start your directory."
+            }
+          },
+          "accessories": [
+            {
+              "region": "summary",
+              "widgets": [
+                {
+                  "id": "total",
+                  "type": {
+                    "id": "react.widget.stat",
+                    "version": 1
+                  },
+                  "label": {
+                    "key": "Records"
+                  },
+                  "data": "fixture.records.summary",
+                  "options": {
+                    "value": {
+                      "model": "fixture.records.summary",
+                      "property": "total"
+                    },
+                    "caption": {
+                      "key": "Total records"
+                    },
+                    "tone": "primary"
+                  }
+                }
+              ]
+            },
+            {
+              "region": "after_table",
+              "section": {
+                "id": "directory_health",
+                "title": {
+                  "key": "Directory health"
+                },
+                "fields": null,
+                "widgets": [
+                  {
+                    "id": "health",
+                    "type": {
+                      "id": "react.widget.status",
+                      "version": 1
+                    },
+                    "label": {
+                      "key": "Sync status"
+                    },
+                    "data": "fixture.records.summary",
+                    "options": {
+                      "value": {
+                        "model": "fixture.records.summary",
+                        "property": "status"
+                      },
+                      "statuses": [
+                        {
+                          "value": "active",
+                          "label": {
+                            "key": "Active"
+                          },
+                          "tone": "success"
+                        },
+                        {
+                          "value": "pending",
+                          "label": {
+                            "key": "Pending"
+                          },
+                          "tone": "warning"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "response": {
+      "schemaRef": {
+        "id": "0c0b907f34f6599e2754f8ab5b95a889f17e69e6e15628ed450e6cddace025e1",
+        "version": 2
+      },
+      "data": {
+        "rows": [
+          {
+            "key": "rec_01",
+            "name": "Ari Morgan",
+            "email": "ari@example.test",
+            "status": "active",
+            "count": 12,
+            "date": "2026-09-18",
+            "active": true,
+            "amount": {
+              "amount": "125.50",
+              "currency": "USD"
+            }
+          },
+          {
+            "key": "rec_02",
+            "name": "Jules Okoro",
+            "email": "jules@example.test",
+            "status": "pending",
+            "count": 4,
+            "date": "2026-10-02",
+            "active": false,
+            "amount": {
+              "amount": "72.25",
+              "currency": "USD"
+            }
+          },
+          {
+            "key": "rec_03",
+            "name": "Sam Reed",
+            "email": "sam@example.test",
+            "status": "active",
+            "count": 8,
+            "date": "2026-10-27",
+            "active": true,
+            "amount": {
+              "amount": "90.00",
+              "currency": "USD"
+            }
+          }
+        ],
+        "query": {
+          "filters": [],
+          "search": "",
+          "name": "",
+          "status": "",
+          "date": "",
+          "active": null
+        },
+        "summary": {
+          "total": 3,
+          "status": "active"
+        },
+        "state": {
+          "pagination": {
+            "mode": "cursor",
+            "limit": 25,
+            "total": 3
+          },
+          "sort": [
+            {
+              "column": "name",
+              "direction": "asc"
+            }
+          ],
+          "visibleColumns": [
+            "name",
+            "email",
+            "status",
+            "count",
+            "date",
+            "active",
+            "amount"
+          ],
+          "savedViews": [
+            {
+              "id": "active_directory",
+              "name": "Active directory",
+              "search": "",
+              "filters": [
+                {
+                  "id": "filter_status",
+                  "operator": "eq",
+                  "value": "active"
+                }
+              ],
+              "sort": [
+                {
+                  "column": "name",
+                  "direction": "asc"
+                }
+              ],
+              "columns": [
+                "name",
+                "email",
+                "status"
+              ]
+            }
+          ]
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.list",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [
+          {
+            "id": "fixture.records.list.export",
+            "type": {
+              "id": "react.action.export",
+              "version": 1
+            },
+            "label": {
+              "key": "Export CSV"
+            },
+            "placement": "page_menu",
+            "enabled": true,
+            "target": {
+              "name": "fixture.records.export",
+              "parameters": []
+            },
+            "options": {
+              "format": "csv"
+            }
+          }
+        ],
+        "records": [
+          {
+            "key": "rec_01",
+            "actions": [
+              {
+                "id": "fixture.records.list.open_detail",
+                "type": {
+                  "id": "react.action.open_page",
+                  "version": 1
+                },
+                "label": {
+                  "key": "View record"
+                },
+                "placement": "row_menu",
+                "enabled": true,
+                "target": {
+                  "name": "fixture.records.detail",
+                  "parameters": [
+                    {
+                      "name": "record",
+                      "value": "rec_01"
+                    }
+                  ]
+                },
+                "destination": {
+                  "page": "fixture.records.detail",
+                  "surface": "drawer"
+                },
+                "options": {
+                  "preserveParent": true
+                }
+              },
+              {
+                "id": "fixture.records.list.open_form",
+                "type": {
+                  "id": "react.action.open_page",
+                  "version": 1
+                },
+                "label": {
+                  "key": "Edit record"
+                },
+                "placement": "row_menu",
+                "enabled": true,
+                "target": {
+                  "name": "fixture.records.form",
+                  "parameters": [
+                    {
+                      "name": "record",
+                      "value": "rec_01"
+                    }
+                  ]
+                },
+                "destination": {
+                  "page": "fixture.records.form",
+                  "surface": "drawer"
+                },
+                "options": {
+                  "preserveParent": true
+                }
+              }
+            ]
+          },
+          {
+            "key": "rec_02",
+            "actions": [
+              {
+                "id": "fixture.records.list.open_detail",
+                "type": {
+                  "id": "react.action.open_page",
+                  "version": 1
+                },
+                "label": {
+                  "key": "View record"
+                },
+                "placement": "row_menu",
+                "enabled": true,
+                "target": {
+                  "name": "fixture.records.detail",
+                  "parameters": [
+                    {
+                      "name": "record",
+                      "value": "rec_02"
+                    }
+                  ]
+                },
+                "destination": {
+                  "page": "fixture.records.detail",
+                  "surface": "drawer"
+                },
+                "options": {
+                  "preserveParent": true
+                }
+              },
+              {
+                "id": "fixture.records.list.open_form",
+                "type": {
+                  "id": "react.action.open_page",
+                  "version": 1
+                },
+                "label": {
+                  "key": "Edit record"
+                },
+                "placement": "row_menu",
+                "enabled": true,
+                "target": {
+                  "name": "fixture.records.form",
+                  "parameters": [
+                    {
+                      "name": "record",
+                      "value": "rec_02"
+                    }
+                  ]
+                },
+                "destination": {
+                  "page": "fixture.records.form",
+                  "surface": "drawer"
+                },
+                "options": {
+                  "preserveParent": true
+                }
+              }
+            ]
+          },
+          {
+            "key": "rec_03",
+            "actions": [
+              {
+                "id": "fixture.records.list.open_detail",
+                "type": {
+                  "id": "react.action.open_page",
+                  "version": 1
+                },
+                "label": {
+                  "key": "View record"
+                },
+                "placement": "row_menu",
+                "enabled": true,
+                "target": {
+                  "name": "fixture.records.detail",
+                  "parameters": [
+                    {
+                      "name": "record",
+                      "value": "rec_03"
+                    }
+                  ]
+                },
+                "destination": {
+                  "page": "fixture.records.detail",
+                  "surface": "drawer"
+                },
+                "options": {
+                  "preserveParent": true
+                }
+              },
+              {
+                "id": "fixture.records.list.open_form",
+                "type": {
+                  "id": "react.action.open_page",
+                  "version": 1
+                },
+                "label": {
+                  "key": "Edit record"
+                },
+                "placement": "row_menu",
+                "enabled": true,
+                "target": {
+                  "name": "fixture.records.form",
+                  "parameters": [
+                    {
+                      "name": "record",
+                      "value": "rec_03"
+                    }
+                  ]
+                },
+                "destination": {
+                  "page": "fixture.records.form",
+                  "surface": "drawer"
+                },
+                "options": {
+                  "preserveParent": true
+                }
+              }
+            ]
+          }
+        ],
+        "bulk": [
+          {
+            "id": "fixture.records.list.archive",
+            "type": {
+              "id": "react.action.command",
+              "version": 1
+            },
+            "label": {
+              "key": "Archive selected"
+            },
+            "placement": "bulk_menu",
+            "enabled": true,
+            "maxIds": 50,
+            "target": {
+              "name": "fixture.records.archive",
+              "parameters": []
+            },
+            "options": {
+              "destructive": true,
+              "confirmation": {
+                "key": "Archive the selected records?"
+              },
+              "intent": "danger"
+            }
+          }
+        ],
+        "fields": [],
+        "named": []
+      },
+      "fieldErrors": []
+    },
+    "emptyResponse": {
+      "schemaRef": {
+        "id": "0c0b907f34f6599e2754f8ab5b95a889f17e69e6e15628ed450e6cddace025e1",
+        "version": 2
+      },
+      "data": {
+        "rows": [],
+        "query": {
+          "filters": [],
+          "search": "",
+          "name": "",
+          "status": "",
+          "date": "",
+          "active": null
+        },
+        "summary": {
+          "total": 0,
+          "status": "active"
+        },
+        "state": {
+          "pagination": {
+            "mode": "cursor",
+            "limit": 25,
+            "total": 0
+          },
+          "sort": [
+            {
+              "column": "name",
+              "direction": "asc"
+            }
+          ],
+          "visibleColumns": [
+            "name",
+            "email",
+            "status",
+            "count",
+            "date",
+            "active",
+            "amount"
+          ],
+          "savedViews": [
+            {
+              "id": "active_directory",
+              "name": "Active directory",
+              "search": "",
+              "filters": [
+                {
+                  "id": "filter_status",
+                  "operator": "eq",
+                  "value": "active"
+                }
+              ],
+              "sort": [
+                {
+                  "column": "name",
+                  "direction": "asc"
+                }
+              ],
+              "columns": [
+                "name",
+                "email",
+                "status"
+              ]
+            }
+          ]
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.list",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [
+          {
+            "id": "fixture.records.list.setup",
+            "type": {
+              "id": "react.action.setup",
+              "version": 1
+            },
+            "label": {
+              "key": "Set up a record"
+            },
+            "placement": "page_primary",
+            "enabled": true,
+            "target": {
+              "name": "fixture.records.wizard",
+              "parameters": []
+            },
+            "destination": {
+              "page": "fixture.records.wizard",
+              "surface": "page"
+            },
+            "options": {
+              "emptyOnly": true
+            }
+          }
+        ],
+        "records": [],
+        "bulk": [],
+        "fields": [],
+        "named": []
+      },
+      "fieldErrors": []
+    }
+  },
+  "report": {
+    "schema": {
+      "ref": {
+        "id": "7a818a6d742fbd1786f1bb51cd2beb18f5b1590be4f4292df81ccf450e3d254e",
+        "version": 2
+      },
+      "kitContract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.action.open_page",
+          "version": 1
+        },
+        {
+          "id": "react.workspace.report",
+          "version": 1
+        }
+      ],
+      "modelSlots": [
+        {
+          "model": "fixture.records.workspace",
+          "slot": "workspace",
+          "cardinality": "one"
+        }
+      ],
+      "page": {
+        "id": "fixture.records.report",
+        "resource": "fixture.records",
+        "kind": "special",
+        "title": {
+          "key": "Report designer"
+        },
+        "layout": "workspace",
+        "special": {
+          "type": {
+            "id": "react.workspace.report",
+            "version": 1
+          },
+          "data": "fixture.records.workspace",
+          "options": {
+            "title": {
+              "model": "fixture.records.workspace",
+              "property": "title"
+            },
+            "items": {
+              "model": "fixture.records.workspace",
+              "property": "items"
+            },
+            "mode": "design"
+          }
+        }
+      }
+    },
+    "response": {
+      "schemaRef": {
+        "id": "7a818a6d742fbd1786f1bb51cd2beb18f5b1590be4f4292df81ccf450e3d254e",
+        "version": 2
+      },
+      "data": {
+        "workspace": {
+          "title": "Report designer",
+          "items": [
+            {
+              "key": "revenue",
+              "title": "Monthly revenue",
+              "description": "Accounting totals by month",
+              "status": "ready"
+            },
+            {
+              "key": "pipeline",
+              "title": "Sales pipeline",
+              "description": "Open opportunities by stage",
+              "status": "draft"
+            }
+          ]
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.report",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [],
+        "records": [],
+        "bulk": [],
+        "fields": [],
+        "named": [
+          {
+            "slot": "workspace.refresh",
+            "action": {
+              "id": "fixture.records.report.refresh",
+              "type": {
+                "id": "react.action.command",
+                "version": 1
+              },
+              "label": {
+                "key": "Refresh"
+              },
+              "placement": "page_menu",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.refresh",
+                "parameters": []
+              },
+              "options": {
+                "destructive": false,
+                "confirmation": {
+                  "key": ""
+                },
+                "intent": "neutral"
+              }
+            }
+          },
+          {
+            "slot": "workspace.primary",
+            "action": {
+              "id": "fixture.records.report.open",
+              "type": {
+                "id": "react.action.open_page",
+                "version": 1
+              },
+              "label": {
+                "key": "Open directory"
+              },
+              "placement": "page_primary",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.list",
+                "parameters": []
+              },
+              "destination": {
+                "page": "fixture.records.list",
+                "surface": "page"
+              },
+              "options": {
+                "preserveParent": false
+              }
+            }
+          }
+        ]
+      },
+      "fieldErrors": []
+    }
+  },
+  "scheduling": {
+    "schema": {
+      "ref": {
+        "id": "688e8d63931ff5caa6d2eb25303aa96a30daf344e2fb28bb6813200c9ea5d573",
+        "version": 2
+      },
+      "kitContract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.action.open_page",
+          "version": 1
+        },
+        {
+          "id": "react.workspace.scheduling",
+          "version": 1
+        }
+      ],
+      "modelSlots": [
+        {
+          "model": "fixture.records.workspace",
+          "slot": "workspace",
+          "cardinality": "one"
+        }
+      ],
+      "page": {
+        "id": "fixture.records.scheduling",
+        "resource": "fixture.records",
+        "kind": "special",
+        "title": {
+          "key": "Scheduling"
+        },
+        "layout": "workspace",
+        "special": {
+          "type": {
+            "id": "react.workspace.scheduling",
+            "version": 1
+          },
+          "data": "fixture.records.workspace",
+          "options": {
+            "title": {
+              "model": "fixture.records.workspace",
+              "property": "title"
+            },
+            "items": {
+              "model": "fixture.records.workspace",
+              "property": "items"
+            },
+            "mode": "design"
+          }
+        }
+      }
+    },
+    "response": {
+      "schemaRef": {
+        "id": "688e8d63931ff5caa6d2eb25303aa96a30daf344e2fb28bb6813200c9ea5d573",
+        "version": 2
+      },
+      "data": {
+        "workspace": {
+          "title": "Scheduling",
+          "items": [
+            {
+              "key": "clinic",
+              "title": "Morning appointments",
+              "description": "Tuesday, 09:00–12:00",
+              "status": "confirmed"
+            },
+            {
+              "key": "return",
+              "title": "Follow-up appointments",
+              "description": "Wednesday, 13:00–16:00",
+              "status": "draft"
+            }
+          ]
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.scheduling",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [],
+        "records": [],
+        "bulk": [],
+        "fields": [],
+        "named": [
+          {
+            "slot": "workspace.refresh",
+            "action": {
+              "id": "fixture.records.scheduling.refresh",
+              "type": {
+                "id": "react.action.command",
+                "version": 1
+              },
+              "label": {
+                "key": "Refresh"
+              },
+              "placement": "page_menu",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.refresh",
+                "parameters": []
+              },
+              "options": {
+                "destructive": false,
+                "confirmation": {
+                  "key": ""
+                },
+                "intent": "neutral"
+              }
+            }
+          },
+          {
+            "slot": "workspace.primary",
+            "action": {
+              "id": "fixture.records.scheduling.open",
+              "type": {
+                "id": "react.action.open_page",
+                "version": 1
+              },
+              "label": {
+                "key": "Open directory"
+              },
+              "placement": "page_primary",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.list",
+                "parameters": []
+              },
+              "destination": {
+                "page": "fixture.records.list",
+                "surface": "page"
+              },
+              "options": {
+                "preserveParent": false
+              }
+            }
+          }
+        ]
+      },
+      "fieldErrors": []
+    }
+  },
+  "settings": {
+    "schema": {
+      "ref": {
+        "id": "815e6ee96e9d72c374c7736075884a5a7decb0cd20408117459d195863e9c8ca",
+        "version": 2
+      },
+      "kitContract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.field.boolean",
+          "version": 1
+        },
+        {
+          "id": "react.field.regional",
+          "version": 1
+        },
+        {
+          "id": "react.field.text",
+          "version": 1
+        }
+      ],
+      "modelSlots": [
+        {
+          "model": "fixture.records.preferences",
+          "slot": "input",
+          "cardinality": "one"
+        }
+      ],
+      "page": {
+        "id": "fixture.records.settings",
+        "resource": "fixture.records",
+        "kind": "settings",
+        "title": {
+          "key": "Directory settings"
+        },
+        "layout": "workspace",
+        "settings": {
+          "input": "fixture.records.preferences",
+          "groups": [
+            {
+              "id": "general",
+              "label": {
+                "key": "General"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "id": "directory",
+                    "title": {
+                      "key": "Directory"
+                    },
+                    "fields": [
+                      {
+                        "id": "name",
+                        "type": {
+                          "id": "react.field.text",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Directory name"
+                        },
+                        "input": {
+                          "model": "fixture.records.preferences",
+                          "property": "name"
+                        },
+                        "required": true,
+                        "options": {
+                          "purpose": "plain",
+                          "maximum": 150,
+                          "multiline": false
+                        }
+                      },
+                      {
+                        "id": "active",
+                        "type": {
+                          "id": "react.field.boolean",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Accept new records"
+                        },
+                        "input": {
+                          "model": "fixture.records.preferences",
+                          "property": "active"
+                        },
+                        "required": false,
+                        "options": {
+                          "presentation": "checkbox"
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "localization",
+              "label": {
+                "key": "Localization"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "id": "formats",
+                    "title": {
+                      "key": "Language and formats"
+                    },
+                    "fields": [
+                      {
+                        "id": "regional",
+                        "type": {
+                          "id": "react.field.regional",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Regional preferences"
+                        },
+                        "input": {
+                          "model": "fixture.records.preferences",
+                          "property": "regional"
+                        },
+                        "required": false,
+                        "options": {
+                          "automatic": true
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "response": {
+      "schemaRef": {
+        "id": "815e6ee96e9d72c374c7736075884a5a7decb0cd20408117459d195863e9c8ca",
+        "version": 2
+      },
+      "data": {
+        "input": {
+          "name": "People directory",
+          "regional": {
+            "language": "en",
+            "time_zone": "America/New_York",
+            "date_format": "medium",
+            "number_format": "en",
+            "week_start": "1"
+          },
+          "active": true
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.settings",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [
+          {
+            "id": "fixture.records.settings.save",
+            "type": {
+              "id": "react.action.command",
+              "version": 1
+            },
+            "label": {
+              "key": "Save settings"
+            },
+            "placement": "page_primary",
+            "enabled": true,
+            "target": {
+              "name": "fixture.records.settings.save",
+              "parameters": []
+            },
+            "options": {
+              "destructive": false,
+              "confirmation": {
+                "key": ""
+              },
+              "intent": "primary"
+            }
+          }
+        ],
+        "records": [],
+        "bulk": [],
+        "fields": [
+          {
+            "field": "name",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "active",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "regional",
+            "visible": true,
+            "writable": true,
+            "required": false
+          }
+        ],
+        "named": []
+      },
+      "fieldErrors": []
+    },
+    "legacySchema": {
+      "schemaId": "2045bb9d43661ca9b437cf631c93a831ed57f4c381ef9f9565fdb9d44793cc87",
+      "schemaVersion": 1,
+      "contract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.field.boolean",
+          "version": 1
+        },
+        {
+          "id": "react.field.regional",
+          "version": 1
+        },
+        {
+          "id": "react.field.text",
+          "version": 1
+        }
+      ],
+      "bindings": [
+        {
+          "model": "fixture.records.preferences",
+          "slot": "input",
+          "cardinality": "one"
+        }
+      ],
+      "definition": {
+        "id": "fixture.records.settings",
+        "resource": "fixture.records",
+        "kind": "settings",
+        "title": {
+          "key": "Directory settings"
+        },
+        "layout": "workspace",
+        "settings": {
+          "input": "fixture.records.preferences",
+          "groups": [
+            {
+              "id": "general",
+              "label": {
+                "key": "General"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "id": "directory",
+                    "title": {
+                      "key": "Directory"
+                    },
+                    "fields": [
+                      {
+                        "id": "name",
+                        "type": {
+                          "id": "react.field.text",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Directory name"
+                        },
+                        "input": {
+                          "model": "fixture.records.preferences",
+                          "property": "name"
+                        },
+                        "required": true,
+                        "options": {
+                          "purpose": "plain",
+                          "maximum": 150,
+                          "multiline": false
+                        }
+                      },
+                      {
+                        "id": "active",
+                        "type": {
+                          "id": "react.field.boolean",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Accept new records"
+                        },
+                        "input": {
+                          "model": "fixture.records.preferences",
+                          "property": "active"
+                        },
+                        "required": false,
+                        "options": {
+                          "presentation": "checkbox"
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "localization",
+              "label": {
+                "key": "Localization"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "id": "formats",
+                    "title": {
+                      "key": "Language and formats"
+                    },
+                    "fields": [
+                      {
+                        "id": "regional",
+                        "type": {
+                          "id": "react.field.regional",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Regional preferences"
+                        },
+                        "input": {
+                          "model": "fixture.records.preferences",
+                          "property": "regional"
+                        },
+                        "required": false,
+                        "options": {
+                          "automatic": true
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "legacyResponse": {
+      "schemaRef": {
+        "id": "2045bb9d43661ca9b437cf631c93a831ed57f4c381ef9f9565fdb9d44793cc87",
+        "version": 1
+      },
+      "data": {
+        "input": {
+          "name": "People directory",
+          "regional": {
+            "language": "en",
+            "time_zone": "America/New_York",
+            "date_format": "medium",
+            "number_format": "en",
+            "week_start": "1"
+          },
+          "active": true
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.settings",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [
+          {
+            "id": "fixture.records.settings.save",
+            "type": {
+              "id": "react.action.command",
+              "version": 1
+            },
+            "label": {
+              "key": "Save settings"
+            },
+            "placement": "page_primary",
+            "enabled": true,
+            "target": {
+              "name": "fixture.records.settings.save",
+              "parameters": []
+            },
+            "options": {
+              "destructive": false,
+              "confirmation": {
+                "key": ""
+              },
+              "intent": "primary"
+            }
+          }
+        ],
+        "records": [],
+        "bulk": [],
+        "fields": [
+          {
+            "field": "name",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "active",
+            "visible": true,
+            "writable": true,
+            "required": false
+          },
+          {
+            "field": "regional",
+            "visible": true,
+            "writable": true,
+            "required": false
+          }
+        ],
+        "named": []
+      },
+      "fieldErrors": []
+    }
+  },
+  "task_board": {
+    "schema": {
+      "ref": {
+        "id": "ba89c3b6552aaae48785a820b4b2277dab6ec21d25d672bd778565e693dedd97",
+        "version": 2
+      },
+      "kitContract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.action.open_page",
+          "version": 1
+        },
+        {
+          "id": "react.workspace.task_board",
+          "version": 1
+        }
+      ],
+      "modelSlots": [
+        {
+          "model": "fixture.records.workspace",
+          "slot": "workspace",
+          "cardinality": "one"
+        }
+      ],
+      "page": {
+        "id": "fixture.records.task_board",
+        "resource": "fixture.records",
+        "kind": "special",
+        "title": {
+          "key": "Task board"
+        },
+        "layout": "workspace",
+        "special": {
+          "type": {
+            "id": "react.workspace.task_board",
+            "version": 1
+          },
+          "data": "fixture.records.workspace",
+          "options": {
+            "title": {
+              "model": "fixture.records.workspace",
+              "property": "title"
+            },
+            "items": {
+              "model": "fixture.records.workspace",
+              "property": "items"
+            },
+            "mode": "design"
+          }
+        }
+      }
+    },
+    "response": {
+      "schemaRef": {
+        "id": "ba89c3b6552aaae48785a820b4b2277dab6ec21d25d672bd778565e693dedd97",
+        "version": 2
+      },
+      "data": {
+        "workspace": {
+          "title": "Task board",
+          "items": [
+            {
+              "key": "copy",
+              "title": "Review launch copy",
+              "description": "Editorial team",
+              "status": "in_progress"
+            },
+            {
+              "key": "qa",
+              "title": "Check mobile navigation",
+              "description": "Quality assurance",
+              "status": "todo"
+            }
+          ]
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.task_board",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [],
+        "records": [],
+        "bulk": [],
+        "fields": [],
+        "named": [
+          {
+            "slot": "workspace.refresh",
+            "action": {
+              "id": "fixture.records.task_board.refresh",
+              "type": {
+                "id": "react.action.command",
+                "version": 1
+              },
+              "label": {
+                "key": "Refresh"
+              },
+              "placement": "page_menu",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.refresh",
+                "parameters": []
+              },
+              "options": {
+                "destructive": false,
+                "confirmation": {
+                  "key": ""
+                },
+                "intent": "neutral"
+              }
+            }
+          },
+          {
+            "slot": "workspace.primary",
+            "action": {
+              "id": "fixture.records.task_board.open",
+              "type": {
+                "id": "react.action.open_page",
+                "version": 1
+              },
+              "label": {
+                "key": "Open directory"
+              },
+              "placement": "page_primary",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.list",
+                "parameters": []
+              },
+              "destination": {
+                "page": "fixture.records.list",
+                "surface": "page"
+              },
+              "options": {
+                "preserveParent": false
+              }
+            }
+          }
+        ]
+      },
+      "fieldErrors": []
+    }
+  },
+  "timetable": {
+    "schema": {
+      "ref": {
+        "id": "66d443659ecf56279be5934a6ad56a9ca10bef3281350b47e6d9d28245f5cbf3",
+        "version": 2
+      },
+      "kitContract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.action.open_page",
+          "version": 1
+        },
+        {
+          "id": "react.workspace.timetable",
+          "version": 1
+        }
+      ],
+      "modelSlots": [
+        {
+          "model": "fixture.records.workspace",
+          "slot": "workspace",
+          "cardinality": "one"
+        }
+      ],
+      "page": {
+        "id": "fixture.records.timetable",
+        "resource": "fixture.records",
+        "kind": "special",
+        "title": {
+          "key": "Timetable"
+        },
+        "layout": "workspace",
+        "special": {
+          "type": {
+            "id": "react.workspace.timetable",
+            "version": 1
+          },
+          "data": "fixture.records.workspace",
+          "options": {
+            "title": {
+              "model": "fixture.records.workspace",
+              "property": "title"
+            },
+            "items": {
+              "model": "fixture.records.workspace",
+              "property": "items"
+            },
+            "mode": "preview"
+          }
+        }
+      }
+    },
+    "response": {
+      "schemaRef": {
+        "id": "66d443659ecf56279be5934a6ad56a9ca10bef3281350b47e6d9d28245f5cbf3",
+        "version": 2
+      },
+      "data": {
+        "workspace": {
+          "title": "Timetable",
+          "items": [
+            {
+              "key": "studio",
+              "title": "Studio seminar",
+              "description": "Monday, room 202",
+              "status": "scheduled"
+            },
+            {
+              "key": "workshop",
+              "title": "Design workshop",
+              "description": "Thursday, room 205",
+              "status": "scheduled"
+            }
+          ]
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.timetable",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [],
+        "records": [],
+        "bulk": [],
+        "fields": [],
+        "named": [
+          {
+            "slot": "workspace.refresh",
+            "action": {
+              "id": "fixture.records.timetable.refresh",
+              "type": {
+                "id": "react.action.command",
+                "version": 1
+              },
+              "label": {
+                "key": "Refresh"
+              },
+              "placement": "page_menu",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.refresh",
+                "parameters": []
+              },
+              "options": {
+                "destructive": false,
+                "confirmation": {
+                  "key": ""
+                },
+                "intent": "neutral"
+              }
+            }
+          },
+          {
+            "slot": "workspace.primary",
+            "action": {
+              "id": "fixture.records.timetable.open",
+              "type": {
+                "id": "react.action.open_page",
+                "version": 1
+              },
+              "label": {
+                "key": "Open directory"
+              },
+              "placement": "page_primary",
+              "enabled": true,
+              "target": {
+                "name": "fixture.records.list",
+                "parameters": []
+              },
+              "destination": {
+                "page": "fixture.records.list",
+                "surface": "page"
+              },
+              "options": {
+                "preserveParent": false
+              }
+            }
+          }
+        ]
+      },
+      "fieldErrors": []
+    }
+  },
+  "wizard": {
+    "schema": {
+      "ref": {
+        "id": "4aa21b3db8a2e822937b6a8e90b46a57b8e67d7d2e49e285b13b50c8b34c62f0",
+        "version": 2
+      },
+      "kitContract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.field.boolean",
+          "version": 1
+        },
+        {
+          "id": "react.field.text",
+          "version": 1
+        }
+      ],
+      "modelSlots": [
+        {
+          "model": "fixture.records.onboarding",
+          "slot": "input",
+          "cardinality": "one"
+        }
+      ],
+      "page": {
+        "id": "fixture.records.wizard",
+        "resource": "fixture.records",
+        "kind": "wizard",
+        "title": {
+          "key": "Set up a record"
+        },
+        "layout": "workspace",
+        "wizard": {
+          "input": "fixture.records.onboarding",
+          "steps": [
+            {
+              "id": "basics",
+              "title": {
+                "key": "Identity"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "id": "contact",
+                    "title": {
+                      "key": "Contact details"
+                    },
+                    "fields": [
+                      {
+                        "id": "name",
+                        "type": {
+                          "id": "react.field.text",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Name"
+                        },
+                        "input": {
+                          "model": "fixture.records.onboarding",
+                          "property": "name"
+                        },
+                        "required": true,
+                        "options": {
+                          "purpose": "plain",
+                          "maximum": 150,
+                          "multiline": false
+                        }
+                      },
+                      {
+                        "id": "email",
+                        "type": {
+                          "id": "react.field.text",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Email"
+                        },
+                        "input": {
+                          "model": "fixture.records.onboarding",
+                          "property": "email"
+                        },
+                        "required": true,
+                        "options": {
+                          "purpose": "email",
+                          "maximum": 150,
+                          "multiline": false
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  }
+                ]
+              },
+              "review": false
+            },
+            {
+              "id": "options",
+              "title": {
+                "key": "Preferences"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "id": "availability",
+                    "title": {
+                      "key": "Availability"
+                    },
+                    "fields": [
+                      {
+                        "id": "active",
+                        "type": {
+                          "id": "react.field.boolean",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Enable record"
+                        },
+                        "input": {
+                          "model": "fixture.records.onboarding",
+                          "property": "active"
+                        },
+                        "required": false,
+                        "options": {
+                          "presentation": "switch"
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  }
+                ]
+              },
+              "review": false
+            },
+            {
+              "id": "review",
+              "title": {
+                "key": "Review"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "id": "summary",
+                    "title": {
+                      "key": "Review your information"
+                    },
+                    "fields": null,
+                    "widgets": null
+                  }
+                ]
+              },
+              "review": true
+            }
+          ]
+        }
+      }
+    },
+    "response": {
+      "schemaRef": {
+        "id": "4aa21b3db8a2e822937b6a8e90b46a57b8e67d7d2e49e285b13b50c8b34c62f0",
+        "version": 2
+      },
+      "data": {
+        "input": {
+          "name": "Lee Avery",
+          "email": "lee@example.test",
+          "active": true
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.wizard",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [
+          {
+            "id": "fixture.records.wizard.save",
+            "type": {
+              "id": "react.action.command",
+              "version": 1
+            },
+            "label": {
+              "key": "Finish setup"
+            },
+            "placement": "page_primary",
+            "enabled": true,
+            "target": {
+              "name": "fixture.records.wizard.save",
+              "parameters": []
+            },
+            "options": {
+              "destructive": false,
+              "confirmation": {
+                "key": ""
+              },
+              "intent": "primary"
+            }
+          }
+        ],
+        "records": [],
+        "bulk": [],
+        "fields": [
+          {
+            "field": "name",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "email",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "active",
+            "visible": true,
+            "writable": true,
+            "required": false
+          }
+        ],
+        "named": []
+      },
+      "fieldErrors": []
+    },
+    "legacySchema": {
+      "schemaId": "0b7515dc7c1be23dbe776bca573a76a9457d777a55b5a41accec01ba855bc034",
+      "schemaVersion": 1,
+      "contract": "7158036c07242d04e5dd8c9da827e8166dbe2792e6b35d25d3ec99709ccdc741",
+      "dependencies": [
+        {
+          "id": "react.action.command",
+          "version": 1
+        },
+        {
+          "id": "react.field.boolean",
+          "version": 1
+        },
+        {
+          "id": "react.field.text",
+          "version": 1
+        }
+      ],
+      "bindings": [
+        {
+          "model": "fixture.records.onboarding",
+          "slot": "input",
+          "cardinality": "one"
+        }
+      ],
+      "definition": {
+        "id": "fixture.records.wizard",
+        "resource": "fixture.records",
+        "kind": "wizard",
+        "title": {
+          "key": "Set up a record"
+        },
+        "layout": "workspace",
+        "wizard": {
+          "input": "fixture.records.onboarding",
+          "steps": [
+            {
+              "id": "basics",
+              "title": {
+                "key": "Identity"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "id": "contact",
+                    "title": {
+                      "key": "Contact details"
+                    },
+                    "fields": [
+                      {
+                        "id": "name",
+                        "type": {
+                          "id": "react.field.text",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Name"
+                        },
+                        "input": {
+                          "model": "fixture.records.onboarding",
+                          "property": "name"
+                        },
+                        "required": true,
+                        "options": {
+                          "purpose": "plain",
+                          "maximum": 150,
+                          "multiline": false
+                        }
+                      },
+                      {
+                        "id": "email",
+                        "type": {
+                          "id": "react.field.text",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Email"
+                        },
+                        "input": {
+                          "model": "fixture.records.onboarding",
+                          "property": "email"
+                        },
+                        "required": true,
+                        "options": {
+                          "purpose": "email",
+                          "maximum": 150,
+                          "multiline": false
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  }
+                ]
+              },
+              "review": false
+            },
+            {
+              "id": "options",
+              "title": {
+                "key": "Preferences"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "id": "availability",
+                    "title": {
+                      "key": "Availability"
+                    },
+                    "fields": [
+                      {
+                        "id": "active",
+                        "type": {
+                          "id": "react.field.boolean",
+                          "version": 1
+                        },
+                        "label": {
+                          "key": "Enable record"
+                        },
+                        "input": {
+                          "model": "fixture.records.onboarding",
+                          "property": "active"
+                        },
+                        "required": false,
+                        "options": {
+                          "presentation": "switch"
+                        }
+                      }
+                    ],
+                    "widgets": null
+                  }
+                ]
+              },
+              "review": false
+            },
+            {
+              "id": "review",
+              "title": {
+                "key": "Review"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "id": "summary",
+                    "title": {
+                      "key": "Review your information"
+                    },
+                    "fields": null,
+                    "widgets": null
+                  }
+                ]
+              },
+              "review": true
+            }
+          ]
+        }
+      }
+    },
+    "legacyResponse": {
+      "schemaRef": {
+        "id": "0b7515dc7c1be23dbe776bca573a76a9457d777a55b5a41accec01ba855bc034",
+        "version": 1
+      },
+      "data": {
+        "input": {
+          "name": "Lee Avery",
+          "email": "lee@example.test",
+          "active": true
+        }
+      },
+      "controls": {
+        "context": {
+          "scope": "fixture.operator.directory",
+          "instance": "fixture.records.wizard",
+          "generation": 1,
+          "request": 1
+        },
+        "revision": "fixture-1",
+        "page": [
+          {
+            "id": "fixture.records.wizard.save",
+            "type": {
+              "id": "react.action.command",
+              "version": 1
+            },
+            "label": {
+              "key": "Finish setup"
+            },
+            "placement": "page_primary",
+            "enabled": true,
+            "target": {
+              "name": "fixture.records.wizard.save",
+              "parameters": []
+            },
+            "options": {
+              "destructive": false,
+              "confirmation": {
+                "key": ""
+              },
+              "intent": "primary"
+            }
+          }
+        ],
+        "records": [],
+        "bulk": [],
+        "fields": [
+          {
+            "field": "name",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "email",
+            "visible": true,
+            "writable": true,
+            "required": true
+          },
+          {
+            "field": "active",
+            "visible": true,
+            "writable": true,
+            "required": false
+          }
+        ],
+        "named": []
+      },
+      "fieldErrors": []
+    }
+  }
+}

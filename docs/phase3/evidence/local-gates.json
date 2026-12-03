@@ -1,0 +1,25 @@
+{
+  "rendererSourceCommit": "7e86e82a0e1792a77e8ca43f9f9e47ae6e458c7c",
+  "unit": {
+    "tests": 869,
+    "passed": 869,
+    "failed": 0,
+    "skipped": 0,
+    "files": 109
+  },
+  "build": "pass",
+  "inventory": {
+    "result": "pass",
+    "originalExports": 107,
+    "fixtures": 74,
+    "sourceMappings": 211
+  },
+  "go": {
+    "tests": "pass",
+    "vet": "pass",
+    "generatedContractDrift": "pass",
+    "compiledPages": 13,
+    "rendererTypes": 40,
+    "coreVersion": "v0.3.0"
+  }
+}

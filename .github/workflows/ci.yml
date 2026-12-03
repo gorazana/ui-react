@@ -8,6 +8,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ui-react-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   kit:
     runs-on: ubuntu-24.04
@@ -20,7 +24,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
-          node-version: '24.22.3'
+          node-version: '22.23.5'
           cache: npm
       - run: npm ci --no-audit --no-fund
       - name: Build and verify canonical tokens and declarations
@@ -43,5 +47,118 @@ jobs:
             test-results/
             docs/phase2/evidence/
             docs/phase2/package-verification.json
+          if-no-files-found: error
+          retention-days: 14
+
+  renderers:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.23.5'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Install browser
+        run: npx playwright install --with-deps chromium
+      - name: Verify every described kind and workspace, strict CSP, axe and million-row budgets
+        run: npm run test:renderers
+      - name: Verify the complete initial list JavaScript closure
+        run: npm run verify:renderer-budget
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: ui-react-renderer-verification
+          path: test-results/renderers/
+          if-no-files-found: error
+          retention-days: 14
+
+  installation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GIT_TERMINAL_PROMPT: '0'
+      GOWORK: 'off'
+      GOTOOLCHAIN: local
+      GOMAXPROCS: '2'
+      GOFLAGS: '-p=2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          # GitHub's synthetic PR merge commit is not a published Go module.
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Record candidate identity
+        run: |
+          mkdir -p test-results/install
+          kit_commit="$(git rev-parse HEAD)"
+          printf 'KIT_COMMIT=%s\n' "$kit_commit" >> "$GITHUB_ENV"
+          printf '{"kitCommit":"%s","eventCommit":"%s","runId":"%s"}\n' "$kit_commit" "$GITHUB_SHA" "$GITHUB_RUN_ID" > test-results/install/candidate.json
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.23.5'
+          cache: npm
+      - name: Verify public dependency access with optional private-token fallback
+        env:
+          GORAZANA_CI_TOKEN: ${{ secrets.GORAZANA_CI_TOKEN }}
+          GORAZANA_READ_TOKEN: ${{ secrets.GORAZANA_READ_TOKEN }}
+        run: |
+          core_repository='https://github.com/gorazana/core.git'
+          kit_repository="$(
+            node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict'
+          import { execFileSync } from 'node:child_process'
+          const candidate = JSON.parse(execFileSync('git', ['show', 'HEAD:package.json'], { encoding: 'utf8' }))
+          const source = new URL(candidate.repository.url)
+          assert.ok(source.protocol === 'https:' && !source.username && !source.password && !source.search && !source.hash,
+            'The published package must declare a plain HTTPS Git repository URL')
+          process.stdout.write(source.href)
+          NODE
+          )"
+          if git -c credential.helper= ls-remote --exit-code "$core_repository" HEAD >/dev/null 2>&1 && git -c credential.helper= ls-remote --exit-code "$kit_repository" HEAD >/dev/null 2>&1; then
+            printf 'GH_TOKEN=\nGOPRIVATE=\n' >> "$GITHUB_ENV"
+            printf '{"gitAccess":"pass","mode":"anonymous","privateGitAccess":"not-required"}\n' > test-results/install/authentication.json
+            echo 'Public Core and UI kit repositories are readable without a token.'
+            exit 0
+          fi
+          for candidate_token in "$GORAZANA_CI_TOKEN" "$GORAZANA_READ_TOKEN"; do
+            test -n "$candidate_token" || continue
+            export GH_TOKEN="$candidate_token"
+            gh auth setup-git --hostname github.com || continue
+            if git ls-remote --exit-code "$core_repository" HEAD >/dev/null 2>&1 && git ls-remote --exit-code "$kit_repository" HEAD >/dev/null 2>&1; then
+              printf 'GH_TOKEN=%s\nGOPRIVATE=github.com/gorazana/*\n' "$GH_TOKEN" >> "$GITHUB_ENV"
+              printf '{"gitAccess":"pass","mode":"authenticated","privateGitAccess":"pass"}\n' > test-results/install/authentication.json
+              exit 0
+            fi
+          done
+          printf '{"gitAccess":"fail","reason":"Anonymous access and all configured Gorazana tokens failed to read Core and the declared kit repository over Git HTTPS."}\n' > test-results/install/authentication.json
+          echo 'Dependency access failed. Public repositories need no token; for private repositories configure GORAZANA_CI_TOKEN or GORAZANA_READ_TOKEN with read access to Core and the declared kit repository.' >&2
+          exit 1
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: '1.26.11'
+      - run: npm ci --no-audit --no-fund
+      - name: Verify typed Go catalogue and generated contract drift
+        run: |
+          go test -count=1 ./...
+          go vet ./...
+          go run ./cmd/generate-contract --check
+      - name: Verify the described module against this published kit revision
+        env:
+          GORAZANA_UI_REACT_CLIENT_MANIFEST: ${{ github.workspace }}/dist/renderers/generated/manifest.json
+        run: |
+          go -C fixtures/described-module get github.com/gorazana/ui-react@"$KIT_COMMIT"
+          go -C fixtures/described-module test -count=1 ./...
+          go -C fixtures/described-module list -m -json github.com/gorazana/ui-react > test-results/install/go-kit.json
+      - name: Verify published Git installation and prepared package composition
+        run: node scripts/verify-git-install.mjs HEAD --remote > test-results/install/git-install.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: ui-react-installation-verification
+          path: test-results/install/
           if-no-files-found: error
           retention-days: 14

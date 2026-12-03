@@ -1,0 +1,50 @@
+.ui-described-page { display: grid; gap: var(--ui-space-5); min-width: 0; }
+.ui-renderer-list, .ui-renderer-form, .ui-renderer-detail, .ui-renderer-settings, .ui-renderer-wizard,
+.ui-renderer-workspace { display: grid; gap: var(--ui-space-4); min-width: 0; }
+.ui-renderer-actions { display: flex; align-items: center; flex-wrap: wrap; gap: var(--ui-space-2); }
+.ui-renderer-action { display: inline-flex; flex-direction: column; gap: .25rem; }
+.ui-renderer-accessory, .ui-renderer-dashboard { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--ui-space-4); }
+.ui-renderer-table-panel { min-width: 0; }
+.ui-renderer-filters { display: flex; flex-wrap: wrap; gap: var(--ui-space-3); padding: var(--ui-space-4); align-items: end; }
+.ui-renderer-filter { display: flex; gap: var(--ui-space-2); flex: 1 1 12rem; align-items: end; }
+.ui-renderer-filter > * { flex: 1; min-width: 0; }
+.ui-renderer-check { display: flex; align-items: center; gap: .5rem; padding-block: .375rem; cursor: pointer; }
+.ui-renderer-picker, .ui-renderer-views { position: relative; }
+.ui-renderer-picker > .ui-menu-panel, .ui-renderer-views > .ui-menu-panel { position: absolute; z-index: var(--ui-z-menu); inset-inline-end: 0; min-width: min(19rem, 85vw); }
+.ui-renderer-views .ui-menu-panel { display: grid; gap: 1rem; }
+.ui-renderer-views form { display: grid; gap: .75rem; }
+.ui-renderer-cell-text { overflow-wrap: anywhere; }
+.ui-renderer-chart { width: 100%; height: auto; color: var(--ui-chart-mark); fill: currentColor; }
+.ui-renderer-chart-labels { display: flex; flex-wrap: wrap; gap: var(--ui-space-2) var(--ui-space-4); margin: 0;
+  padding: var(--ui-space-2) var(--ui-space-4); list-style: decimal inside; color: var(--ui-ink); font-size: var(--ui-text-body); }
+.ui-renderer-chart-labels li { min-width: 0; overflow-wrap: anywhere; }
+.ui-renderer-chart-line { fill: none; stroke: currentColor; stroke-width: 3; }
+.ui-renderer-chart-axis { stroke: currentColor; stroke-width: 1; opacity: .5; }
+.ui-renderer-chart-data { padding: .75rem 1rem; }
+.ui-renderer-chart-data summary { cursor: pointer; padding-block: .5rem; }
+.ui-renderer-status { display: flex; align-items: center; gap: .5rem; }
+.ui-renderer-timeline li { display: grid; gap: .375rem; padding: 1rem; }
+.ui-renderer-timeline time { font-size: .875em; }
+.ui-renderer-error { padding: 1rem; border: 1px solid currentColor; border-radius: .5rem; }
+.ui-renderer-related { display: grid; gap: 1rem; min-width: 0; }
+.ui-renderer-progress { min-height: 1.5em; }
+.ui-renderer-workspace-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(14rem, 1fr); gap: 1rem; }
+.ui-renderer-workspace-preview { min-height: 18rem; padding: 1rem; }
+.ui-renderer-workspace-toolbar { display: flex; align-items: end; flex-wrap: wrap; gap: var(--ui-space-4); }
+.ui-renderer-workspace-toolbar > * { flex: 1; min-width: min(14rem, 100%); }
+.ui-renderer-workspace-toolbar fieldset { display: flex; flex-wrap: wrap; gap: var(--ui-space-3); }
+.ui-renderer-document-preview, .ui-renderer-brand-preview { display: grid; gap: var(--ui-space-4); padding: var(--ui-space-5); }
+.ui-renderer-brand-roles { display: flex; flex-wrap: wrap; gap: var(--ui-space-3); }
+.ui-renderer-brand-roles span { padding: var(--ui-space-3); border: var(--ui-border-width) solid var(--ui-line); border-radius: var(--ui-radius-control); }
+.ui-renderer-brand-roles [data-role="brand"] { background: var(--ui-brand); color: var(--ui-on-brand); }
+.ui-renderer-brand-roles [data-role="surface"] { background: var(--ui-surface); color: var(--ui-ink); }
+.ui-renderer-brand-roles [data-role="ink"] { background: var(--ui-ink); color: var(--ui-surface); }
+.ui-renderer-board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.ui-renderer-board-column { display: grid; align-content: start; gap: .75rem; }
+.ui-renderer-workspace-item { display: block; width: 100%; text-align: start; padding: .75rem; border: 1px solid var(--ui-line); border-radius: var(--ui-radius-control); background: var(--ui-surface); color: inherit; cursor: pointer; }
+.ui-renderer-workspace-item:hover { background: var(--ui-canvas); }
+.ui-renderer-workspace-item[aria-pressed="true"] { outline: 2px solid currentColor; outline-offset: 2px; }
+@media (max-width: 640px) {
+  .ui-renderer-workspace-grid, .ui-renderer-board { grid-template-columns: minmax(0, 1fr); }
+  .ui-renderer-picker > .ui-menu-panel, .ui-renderer-views > .ui-menu-panel { inset-inline-end: auto; inset-inline-start: 0; }
+}
