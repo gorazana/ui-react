@@ -1,6 +1,6 @@
 # A4: Core v0.7.1 application check
 
-Date: 2026-12-03. Status: **PENDING hosted execution**.
+Date: 2026-12-03. Status: **FAIL first run; corrected rerun pending**.
 
 This branch prepares the committed full npm and pnpm application acceptance
 against the actual latest stable Core release, **v0.7.1**. Its purpose is to
@@ -52,3 +52,24 @@ pair only. Final acceptance of kit candidate
 embedded install manifest, and publication as the next unused Core patch
 (currently **v0.7.2**). Then repeat the complete npm and pnpm acceptance against
 that released pair before merging UI PR 2 or releasing UI v0.1.0.
+
+## Observed phone harness failure and correction
+
+[Run 47072725656](https://github.com/gorazana/ui-react/actions/runs/47072725656),
+source `9bdd2fa78a635f294636cd1be70d895de8e2b707`, fails both package-manager
+jobs at the phone-light Page 2 interaction. Both desktop themes complete all
+four captures and four interactive data queries, including authorized API 200.
+Phone light also passes its initial capture. Across all nine completed captures
+per manager the title is `Described fixture records · Starter`, with one title
+element and zero axe violations. Axe retains contrast-incomplete findings; this
+is not complete contrast certification. Normal removal and phone dark are not
+reached.
+
+The failure is in the acceptance action: it always locates a numbered
+`Page 2` button, but `src/styles/data.css` intentionally hides numbered pager
+buttons on phones. The screenshots show the usable `Next` control and the
+unchanged first-page rows. The follow-up selects that accessible button inside
+the named `Record pagination` landmark at both widths. It retains the exact
+Page 2 URL, response status, schema, query, pagination and Sasha-row assertions.
+No forced click, test skip, timeout increase, runtime or Core change is involved.
+Fresh npm and pnpm execution must still complete the entire lifecycle.

@@ -296,8 +296,10 @@ async function installed(page, context, report, theme, viewport) {
   report.csp = documentResponse.headers()['content-security-policy']
   await visibleRows(page, ['flora', 'idris'])
   await capture(page, report, 'initial', theme, viewport)
+  // Numbered page buttons are hidden on phones; Next is visible at both sizes.
   await query(page, report, '', 2, ['sasha'], 3,
-    () => page.getByRole('button', { name: 'Page 2', exact: true }).click())
+    () => page.getByRole('navigation', { name: 'Record pagination', exact: true })
+      .getByRole('button', { name: 'Next', exact: true }).click())
   await capture(page, report, 'page-2', theme, viewport)
   const search = page.getByLabel('Search records', { exact: true })
   await query(page, report, 'Operations', 1, ['flora', 'sasha'], 2, async () => {
