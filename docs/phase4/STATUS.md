@@ -1,14 +1,107 @@
 # Phase 4 installation status
 
-## Current A3 integration checkpoint
+## A4 release evidence — 2026-12-03
 
-**The Core corrections and Windows release-gate fix are merged; a fresh full
-manual release gate and application acceptance remain pending.** The earlier
-manual run remains a recorded failure. The owner authorized A3 to finish the Core work
+**Released Core v0.7.2 contains the title correction and coordinated kit pin.**
+The final acceptance manifest selects its exact public commit
+`c3fd50a3f501c1532a0b109e79135748fc35e06b` and actual kit/fixture revision
+`b216d7202cede706406aff8d38e17519a9f546e6`. Use [UI PR 2](https://github.com/gorazana/ui-react/pull/2)
+to track the final candidate and merged-main gates, and
+[issue 1](https://github.com/gorazana/ui-react/issues/1) for the immutable
+v0.1.0 handoff. Earlier failures remain distinct historical evidence.
+
+| Gate | Observed result | Exact source and evidence |
+| --- | --- | --- |
+| Core v0.7.0 application acceptance, npm and pnpm | FAIL: `document-title` | UI source [14602a5ed914636adf3b4a5e2e417ec3b3b01834](https://github.com/gorazana/ui-react/commit/14602a5ed914636adf3b4a5e2e417ec3b3b01834); [run 47064090715](https://github.com/gorazana/ui-react/actions/runs/47064090715) |
+| Standard kit, renderers and installation jobs | PASS: all three jobs | UI source [b216d7202cede706406aff8d38e17519a9f546e6](https://github.com/gorazana/ui-react/commit/b216d7202cede706406aff8d38e17519a9f546e6); [run 47070575044](https://github.com/gorazana/ui-react/actions/runs/47070575044) |
+| Updated Core installer pin, [PR 58](https://github.com/gorazana/core/pull/58) | PASS: 13 applicable jobs and normal merge | Source [e3c8a88a57addcd9afa3673ada2b56250813ecbd](https://github.com/gorazana/core/commit/e3c8a88a57addcd9afa3673ada2b56250813ecbd), merge `c3fd50a3f501c1532a0b109e79135748fc35e06b`; [Core run 47071787789](https://github.com/gorazana/core/actions/runs/47071787789), [CLI run 47071787833](https://github.com/gorazana/core/actions/runs/47071787833) |
+| First Core v0.7.1 application check with older kit `721d35` | FAIL: phone action targeted hidden numbered pagination | UI source [9bdd2fa78a635f294636cd1be70d895de8e2b707](https://github.com/gorazana/ui-react/commit/9bdd2fa78a635f294636cd1be70d895de8e2b707); [run 47072725656](https://github.com/gorazana/ui-react/actions/runs/47072725656) |
+| Corrected Core v0.7.1 application check with older kit `721d35` | PASS: complete npm and pnpm lifecycle | UI source [37a5d5e342052a3ed4c362a85b0df598bb270528](https://github.com/gorazana/ui-react/commit/37a5d5e342052a3ed4c362a85b0df598bb270528); [application 47074632183](https://github.com/gorazana/ui-react/actions/runs/47074632183), [standard 47074632209](https://github.com/gorazana/ui-react/actions/runs/47074632209) |
+| Exact-main Core patch gate and immutable v0.7.2 | PASS: all 17 verification jobs, tag and public Go origin | `c3fd50a3f501c1532a0b109e79135748fc35e06b`; [manual run 47075162769](https://github.com/gorazana/core/actions/runs/47075162769), `release_minor=false` |
+| Final v0.7.2/current-kit application and standard gates | Required gate; consult [PR 2](https://github.com/gorazana/ui-react/pull/2) for exact candidate/main results | Both package managers must complete the lifecycle with actual kit b216; all three standard jobs are also required |
+| UI main merge and v0.1.0 publication | Procedure in [A4 continuation](A4-CONTINUATION.md#final-ui-publication-procedure); exact handoff in [issue 1](https://github.com/gorazana/ui-react/issues/1) | Normal merge, five successful resulting-main jobs, then absent immutable v0.1.0 at that verified commit |
+
+Both v0.7.0 application jobs pass ordinary installation, the three
+pre-removal bytewise idempotency checks, normal sign-in, and the initial
+document/schema checks. Later data queries, paging/search, the remaining
+theme/viewport cases, ordinary removal and the restarted-server checks were
+not reached. The passing standard suite separately records **869 unit tests
+across 109 files, 360 kit browser cases and 72 renderer browser cases**. Its
+distribution JavaScript closure is **172,355 gzip bytes** with
+`networkVerified: false`; that result is distribution-size evidence only.
+
+The preceding PR 58 [CLI run 47066599528](https://github.com/gorazana/core/actions/runs/47066599528)
+**FAILS** on source [2e87e4f0be8733717904de16c4753215ffac40d7](https://github.com/gorazana/core/commit/2e87e4f0be8733717904de16c4753215ffac40d7)
+at the final npm identity assertion. The real `14602a5` kit installation and
+package add/remove passed, but the workflow still selected fixture `721d35b`
+and expected that old npm SHA. The follow-up changes exactly those two SHA
+literals in `.github/workflows/cli.yml`; all other bytes and assertions are
+unchanged. The final replacement runs above pass all applicable jobs.
+
+The following [CLI run 47068386511](https://github.com/gorazana/core/actions/runs/47068386511)
+failed real fixture preflight on the misplaced schema-1 Starter caret range.
+UI b216 restores the existing `Starter: ">=0.3.0"`, declares the supported
+minor separately as `Core: "^0.7.0"`, and tests actual catalogue preflight.
+The regression failed before correction; both fixture tests pass under race
+against released v0.7.0. Released Core v0.7.2 selects this exact kit.
+
+The document-title correction in [Core PR 47](https://github.com/gorazana/core/pull/47)
+is now released in **v0.7.1**, at
+`09d9f1d0ae306d198fc4bc6da537304e6d071a8d`. Its public Go origin and
+[all 17 manual checks](https://github.com/gorazana/core/actions/runs/46975211678)
+are verified. After the phone harness correction, both complete application
+lanes pass. Each manager completes 16 installed captures and exact query
+responses, four authorized API checks, four idempotency checks
+(548/548/882/872 files), normal removal, rebuild and fresh-server removal
+checks in all four theme/viewport scenarios. Page, data and schema each
+return 404 after removal: 12 checks per manager. Every installed capture has
+the exact server title and one title element, with no page, console, HTTP or
+CSP problems. All 16 full axe scans per manager have zero violations; 16
+incomplete contrast records covering 18 nodes remain unverified manually.
+This release still selects kit `721d35`, so its complete application pass
+cannot replace final acceptance of `b216d720`.
+The [permanent v0.7.1 record](https://github.com/gorazana/records/blob/5e99a89fafc1673125010592132e3a8ba30ecca7/ui-react/phase4/core-v0.7.1-2026-12-03/README.md)
+preserves the original failure and corrected pass separately, including four
+verified archive digests and all 269 member hashes.
+
+PR 58 merged with all applicable jobs passing. Its exact-main manual gate
+then passed all 17 verification jobs, including Windows. Linux Go/race has
+3,909 passing results, eight reported skips and zero failures; Windows has
+3,869 passing results, ten reported skips and zero failures. Both have 71
+passing packages and full vet; all four npm/pnpm CLI lanes and both Native
+jobs pass. The minor helper is separately skipped for `release_minor=false`.
+
+**Core v0.7.2** was created at that verified, unchanged main commit after a
+fresh absence check. Go 1.26.11 resolves public `refs/tags/v0.7.2` to
+`c3fd50a3f501c1532a0b109e79135748fc35e06b`, with module checksum
+`h1:wA/ac5S0T8kvnnrJZX+tYM3aGT2m+8LIdhxpxhnKL54=`. Final application
+acceptance must use this stable pair without module replacements. Its source,
+counts, run links and subsequent main/tag status belong to the live PR/issue
+record above; neither old-kit diagnostics nor standard checks alone substitute.
+Keep the recorded v0.6.2 and v0.7.0 failures as separate historical records.
+The [v0.7.0 evidence](https://github.com/gorazana/records/blob/1c38230dcb4258b04680e92792d4bf99e6b5a84b/ui-react/phase4/core-v0.7.0-2026-12-03/README.md)
+preserves both original artifact hashes and the exact boundary of completed checks.
+
+[A4's continuation](A4-CONTINUATION.md) is the current procedure. The step-5
+UI companion follows the initial UI release and the final APIs in
+[Core cohort PR 54](https://github.com/gorazana/core/pull/54). P-C3 Data waits
+for released ports steps 14+15 and 17; P-E2/P-X4 UI and shell work follows
+later with B4/C3. No force-push, v1.x tag or unrelated Phase 5 conversion is
+authorized.
+
+## Historical A3 integration checkpoint — 2026-12-02, before v0.6.3
+
+The following records the earlier checkpoint and its failed manual gate.
+Its release prerequisites and next-step instructions are superseded by the
+current A4 checkpoint above.
+
+**At this checkpoint, the Core corrections and Windows release-gate fix had
+merged; the replacement manual release gate and application acceptance were
+pending.** The earlier manual run remains a recorded failure. The owner authorized A3 to finish the Core work
 without waiting for C1/C2. The four application corrections were committed
 and pushed, reviewed, and merged only after their applicable checks passed.
 
-| Owner item | Result | Exact identity |
+| Historical owner item | Result at that checkpoint | Exact identity |
 | --- | --- | --- |
 | Merge Core PR 13, catalogue owner | PASS | `b883f6858b81e06fa775e0030f4c6ea2dd4f5796` |
 | Merge Core PR 14, shell-less layout | PASS | `fa6ea80df7831b40d6b9885eeb1b3b8f4d37c91e` |
@@ -56,26 +149,24 @@ passes all **3**. PR 31 then merged as
 `20a3851397d4cdec4ee36e319571e85c82eac700`. See
 [the release failure and merged correction](CORE-INTEGRATION-FIXES.md#manual-release-failure-and-merged-correction).
 
-Current main is that merge SHA; its
+Main at that checkpoint was the merge SHA; its
 [Core push 46841096064](https://github.com/gorazana/core/actions/runs/46841096064)
 and [CLI push 46841096022](https://github.com/gorazana/core/actions/runs/46841096022)
-are pending at this checkpoint. A replacement manual run has not been
-dispatched. The owner-requested command is
-`gh workflow run ci.yml --repo gorazana/core --ref main -f release_minor=false`;
-the connected GitHub tool cannot dispatch it, and no browser sign-in is requested.
-Record the new run's exact main SHA and require all **17** verification jobs,
-including Windows, before creating the immutable `v0.6.3` tag. The minor-tag
-helper remains disabled for this patch.
+were pending at that checkpoint. A replacement manual run had not yet been
+dispatched. The then-required gate was all **17** verification jobs,
+including Windows, before creating immutable v0.6.3, with the minor-tag
+helper disabled for the patch. Core v0.6.3 was subsequently released; no
+new v0.6.3 dispatch is required.
 
 The published UI checkpoint `1ce7d5c1bb5d562a25aa8bae329d8f7862474279`
 passes kit, renderers and installation on both
 [push 46839874813](https://github.com/gorazana/ui-react/actions/runs/46839874813)
 and [PR run 46839882873](https://github.com/gorazana/ui-react/actions/runs/46839882873).
-These standard checks do not replace the actual generated-app proof. The
-acceptance manifest still selects v0.6.2; it will change only after v0.6.3 and
-its exact commit are published and verified. The accepted kit/fixture revision,
-Defender revision, all application assertions, and the original failure evidence
-remain unchanged. See [the continuation procedure](A3-ACCEPTANCE.md#owner-authorized-core-completion).
+Those standard checks did not replace the actual generated-app proof. The
+acceptance manifest at that checkpoint still selected v0.6.2 and awaited the
+verified v0.6.3 release. The accepted kit/fixture revision, Defender revision,
+application assertions and original failure evidence were unchanged. See
+[the historical A3 procedure](A3-ACCEPTANCE.md#owner-authorized-core-completion).
 
 Owner decisions were reread, including the **2026-12-02 No legacy** override.
 Architecture steps now introduce the final names and remove superseded forms
@@ -83,12 +174,11 @@ in the same step; there is no additive-only or keep-aliases-until-F rule.
 Each breaking step uses the next three-part `v0.MINOR.0` with matching companion
 PRs and upgrade rules. Phase F describes the end state. No v1.x tag or unrelated
 UI Phase 5 conversion is authorized. The completed B3 step-5 extension-point
-registry is still absent from inspected main; partial validation, container
-and kernel-error work does not satisfy it. P-C3 remains unstarted. Read the
-revised prompts before continuation, including the P-X4 companion changes at
-earlier breaking steps and its later UI work coordinated with P-E2.
+registry was absent from the inspected main; partial validation, container
+and kernel-error work did not satisfy it. P-C3 was unstarted. The current A4
+prerequisites above supersede this historical scheduling checkpoint.
 
-## Recorded v0.6.2 application acceptance, 2026-12-01
+## Historical v0.6.2 application acceptance — 2026-12-01
 
 **Phase 4 application acceptance fails against released Core v0.6.2.**
 UI PR 2 remains draft; its main merge and `v0.1.0` tag are gated on the complete

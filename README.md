@@ -46,8 +46,14 @@ at the top when tabbed to.
 
 This public Git repository is not published to the npm registry. Published Git
 installation needs no repository token; private forks can use optional Git
-credentials. See the [Core CLI handoff](docs/phase4/C1-HANDOFF.md) and
-[acceptance status](docs/phase4/STATUS.md) for the verified installation flow.
+credentials. See the [acceptance status](docs/phase4/STATUS.md) and
+[A4 continuation](docs/phase4/A4-CONTINUATION.md) for the current release gate;
+the [Core CLI handoff](docs/phase4/C1-HANDOFF.md) records the installation
+contract. The committed generated-application acceptance selects released
+Core v0.7.2 and its coordinated kit revision. Consult [PR 2](https://github.com/gorazana/ui-react/pull/2)
+for the final candidate and merged-main gates, and [issue 1](https://github.com/gorazana/ui-react/issues/1)
+for the immutable v0.1.0 publication handoff. Earlier failures remain
+preserved separately in the acceptance evidence.
 For an isolated package consumer, build and pack with `npm run build && npm pack`,
 then install the resulting archive in the host. React, React DOM and Inertia are
 peer dependencies. The package ships

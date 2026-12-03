@@ -1,11 +1,11 @@
 {
   "scope": "merged-release-acceptance",
   "core": {
-    "commit": "38a77dca6dfa9843ae9e47d1c7288969cfe7caf8",
-    "release": "v0.7.0"
+    "commit": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
+    "release": "v0.7.2"
   },
   "kit": {
-    "commit": "721d35bad219275f3689dadbcb191befec805d87",
+    "commit": "b216d7202cede706406aff8d38e17519a9f546e6",
     "build": "0.2.0"
   },
   "defender": {
