@@ -42,7 +42,7 @@ function configureModule(root: string, path: string, page = 'admin/Board') {
     plugin: plugin.id, version: plugin.version, type: plugin.typeRefs[0],
     contractDigest: digest, entry: plugin.entry,
   }
-  write(root, path + '/module.json', { ui: { react: [page] } })
+  write(root, path + '/module.json', { schema: 2, ui: { special: { react: [page] } } })
   write(root, path + '/ui/react/manifest.json', { schema: 1, kit: 'react', pages: { [page]: binding } })
   write(root, path + '/ui/react/' + page + '.tsx', workspaceShim(plugin.entry))
   return binding
@@ -57,6 +57,7 @@ describe('React install manifest', () => {
     expect(manifest.schemaVersions).toEqual([1, 2])
     expect(manifest.go.package).toBe('github.com/gorazana/ui-react/contract')
     expect(manifest.inertiaComponent).toBe('kit/DescribedPage')
+    expect(manifest.core).toBe('^0.8.0')
   })
 
   it('rejects unknown fields, unsupported majors, changed paths and mismatched contract identities', () => {
@@ -85,12 +86,42 @@ describe('React install manifest', () => {
 describe('React special workspace discovery', () => {
   it('ignores inactive modules and gives ordinary described modules no special files', () => {
     const root = createRoot()
-    write(root, 'modules/ordinary/module.json', { ui: { react: [] } })
+    write(root, 'modules/ordinary/module.json', { schema: 2, ui: { pages: true } })
     write(root, 'modules/inactive/ui/react/untrusted.jsx', 'arbitrary JSX')
     write(root, 'modules/examples/demo/ui/react/untrusted.jsx', 'arbitrary JSX')
     const manifest = fixtureManifest()
     expect(discoverReactSpecials({ root, activeModules: [{ path: 'modules/ordinary' }], manifest })).toEqual([])
     expect(() => discoverReactSpecials({ root, activeModules: [{ path: 'modules/examples/demo' }], manifest })).toThrow(/module path/)
+  })
+
+  it.each([
+    { schema: 2 },
+    { schema: 2, ui: {} },
+    { schema: 2, ui: { pages: false } },
+    { schema: 2, ui: { pages: true, special: {} } },
+    { schema: 2, ui: { special: { react: [] } } },
+    { schema: 2, ui: { special: { vue: ['Board'] } } },
+  ])('allows schema-2 modules with no selected-kit specials: %j', metadata => {
+    const root = createRoot()
+    const path = 'modules/ordinary'
+    write(root, path + '/module.json', metadata)
+    expect(discoverReactSpecials({ root, activeModules: [{ path }], manifest: fixtureManifest() })).toEqual([])
+  })
+
+  it.each([
+    [{ schema: 1, ui: { react: [] } }, /schema/],
+    [{ ui: { special: { react: [] } } }, /schema/],
+    [{ schema: 2, ui: { react: [] } }, /ui.react.*unknown/],
+    [{ schema: 2, ui: { pages: 'true' } }, /ui.pages.*boolean/],
+    [{ schema: 2, ui: { special: null } }, /ui.special.*object/],
+    [{ schema: 2, ui: { special: { React: [] } } }, /kit/],
+    [{ schema: 2, ui: { special: { react: 'Board' } } }, /special.react.*array/],
+    [{ schema: 2, UI: { special: { react: [] } } }, /spelled ui/],
+  ])('rejects replaced or malformed module UI metadata: %j', (metadata, message) => {
+    const root = createRoot()
+    const path = 'modules/ordinary'
+    write(root, path + '/module.json', metadata)
+    expect(() => discoverReactSpecials({ root, activeModules: [{ path }], manifest: fixtureManifest() })).toThrow(message)
   })
 
   it('sorts declared flat and grouped modules, emitting only finite trusted imports', () => {
@@ -136,7 +167,7 @@ describe('React special workspace discovery', () => {
     expect(discover).toThrow(/literal kit re-export/)
     rmSync(join(root, path, 'ui/react/Board.tsx'))
     expect(discover).toThrow(/Board.tsx/)
-    write(root, path + '/module.json', { ui: { react: ['../escape'] } })
+    write(root, path + '/module.json', { schema: 2, ui: { special: { react: ['../escape'] } } })
     expect(discover).toThrow(/logical page name/)
   })
 
@@ -163,7 +194,7 @@ describe('React special workspace discovery', () => {
     const discover = () => discoverReactSpecials({ root, activeModules: [{ path }], manifest: fixtureManifest() })
     write(root, path + '/ui/react/manifest.json', { schema: 1, kit: 'react', pages: { Board: binding, Form: binding } })
     expect(discover).toThrow(/Form.*unknown/)
-    write(root, path + '/module.json', { ui: { react: ['Board', 'board'] } })
+    write(root, path + '/module.json', { schema: 2, ui: { special: { react: ['Board', 'board'] } } })
     expect(discover).toThrow(/ignoring case/)
   })
 
