@@ -31,6 +31,8 @@ specified historical UI integration checkpoint was reread separately.
   and `ui.special.react`, removes the old `ui.react` reader, and preserves
   duplicate, case, path, symlink, file ownership and exact binding checks.
 - The installer emits `configureUI(app)` using `uihttp.Configure(app, ...)`.
+  The application harness also supplies its own `app` to the published
+  `featuretest.ModuleInstalled(app, key)` API from Core #81.
   Installer/binding schema 1, UI wire schemas, renderer type identities,
   package/build identity 0.2.0 and generated contract bytes stay intact.
 
