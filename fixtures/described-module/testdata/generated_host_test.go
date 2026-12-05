@@ -7,6 +7,8 @@ import (
 	"reflect"
 	"testing"
 
+	"a4describedhost/bootstrap"
+
 	"github.com/gorazana/core/contracts/security"
 	"github.com/gorazana/core/i18n"
 	"github.com/gorazana/core/module"
@@ -15,7 +17,6 @@ import (
 	"github.com/gorazana/core/uihttp"
 	kit "github.com/gorazana/ui-react/contract"
 	described "github.com/gorazana/ui-react/fixtures/described-module"
-	"a4describedhost/bootstrap"
 )
 
 // Run inside the untouched generated application's complete builder:
@@ -41,6 +42,11 @@ func TestGeneratedInstalledModuleBootCompilesDescribedList(t *testing.T) {
 	}
 	if app.MakeGate() == nil {
 		t.Fatal("real Gate was not initialized for the fixture's Boot registration")
+	}
+	ability := app.MakeGate().WithContext(t.Context()).Inspect(described.ViewPermission, nil)
+	if ability == nil || ability.Allowed() ||
+		ability.Message() == "ability doesn't exist: "+described.ViewPermission {
+		t.Fatalf("the real Gate failed to register the fixture ability: %v", ability)
 	}
 	registered := security.Declarations.ByOwner(registry, described.Key)
 	wantPermissions := []security.Permission{{
