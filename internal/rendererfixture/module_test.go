@@ -101,8 +101,29 @@ func TestRegisteredFixtureRequiresProviderSelection(t *testing.T) {
 	descriptor := module.New(moduleManifest, fixtureProvider{input: Application(ui.Manifest{})})
 	registry := module.NewRegistry(providers.Module(providers.Inputs{}), descriptor)
 	module.Bind(app, registry)
-	// The generated bootstrap always selects providers before Finalize.
+	// Missing selection is not an error until the boot boundary is checked.
 	if err := registry.Finalize(); !errs.Is(err, "core.module.invalid_provider") {
 		t.Fatalf("unselected providers did not fail finalization: %v", err)
+	}
+	if err := registry.Err(); !errs.Is(err, "core.module.invalid_provider") {
+		t.Fatalf("registry lost the missing-selection error: %v", err)
+	}
+}
+
+func TestRegisteredFixtureCompilerDoesNotFinalizeRoutes(t *testing.T) {
+	t.Parallel()
+	app := fakes.App(t)
+	descriptor := module.New(moduleManifest, fixtureProvider{input: Application(ui.Manifest{})})
+	registry := module.NewRegistry(providers.Module(providers.Inputs{}), descriptor)
+	module.Bind(app, registry)
+	for _, provider := range registry.Providers(app.MakeConfig()) {
+		provider.Register(app)
+	}
+	if err := registry.Err(); err != nil {
+		t.Fatalf("compiler provider registration failed before finalization: %v", err)
+	}
+	// Unlike the compiler, full application boot must supply real routes.
+	if err := registry.Finalize(); !errs.Is(err, "core.routes.unavailable") {
+		t.Fatalf("compiler fixture unexpectedly finalized without routes: %v", err)
 	}
 }

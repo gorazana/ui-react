@@ -5,10 +5,7 @@ import (
 
 	"github.com/goravel/framework/contracts/config"
 	"github.com/goravel/framework/contracts/foundation"
-	frameworkdatabase "github.com/goravel/framework/database"
-	frameworkroute "github.com/goravel/framework/route"
 	"github.com/gorazana/core/contracts/security"
-	"github.com/gorazana/core/http/pipeline"
 	"github.com/gorazana/core/module"
 	"github.com/gorazana/core/providers"
 	"github.com/gorazana/core/ui"
@@ -45,29 +42,15 @@ func registeredApplication(app foundation.Application, cfg config.Config, input 
 	// As in generated bootstrap, selection and configuration precede Register.
 	// Only selected providers participate; the compiler does not run Boot.
 	selected := modules.Providers(cfg)
-	if err := modules.Err(); err != nil {
-		return ui.Application{}, err
-	}
-	// Generated bootstrap registers framework providers before selected modules.
-	// Real database/route registrations supply Core's declared dependencies;
-	// no database, router, HTTP server, or module provider is booted here.
-	(&frameworkdatabase.ServiceProvider{}).Register(app)
-	(&frameworkroute.ServiceProvider{}).Register(app)
 	for _, provider := range selected {
 		provider.Register(app)
 	}
-	// Generated bootstrap.routing runs contributed route callbacks before
-	// finalization. Register routes without starting any provider Boot method.
-	for _, register := range pipeline.Routes.All(modules) {
-		register(app.MakeRoute())
-	}
-	registered, err := module.Of(app)
-	if err != nil {
+	// R35.2: compilation reads only this owner's contributions before Finalize.
+	// Route capture and provider Boot belong to a full generated application.
+	if err := modules.Err(); err != nil {
 		return ui.Application{}, err
 	}
-	if err := registered.Finalize(); err != nil {
-		return ui.Application{}, err
-	}
+	registered := modules
 
 	input.Modules = ui.Pages.ByOwner(registered, "fixture")
 	input.Permissions = nil
