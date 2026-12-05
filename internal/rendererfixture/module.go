@@ -8,6 +8,7 @@ import (
 	frameworkdatabase "github.com/goravel/framework/database"
 	frameworkroute "github.com/goravel/framework/route"
 	"github.com/gorazana/core/contracts/security"
+	"github.com/gorazana/core/http/pipeline"
 	"github.com/gorazana/core/module"
 	"github.com/gorazana/core/providers"
 	"github.com/gorazana/core/ui"
@@ -54,6 +55,11 @@ func registeredApplication(app foundation.Application, cfg config.Config, input 
 	(&frameworkroute.ServiceProvider{}).Register(app)
 	for _, provider := range selected {
 		provider.Register(app)
+	}
+	// Generated bootstrap.routing runs contributed route callbacks before
+	// finalization. Register routes without starting any provider Boot method.
+	for _, register := range pipeline.Routes.All(modules) {
+		register(app.MakeRoute())
 	}
 	registered, err := module.Of(app)
 	if err != nil {
