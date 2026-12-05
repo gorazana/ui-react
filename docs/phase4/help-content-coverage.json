@@ -1,0 +1,1544 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "repository": "gorazana/core",
+    "commit": "784c7511e1cb3638c576a001c7e727b19a134fb8"
+  },
+  "counts": {
+    "entries": 68,
+    "renderingExports": 99,
+    "aliases": 1,
+    "namedExports": 100
+  },
+  "matrix": [
+    {
+      "theme": "light",
+      "viewport": "desktop",
+      "width": 1366,
+      "height": 900
+    },
+    {
+      "theme": "light",
+      "viewport": "phone",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "theme": "dark",
+      "viewport": "desktop",
+      "width": 1366,
+      "height": 900
+    },
+    {
+      "theme": "dark",
+      "viewport": "phone",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "interactionExecution": "Each interaction starts in a fresh fixture document; activate setup selectors in order, then selector.",
+  "aliases": [
+    {
+      "name": "PageHeader",
+      "implementation": "DataHead",
+      "entry": "page-header"
+    }
+  ],
+  "entries": [
+    {
+      "id": "glyph",
+      "label": "Glyph",
+      "source": [
+        "resources/js/components/Glyph/Glyph.tsx"
+      ],
+      "exports": [
+        "Glyph"
+      ],
+      "states": [
+        "named role glyphs",
+        "decorative semantics",
+        "icon-only action"
+      ],
+      "fixture": "GlyphFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "button",
+      "label": "Button",
+      "source": [
+        "resources/js/components/Button/Button.tsx"
+      ],
+      "exports": [
+        "Button"
+      ],
+      "states": [
+        "all eleven variants",
+        "solid/outline/ghost",
+        "disabled",
+        "busy",
+        "icon-only"
+      ],
+      "interactions": [
+        {
+          "id": "button-save",
+          "label": "Complete an action",
+          "selector": "[data-gallery-action=\"button-save\"]"
+        },
+        {
+          "id": "button-busy",
+          "label": "Toggle pending state",
+          "selector": "[data-gallery-action=\"button-busy\"]"
+        },
+        {
+          "id": "button-reveal",
+          "label": "Reveal the example secret inside its field",
+          "selector": "[data-gallery-action=\"button-reveal\"]"
+        }
+      ],
+      "fixture": "ButtonFixture",
+      "fullPage": false
+    },
+    {
+      "id": "app-link",
+      "label": "AppLink",
+      "source": [
+        "resources/js/components/AppLink/AppLink.tsx"
+      ],
+      "exports": [
+        "AppLink"
+      ],
+      "states": [
+        "Inertia page",
+        "fragment",
+        "download",
+        "reload",
+        "external target"
+      ],
+      "fixture": "AppLinkFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "avatar",
+      "label": "Avatar",
+      "source": [
+        "resources/js/components/Avatar/Avatar.tsx"
+      ],
+      "exports": [
+        "Avatar"
+      ],
+      "states": [
+        "image",
+        "failed image",
+        "initials",
+        "three sizes",
+        "round/square"
+      ],
+      "interactions": [
+        {
+          "id": "avatar-fallback",
+          "label": "Show the image fallback",
+          "selector": "[data-gallery-action=\"avatar-fallback\"]"
+        }
+      ],
+      "fixture": "AvatarFixture",
+      "fullPage": false
+    },
+    {
+      "id": "badge",
+      "label": "Badge",
+      "source": [
+        "resources/js/components/Badge/Badge.tsx"
+      ],
+      "exports": [
+        "Badge"
+      ],
+      "states": [
+        "neutral",
+        "info",
+        "success",
+        "warning",
+        "danger"
+      ],
+      "fixture": "BadgeFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "status",
+      "label": "Status",
+      "source": [
+        "resources/js/components/Status/Status.tsx"
+      ],
+      "exports": [
+        "Status"
+      ],
+      "states": [
+        "inferred tone",
+        "explicit label and tone"
+      ],
+      "fixture": "StatusFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "callout",
+      "label": "Callout and feedback",
+      "source": [
+        "resources/js/components/Callout/Callout.tsx"
+      ],
+      "exports": [
+        "Callout",
+        "FormFeedback",
+        "InlineFeedback",
+        "AuthFeedback"
+      ],
+      "states": [
+        "six tones",
+        "four variants",
+        "two actions",
+        "dismiss",
+        "field/auth feedback"
+      ],
+      "fixture": "CalloutFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "empty-state",
+      "label": "EmptyState",
+      "source": [
+        "resources/js/components/EmptyState/EmptyState.tsx"
+      ],
+      "exports": [
+        "EmptyState"
+      ],
+      "states": [
+        "full",
+        "compact",
+        "recovery success"
+      ],
+      "interactions": [
+        {
+          "id": "empty-create",
+          "label": "Recover from empty state",
+          "selector": "[data-gallery-action=\"empty-create\"]"
+        }
+      ],
+      "fixture": "EmptyStateFixture",
+      "fullPage": false
+    },
+    {
+      "id": "skeleton",
+      "label": "Skeleton",
+      "source": [
+        "resources/js/components/Skeleton/Skeleton.tsx"
+      ],
+      "exports": [
+        "Skeleton"
+      ],
+      "states": [
+        "announced loading",
+        "decorative loading",
+        "loaded"
+      ],
+      "interactions": [
+        {
+          "id": "skeleton-toggle",
+          "label": "Finish loading",
+          "selector": "[data-gallery-action=\"skeleton-toggle\"]"
+        }
+      ],
+      "fixture": "SkeletonFixture",
+      "fullPage": false
+    },
+    {
+      "id": "progress",
+      "label": "Progress",
+      "source": [
+        "resources/js/components/Progress/Progress.tsx"
+      ],
+      "exports": [
+        "Progress"
+      ],
+      "states": [
+        "partial",
+        "zero",
+        "complete"
+      ],
+      "interactions": [
+        {
+          "id": "progress-advance",
+          "label": "Advance progress",
+          "selector": "[data-gallery-action=\"progress-advance\"]"
+        }
+      ],
+      "fixture": "ProgressFixture",
+      "fullPage": false
+    },
+    {
+      "id": "field",
+      "label": "Field and PasswordField",
+      "source": [
+        "resources/js/components/Field/Field.tsx",
+        "resources/js/components/Field/PasswordField.tsx"
+      ],
+      "exports": [
+        "Field",
+        "PasswordField"
+      ],
+      "states": [
+        "editable",
+        "invalid",
+        "optional",
+        "disabled",
+        "compact",
+        "password concealed/revealed"
+      ],
+      "interactions": [
+        {
+          "id": "fields-validate",
+          "label": "Validate current values",
+          "selector": "[data-gallery-action=\"fields-validate\"]"
+        }
+      ],
+      "fixture": "FieldFixture",
+      "fullPage": false
+    },
+    {
+      "id": "select",
+      "label": "Select",
+      "source": [
+        "resources/js/components/Select/Select.tsx"
+      ],
+      "exports": [
+        "Select"
+      ],
+      "states": [
+        "grouped native options",
+        "compact",
+        "disabled",
+        "empty error"
+      ],
+      "fixture": "SelectFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "textarea",
+      "label": "Textarea",
+      "source": [
+        "resources/js/components/Textarea/Textarea.tsx"
+      ],
+      "exports": [
+        "Textarea"
+      ],
+      "states": [
+        "multiline controlled",
+        "native default value",
+        "compact",
+        "disabled",
+        "empty error"
+      ],
+      "fixture": "TextareaFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "checkbox",
+      "label": "Checkbox",
+      "source": [
+        "resources/js/components/Checkbox/Checkbox.tsx"
+      ],
+      "exports": [
+        "Checkbox"
+      ],
+      "states": [
+        "checked",
+        "unchecked",
+        "hint",
+        "disabled"
+      ],
+      "fixture": "CheckboxFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "choice-input",
+      "label": "ChoiceInput and SwitchRow",
+      "source": [
+        "resources/js/components/ChoiceInput/ChoiceInput.tsx"
+      ],
+      "exports": [
+        "ChoiceInput",
+        "SwitchRow"
+      ],
+      "states": [
+        "native radios",
+        "switch on/off",
+        "hint and error"
+      ],
+      "fixture": "ChoiceFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "date-time-field",
+      "label": "DateTimeField",
+      "source": [
+        "resources/js/components/DateTimeField/DateTimeField.tsx"
+      ],
+      "exports": [
+        "DateTimeField"
+      ],
+      "states": [
+        "date",
+        "datetime-local",
+        "time",
+        "invalid"
+      ],
+      "fixture": "DateTimeFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "file-input",
+      "label": "FileInput",
+      "source": [
+        "resources/js/components/FileInput/FileInput.tsx"
+      ],
+      "exports": [
+        "FileInput"
+      ],
+      "states": [
+        "full",
+        "button",
+        "multiple",
+        "drag/drop",
+        "disabled",
+        "invalid"
+      ],
+      "fixture": "FileInputFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "search-field",
+      "label": "SearchField",
+      "source": [
+        "resources/js/components/SearchField/SearchField.tsx"
+      ],
+      "exports": [
+        "SearchField"
+      ],
+      "states": [
+        "field/toolbar/bare",
+        "clear",
+        "busy",
+        "debounced and Enter commit",
+        "IME"
+      ],
+      "interactions": [
+        {
+          "id": "search-busy",
+          "label": "Show busy search",
+          "selector": "[data-gallery-action=\"search-busy\"]"
+        }
+      ],
+      "fixture": "SearchFieldFixture",
+      "fullPage": false
+    },
+    {
+      "id": "search-picker",
+      "label": "SearchPicker, RecordPicker and ManagedChoice",
+      "source": [
+        "resources/js/components/SearchPicker/SearchPicker.tsx"
+      ],
+      "exports": [
+        "SearchPicker",
+        "RecordPicker",
+        "ManagedChoice"
+      ],
+      "states": [
+        "single/multiple",
+        "chips",
+        "browse",
+        "remote paging",
+        "disabled option",
+        "empty",
+        "failure/recovery"
+      ],
+      "interactions": [
+        {
+          "id": "picker-failure",
+          "label": "Toggle lookup failure",
+          "selector": "[data-gallery-action=\"picker-failure\"]"
+        }
+      ],
+      "fixture": "SearchPickerFixture",
+      "fullPage": false
+    },
+    {
+      "id": "language-switch",
+      "label": "LanguageSwitch",
+      "source": [
+        "resources/js/components/LanguageSwitch/LanguageSwitch.tsx"
+      ],
+      "exports": [
+        "LanguageSwitch"
+      ],
+      "states": [
+        "available locales",
+        "native authorized form"
+      ],
+      "fixture": "LanguageFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "regional-fields",
+      "label": "RegionalFields",
+      "source": [
+        "resources/js/components/RegionalFields/RegionalFields.tsx"
+      ],
+      "exports": [
+        "RegionalFields"
+      ],
+      "states": [
+        "locale",
+        "UTC",
+        "date example",
+        "number example",
+        "week start"
+      ],
+      "fixture": "RegionalFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "one-time-secret",
+      "label": "OneTimeSecret",
+      "source": [
+        "resources/js/components/OneTimeSecret/OneTimeSecret.tsx"
+      ],
+      "exports": [
+        "OneTimeSecret"
+      ],
+      "states": [
+        "named synthetic account",
+        "copy success",
+        "clipboard failure"
+      ],
+      "fixture": "SecretFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "breadcrumbs",
+      "label": "Breadcrumbs",
+      "source": [
+        "resources/js/components/Breadcrumbs/Breadcrumbs.tsx"
+      ],
+      "exports": [
+        "Breadcrumbs"
+      ],
+      "states": [
+        "multi-level",
+        "single root",
+        "current page"
+      ],
+      "interactions": [
+        {
+          "id": "breadcrumbs-root",
+          "label": "Show a single current root",
+          "selector": "[data-gallery-action=\"breadcrumbs-root\"]"
+        }
+      ],
+      "fixture": "BreadcrumbsFixture",
+      "fullPage": false
+    },
+    {
+      "id": "data-head",
+      "label": "DataHead",
+      "source": [
+        "resources/js/components/DataHead/DataHead.tsx"
+      ],
+      "exports": [
+        "DataHead"
+      ],
+      "states": [
+        "standard",
+        "record",
+        "help",
+        "parent",
+        "actions",
+        "facts"
+      ],
+      "fixture": "HeaderFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "page-header",
+      "label": "PageHeader",
+      "source": [
+        "resources/js/components/PageHeader/index.ts"
+      ],
+      "exports": [
+        "PageHeader"
+      ],
+      "description": "Compatibility alias of DataHead, exercised through its public export.",
+      "states": [
+        "home heading",
+        "alias"
+      ],
+      "fixture": "PageHeaderFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "panel",
+      "label": "Panel compositions",
+      "source": [
+        "resources/js/components/Panel/Panel.tsx"
+      ],
+      "exports": [
+        "Panel",
+        "PanelHeader",
+        "PanelText",
+        "PanelForm",
+        "RecordPanel"
+      ],
+      "states": [
+        "all eight surface variants",
+        "native form",
+        "named record section"
+      ],
+      "interactions": [
+        {
+          "id": "panel-save",
+          "label": "Submit the panel form",
+          "selector": "[data-gallery-action=\"panel-save\"]"
+        },
+        {
+          "id": "panel-menu",
+          "label": "Open the menu surface in its disclosure",
+          "selector": "[data-gallery-action=\"panel-menu\"]"
+        }
+      ],
+      "fixture": "PanelFixture",
+      "fullPage": false
+    },
+    {
+      "id": "form-layout",
+      "label": "Form layout",
+      "source": [
+        "resources/js/components/FormLayout/FormLayout.tsx"
+      ],
+      "exports": [
+        "FormStack",
+        "FormRow",
+        "FormActions"
+      ],
+      "states": [
+        "wrapping fields",
+        "start/end actions",
+        "native submit/reset"
+      ],
+      "interactions": [
+        {
+          "id": "form-save",
+          "label": "Submit profile form",
+          "selector": "[data-gallery-action=\"form-save\"]"
+        }
+      ],
+      "fixture": "FormLayoutFixture",
+      "fullPage": false
+    },
+    {
+      "id": "description-list",
+      "label": "DescriptionList",
+      "source": [
+        "resources/js/components/DescriptionList/DescriptionList.tsx"
+      ],
+      "exports": [
+        "DescriptionList"
+      ],
+      "states": [
+        "all five variants",
+        "missing value"
+      ],
+      "fixture": "DescriptionFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "record-cell",
+      "label": "RecordCellTitle and RecordMeta",
+      "source": [
+        "resources/js/components/RecordCell/RecordCell.tsx"
+      ],
+      "exports": [
+        "RecordCellTitle",
+        "RecordMeta"
+      ],
+      "states": [
+        "primary/detail",
+        "inline/block",
+        "live status"
+      ],
+      "fixture": "RecordCellFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "record-list",
+      "label": "RecordList and RecordListItem",
+      "source": [
+        "resources/js/components/RecordList/RecordList.tsx"
+      ],
+      "exports": [
+        "RecordList",
+        "RecordListItem"
+      ],
+      "states": [
+        "native ordered/unordered lists",
+        "stateful item",
+        "reorder"
+      ],
+      "interactions": [
+        {
+          "id": "records-reorder",
+          "label": "Reorder records",
+          "selector": "[data-gallery-action=\"records-reorder\"]"
+        }
+      ],
+      "fixture": "RecordListFixture",
+      "fullPage": false
+    },
+    {
+      "id": "stat",
+      "label": "Stat and StatGroup",
+      "source": [
+        "resources/js/components/Stat/Stat.tsx"
+      ],
+      "exports": [
+        "Stat",
+        "StatGroup"
+      ],
+      "states": [
+        "tiles",
+        "list",
+        "linked value"
+      ],
+      "fixture": "StatFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "tabs",
+      "label": "Tabs",
+      "source": [
+        "resources/js/components/Tabs/Tabs.tsx"
+      ],
+      "exports": [
+        "Tabs"
+      ],
+      "states": [
+        "current page",
+        "zero/nonzero count",
+        "fragment navigation"
+      ],
+      "interactions": [
+        {
+          "id": "tabs-current",
+          "label": "Change the current tab",
+          "selector": "[data-gallery-action=\"tabs-current\"]"
+        }
+      ],
+      "fixture": "TabsFixture",
+      "fullPage": false
+    },
+    {
+      "id": "preview-workspace",
+      "label": "PreviewWorkspace",
+      "source": [
+        "resources/js/components/PreviewWorkspace/PreviewWorkspace.tsx"
+      ],
+      "exports": [
+        "PreviewWorkspace"
+      ],
+      "states": [
+        "brand/sidebar/content specimen",
+        "keyboard-scrollable viewport",
+        "live action"
+      ],
+      "interactions": [
+        {
+          "id": "preview-action",
+          "label": "Use preview action",
+          "selector": "[data-gallery-action=\"preview-action\"]"
+        }
+      ],
+      "fixture": "PreviewFixture",
+      "fullPage": false
+    },
+    {
+      "id": "hierarchy-chart",
+      "label": "HierarchyChart and HierarchyCard",
+      "source": [
+        "resources/js/components/HierarchyChart/HierarchyChart.tsx"
+      ],
+      "exports": [
+        "HierarchyChart",
+        "HierarchyCard"
+      ],
+      "states": [
+        "tree",
+        "branch",
+        "zoom",
+        "pan",
+        "empty",
+        "standalone card"
+      ],
+      "interactions": [
+        {
+          "id": "hierarchy-empty",
+          "label": "Toggle empty hierarchy",
+          "selector": "[data-gallery-action=\"hierarchy-empty\"]"
+        }
+      ],
+      "fixture": "HierarchyFixture",
+      "fullPage": false
+    },
+    {
+      "id": "data-table",
+      "label": "DataTable",
+      "source": [
+        "resources/js/components/DataTable/DataTable.tsx"
+      ],
+      "exports": [
+        "DataTable"
+      ],
+      "states": [
+        "selection",
+        "sort",
+        "column view/resize/order",
+        "density",
+        "empty",
+        "row menu",
+        "overflow"
+      ],
+      "interactions": [
+        {
+          "id": "table-empty",
+          "label": "Show empty table",
+          "selector": "[data-gallery-action=\"table-empty\"]"
+        },
+        {
+          "id": "table-menu",
+          "label": "Open member actions",
+          "selector": "#table-gallery-members tbody tr:first-child [data-row-menu] > button"
+        }
+      ],
+      "fixture": "DataTableFixture",
+      "fullPage": false
+    },
+    {
+      "id": "editable-data-table",
+      "label": "EditableDataTable",
+      "source": [
+        "resources/js/components/DataTable/EditableDataTable.tsx"
+      ],
+      "exports": [
+        "EditableDataTable"
+      ],
+      "states": [
+        "row/column headers",
+        "grouped rows",
+        "absolute row indices",
+        "editable error"
+      ],
+      "fixture": "EditableTableFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "static-data-table",
+      "label": "StaticDataTable",
+      "source": [
+        "resources/js/components/DataTable/StaticDataTable.tsx"
+      ],
+      "exports": [
+        "StaticDataTable"
+      ],
+      "states": [
+        "caption",
+        "row headers",
+        "spanning footer",
+        "accessible chart fallback"
+      ],
+      "fixture": "StaticTableFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "data-toolbar",
+      "label": "DataToolbar and filters",
+      "source": [
+        "resources/js/components/DataToolbar/DataToolbar.tsx",
+        "resources/js/components/DataToolbar/FilterMenu.tsx",
+        "resources/js/components/DataToolbar/OptionMenu.tsx",
+        "resources/js/components/DataToolbar/FilterChips.tsx",
+        "resources/js/components/DataToolbar/ToolbarGroup.tsx",
+        "resources/js/components/DataToolbar/RegisterFilters.tsx"
+      ],
+      "exports": [
+        "DataToolbar",
+        "FilterMenu",
+        "OptionMenu",
+        "FilterChips",
+        "ToolbarGroup",
+        "ToolbarForm",
+        "ToolbarSummary",
+        "RegisterFilters",
+        "RegisterChips"
+      ],
+      "states": [
+        "search",
+        "clear",
+        "native filter form",
+        "option menu",
+        "active chips",
+        "summary",
+        "date/choice/text register filters"
+      ],
+      "interactions": [
+        {
+          "id": "toolbar-filter",
+          "label": "Open team filters",
+          "selector": "summary[aria-label^=\"Filter by team\"]"
+        }
+      ],
+      "fixture": "ToolbarFixture",
+      "fullPage": false
+    },
+    {
+      "id": "bulk-bar",
+      "label": "BulkBar and BulkActionMenu",
+      "source": [
+        "resources/js/components/BulkBar/BulkBar.tsx"
+      ],
+      "exports": [
+        "BulkBar",
+        "BulkActionMenu"
+      ],
+      "states": [
+        "partial/all/zero selection",
+        "clear",
+        "bulk disclosure",
+        "export callback"
+      ],
+      "fixture": "BulkFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "pagination",
+      "label": "Pagination",
+      "source": [
+        "resources/js/components/Pagination/Pagination.tsx"
+      ],
+      "exports": [
+        "Pagination"
+      ],
+      "states": [
+        "numbered",
+        "bounded jump",
+        "page size",
+        "cursor",
+        "manual append"
+      ],
+      "fixture": "PaginationFixture",
+      "fullPage": false,
+      "interactions": []
+    },
+    {
+      "id": "row-menu",
+      "label": "RowMenu",
+      "source": [
+        "resources/js/components/RowMenu/RowMenu.tsx"
+      ],
+      "exports": [
+        "RowMenu"
+      ],
+      "states": [
+        "portal open/closed",
+        "actions",
+        "confirmation",
+        "focus return"
+      ],
+      "interactions": [
+        {
+          "id": "row-menu-open",
+          "label": "Open record actions",
+          "selector": "[data-row-menu] button"
+        }
+      ],
+      "fixture": "RowMenuFixture",
+      "fullPage": false
+    },
+    {
+      "id": "confirm-dialog",
+      "label": "ConfirmDialog and ConfirmProvider",
+      "source": [
+        "resources/js/components/ConfirmDialog/ConfirmDialog.tsx"
+      ],
+      "exports": [
+        "ConfirmDialog",
+        "ConfirmProvider"
+      ],
+      "description": "The provider renders ConfirmDialog and a real consumer awaits its result.",
+      "states": [
+        "closed/open",
+        "confirm",
+        "cancel",
+        "Escape",
+        "resolved decision"
+      ],
+      "interactions": [
+        {
+          "id": "confirm-open",
+          "label": "Open confirmation",
+          "selector": "[data-gallery-action=\"confirm-open\"]"
+        }
+      ],
+      "fixture": "ConfirmFixture",
+      "fullPage": false
+    },
+    {
+      "id": "modal",
+      "label": "Modal",
+      "source": [
+        "resources/js/components/Modal/index.tsx"
+      ],
+      "exports": [
+        "Modal"
+      ],
+      "states": [
+        "closed/open",
+        "editable",
+        "busy",
+        "save/cancel",
+        "focus return"
+      ],
+      "interactions": [
+        {
+          "id": "modal-open",
+          "label": "Open modal",
+          "selector": "[data-gallery-action=\"modal-open\"]"
+        }
+      ],
+      "fixture": "ModalFixture",
+      "fullPage": false
+    },
+    {
+      "id": "drawer",
+      "label": "Drawer compositions",
+      "source": [
+        "resources/js/components/Drawer/Drawer.tsx",
+        "resources/js/components/Drawer/DrawerSection.tsx"
+      ],
+      "exports": [
+        "Drawer",
+        "DrawerSection",
+        "DrawerSectionHeader",
+        "DrawerActions",
+        "DrawerFieldset"
+      ],
+      "states": [
+        "closed/open",
+        "sections",
+        "fieldset",
+        "footer",
+        "validation",
+        "nested drawer",
+        "draft retention",
+        "dialog-owned row menu"
+      ],
+      "interactions": [
+        {
+          "id": "drawer-open",
+          "label": "Open member drawer",
+          "selector": "[data-gallery-action=\"drawer-open\"]"
+        },
+        {
+          "id": "drawer-nested",
+          "label": "Open nested drawer",
+          "setup": [
+            "[data-gallery-action=\"drawer-open\"]"
+          ],
+          "selector": "[data-gallery-action=\"drawer-nested\"]"
+        },
+        {
+          "id": "drawer-menu",
+          "label": "Open editor actions inside the drawer",
+          "setup": [
+            "[data-gallery-action=\"drawer-open\"]"
+          ],
+          "selector": "button[aria-label=\"Editor actions\"]"
+        }
+      ],
+      "fixture": "DrawerFixture",
+      "fullPage": false
+    },
+    {
+      "id": "help-tip",
+      "label": "HelpTip",
+      "source": [
+        "resources/js/components/HelpTip/HelpTip.tsx"
+      ],
+      "exports": [
+        "HelpTip"
+      ],
+      "states": [
+        "start/end alignment",
+        "rich content",
+        "linked guidance",
+        "concurrent disclosures"
+      ],
+      "interactions": [
+        {
+          "id": "help-tip-open",
+          "label": "Open contextual help",
+          "selector": "[data-gallery-control=\"help-tip-start\"] summary"
+        }
+      ],
+      "fixture": "HelpTipFixture",
+      "fullPage": false
+    },
+    {
+      "id": "stepper",
+      "label": "Stepper",
+      "source": [
+        "resources/js/components/Stepper/Stepper.tsx"
+      ],
+      "exports": [
+        "Stepper"
+      ],
+      "states": [
+        "done/current/todo",
+        "completed marker",
+        "phone summary"
+      ],
+      "interactions": [
+        {
+          "id": "stepper-next",
+          "label": "Advance progress step",
+          "selector": "[data-gallery-action=\"stepper-next\"]"
+        }
+      ],
+      "fixture": "StepperFixture",
+      "fullPage": false
+    },
+    {
+      "id": "wizard",
+      "label": "Wizard",
+      "source": [
+        "resources/js/components/Wizard/index.tsx"
+      ],
+      "exports": [
+        "Wizard"
+      ],
+      "states": [
+        "first/middle/review",
+        "validation",
+        "mounted drafts",
+        "finish submit"
+      ],
+      "interactions": [
+        {
+          "id": "wizard-next",
+          "label": "Advance the wizard",
+          "selector": ".ui-wizard-actions button"
+        }
+      ],
+      "fixture": "WizardFixture",
+      "fullPage": false
+    },
+    {
+      "id": "custom-fields",
+      "label": "FormRenderer and FieldEditor",
+      "source": [
+        "resources/js/components/CustomFields/FormRenderer.tsx",
+        "resources/js/components/CustomFields/FieldEditor.tsx"
+      ],
+      "exports": [
+        "FormRenderer",
+        "FieldEditor"
+      ],
+      "states": [
+        "all seven field types",
+        "long text",
+        "conditional field",
+        "validation",
+        "editable definition"
+      ],
+      "interactions": [
+        {
+          "id": "custom-errors",
+          "label": "Show field errors",
+          "selector": "[data-gallery-action=\"custom-errors\"]"
+        }
+      ],
+      "fixture": "CustomFieldsFixture",
+      "fullPage": false
+    },
+    {
+      "id": "toaster",
+      "label": "Toaster",
+      "source": [
+        "resources/js/components/Toaster/Toaster.tsx"
+      ],
+      "exports": [
+        "Toaster"
+      ],
+      "states": [
+        "four tones",
+        "enter/leave",
+        "stack/overflow",
+        "hover/focus pause",
+        "close/Escape/swipe"
+      ],
+      "interactions": [
+        {
+          "id": "toast-stack",
+          "label": "Create notification stack",
+          "selector": "[data-gallery-action=\"toast-stack\"]"
+        }
+      ],
+      "fixture": "ToasterFixture",
+      "fullPage": false
+    },
+    {
+      "id": "help-provider",
+      "label": "Help provider",
+      "source": [
+        "resources/js/components/Help/HelpProvider.tsx"
+      ],
+      "exports": [
+        "HelpProvider"
+      ],
+      "interactions": [
+        {
+          "id": "provider-panel",
+          "label": "Open content-only Help panel",
+          "selector": "[data-gallery-action=\"help-panel-open\"]"
+        }
+      ],
+      "fixture": "ProviderFixture",
+      "fullPage": false,
+      "states": []
+    },
+    {
+      "id": "help-panel",
+      "label": "Help panel",
+      "source": [
+        "resources/js/components/Help/HelpPanel.tsx"
+      ],
+      "exports": [
+        "HelpPanel"
+      ],
+      "interactions": [
+        {
+          "id": "help-panel-open",
+          "label": "Open Help article",
+          "selector": "[data-gallery-action=\"help-article-open\"]"
+        }
+      ],
+      "fixture": "PanelFixture",
+      "fullPage": false,
+      "states": []
+    },
+    {
+      "id": "help-search",
+      "label": "Authorized Help search",
+      "source": [
+        "resources/js/components/Help/HelpSearch.tsx"
+      ],
+      "exports": [
+        "HelpSearch"
+      ],
+      "fixture": "SearchFixture",
+      "fullPage": false,
+      "states": [],
+      "interactions": []
+    },
+    {
+      "id": "help-link",
+      "label": "Contextual Help link",
+      "source": [
+        "resources/js/components/Help/HelpLink.tsx"
+      ],
+      "exports": [
+        "HelpLink"
+      ],
+      "fixture": "LinkFixture",
+      "fullPage": false,
+      "states": [],
+      "interactions": []
+    },
+    {
+      "id": "help-article-content",
+      "label": "Help article content",
+      "source": [
+        "resources/js/components/Help/HelpArticleContent.tsx"
+      ],
+      "exports": [
+        "HelpArticleContent"
+      ],
+      "fixture": "ArticleFixture",
+      "fullPage": false,
+      "states": [],
+      "interactions": []
+    },
+    {
+      "id": "workspace-layout",
+      "label": "Workspace layout",
+      "source": [
+        "resources/js/layouts/WorkspaceLayout.tsx"
+      ],
+      "exports": [
+        "WorkspaceLayout"
+      ],
+      "fullPage": true,
+      "interactions": [
+        {
+          "id": "workspace-inbox",
+          "label": "Open inbox preview",
+          "selector": ".ui-ws-bell > summary"
+        },
+        {
+          "id": "workspace-account",
+          "label": "Open account menu",
+          "selector": ".ui-ws-user > summary"
+        }
+      ],
+      "fixture": "WorkspaceFixture",
+      "states": []
+    },
+    {
+      "id": "public-layout",
+      "label": "Public and sign-in layout",
+      "source": [
+        "resources/js/layouts/PublicLayout.tsx"
+      ],
+      "exports": [
+        "PublicLayout"
+      ],
+      "fullPage": true,
+      "fixture": "PublicFixture",
+      "states": [],
+      "interactions": []
+    },
+    {
+      "id": "support-banner",
+      "label": "Support session banner",
+      "source": [
+        "resources/js/layouts/SupportBanner.tsx"
+      ],
+      "exports": [
+        "SupportBanner"
+      ],
+      "fixture": "SupportFixture",
+      "fullPage": false,
+      "states": [],
+      "interactions": []
+    },
+    {
+      "id": "inbox-bell",
+      "label": "Inbox bell",
+      "source": [
+        "resources/js/layouts/InboxBell.tsx"
+      ],
+      "exports": [
+        "InboxBell"
+      ],
+      "interactions": [
+        {
+          "id": "inbox-open",
+          "label": "Open latest notifications",
+          "selector": ".ui-ws-bell > summary"
+        }
+      ],
+      "fixture": "InboxFixture",
+      "fullPage": false,
+      "states": []
+    },
+    {
+      "id": "top-bar",
+      "label": "Workspace top bar",
+      "source": [
+        "resources/js/layouts/shell/TopBar.tsx"
+      ],
+      "exports": [
+        "TopBar"
+      ],
+      "fixture": "TopBarFixture",
+      "fullPage": false,
+      "states": [],
+      "interactions": []
+    },
+    {
+      "id": "sidebar",
+      "label": "Workspace sidebar",
+      "source": [
+        "resources/js/layouts/shell/Sidebar.tsx"
+      ],
+      "exports": [
+        "Sidebar"
+      ],
+      "fixture": "SidebarFixture",
+      "fullPage": false,
+      "states": [],
+      "interactions": []
+    },
+    {
+      "id": "primary-nav",
+      "label": "Primary navigation",
+      "source": [
+        "resources/js/layouts/shell/Sidebar.tsx"
+      ],
+      "exports": [
+        "PrimaryNav"
+      ],
+      "fixture": "PrimaryFixture",
+      "fullPage": false,
+      "states": [],
+      "interactions": []
+    },
+    {
+      "id": "pinned-list",
+      "label": "Pinned applications",
+      "source": [
+        "resources/js/layouts/shell/PinnedList.tsx"
+      ],
+      "exports": [
+        "PinnedList"
+      ],
+      "fixture": "PinsFixture",
+      "fullPage": false,
+      "states": [],
+      "interactions": []
+    },
+    {
+      "id": "tenant-switcher",
+      "label": "Tenant switcher",
+      "source": [
+        "resources/js/layouts/shell/TenantSwitcher.tsx"
+      ],
+      "exports": [
+        "TenantSwitcher"
+      ],
+      "interactions": [
+        {
+          "id": "tenant-open",
+          "label": "Open tenant destinations",
+          "selector": ".ui-ws-tenant > summary"
+        }
+      ],
+      "fixture": "TenantsFixture",
+      "fullPage": false,
+      "states": []
+    },
+    {
+      "id": "account-menu",
+      "label": "Account menu",
+      "source": [
+        "resources/js/layouts/shell/AccountMenu.tsx"
+      ],
+      "exports": [
+        "AccountMenu"
+      ],
+      "interactions": [
+        {
+          "id": "account-open",
+          "label": "Open account menu",
+          "selector": ".ui-ws-user > summary"
+        }
+      ],
+      "fixture": "AccountFixture",
+      "fullPage": false,
+      "states": []
+    },
+    {
+      "id": "command-palette",
+      "label": "Command palette",
+      "source": [
+        "resources/js/layouts/shell/CommandPalette.tsx"
+      ],
+      "exports": [
+        "CommandPalette"
+      ],
+      "interactions": [
+        {
+          "id": "palette-open",
+          "label": "Open search palette",
+          "selector": "[data-gallery-action=\"palette-open\"]"
+        }
+      ],
+      "fixture": "PaletteFixture",
+      "fullPage": false,
+      "states": []
+    },
+    {
+      "id": "dock",
+      "label": "Workspace dock",
+      "source": [
+        "resources/js/layouts/shell/Dock.tsx"
+      ],
+      "exports": [
+        "Dock"
+      ],
+      "interactions": [
+        {
+          "id": "dock-fold",
+          "label": "Fold dock",
+          "selector": "[data-ws-dock-toggle]"
+        }
+      ],
+      "fixture": "DockFixture",
+      "fullPage": false,
+      "states": []
+    },
+    {
+      "id": "nav-count",
+      "label": "Navigation count",
+      "source": [
+        "resources/js/layouts/shell/NavCount.tsx"
+      ],
+      "exports": [
+        "NavCount"
+      ],
+      "fixture": "CountsFixture",
+      "fullPage": false,
+      "states": [],
+      "interactions": []
+    },
+    {
+      "id": "workspace-loading",
+      "label": "Workspace loading feedback",
+      "source": [
+        "resources/js/layouts/shell/WorkspaceLoading.tsx"
+      ],
+      "exports": [
+        "WorkspaceLoading"
+      ],
+      "fixture": "LoadingFixture",
+      "fullPage": false,
+      "states": [],
+      "interactions": []
+    }
+  ]
+}
