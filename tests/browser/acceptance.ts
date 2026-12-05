@@ -20,7 +20,7 @@ export interface Entry {
   interactions: Interaction[]
 }
 
-export const coverage = JSON.parse(readFileSync(new URL('../../docs/phase2/coverage.json', import.meta.url), 'utf8')) as {
+export const coverage = JSON.parse(readFileSync(new URL('../../docs/phase4/help-content-coverage.json', import.meta.url), 'utf8')) as {
   schemaVersion: number
   counts: { entries: number; renderingExports: number; aliases: number; namedExports: number }
   entries: Entry[]
@@ -98,21 +98,10 @@ export class BrowserGuard {
     })
   }
 
-  private expectedFailure(error: HTTPError) {
-    if (new URL(this.page.url()).searchParams.get('fixture') !== 'help-progress-error'
-      || error.method !== 'POST' || error.status !== 503 || new URL(error.url).pathname !== '/api/help/progress') return false
-    try { return JSON.parse(error.body ?? '{}').key === 'gallery.fail' } catch { return false }
-  }
-
   async clean() {
     expect(this.errors, 'No uncaught browser errors').toEqual([])
-    const expected = this.httpErrors.filter(error => this.expectedFailure(error))
-    expect(this.httpErrors.filter(error => !this.expectedFailure(error)), 'No unexpected failed HTTP responses').toEqual([])
-    const unexpectedConsole = this.consoleErrors.filter(error => !(
-      /Failed to load resource.*503/.test(error.text)
-      && expected.some(response => response.url === error.url)
-    ))
-    expect(unexpectedConsole, 'No console errors except the exact documented gallery.fail response').toEqual([])
+    expect(this.httpErrors, 'No failed HTTP responses from content-only Help or other fixtures').toEqual([])
+    expect(this.consoleErrors, 'No browser console errors').toEqual([])
     const state = await this.page.evaluate(() => {
       const guard = (window as unknown as { __GORAZANA_ACCEPTANCE__: { csp: string[]; styleMutations: string[] } }).__GORAZANA_ACCEPTANCE__
       return { ...guard, currentStyles: Array.from(document.querySelectorAll('style,[style]')).map(element => element.outerHTML.slice(0, 300)) }
@@ -337,9 +326,6 @@ export async function interact(page: Page, interaction: Interaction) {
     case 'custom-errors': await expect(page.locator('[aria-invalid="true"]').first()).toBeVisible(); break
     case 'toast-stack': await expect(page.locator('.ui-toast')).toHaveCount(5); break
     case 'provider-panel': case 'help-panel-open': await expect(page.getByRole('dialog', { name: 'Help', exact: true })).toBeVisible(); break
-    case 'help-progress-fail': await expect(page.getByRole('alert')).toBeVisible(); break
-    case 'welcome-open': await expect(page.locator('dialog.ui-welcome[open]')).toBeVisible(); break
-    case 'coach-start': await expect(page.locator('.ui-help-popover')).toBeVisible(); break
     case 'workspace-inbox': case 'inbox-open':
       await expect(page.locator('.ui-ws-bell[open]')).toBeVisible()
       await expect(page.locator('.ui-ws-bell[open]')).toContainText('Your team invitation is ready')

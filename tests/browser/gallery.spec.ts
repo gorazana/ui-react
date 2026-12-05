@@ -4,9 +4,9 @@ import { appearance, audit, coverage, expect, interact, openFixture, responsive,
 
 test('gallery lists the complete reviewed census and all four variants', async ({ page, guard }, info) => {
   await openFixture(page, info)
-  expect(coverage.counts.renderingExports).toBe(106)
+  expect(coverage.counts.renderingExports).toBe(99)
   expect(coverage.counts.aliases).toBe(1)
-  expect(new Set(coverage.entries.flatMap(entry => entry.exports)).size).toBe(107)
+  expect(new Set(coverage.entries.flatMap(entry => entry.exports)).size).toBe(100)
   await expect(page.locator('[data-gallery-entry]')).toHaveCount(coverage.entries.length)
   for (const entry of coverage.entries) {
     const card = page.locator(`[data-gallery-entry="${entry.id}"]`)
