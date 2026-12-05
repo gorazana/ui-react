@@ -3,6 +3,7 @@ package rendererfixture
 import (
 	_ "embed"
 
+	"github.com/goravel/framework/contracts/config"
 	"github.com/goravel/framework/contracts/foundation"
 	"github.com/gorazana/core/contracts/security"
 	"github.com/gorazana/core/module"
@@ -33,15 +34,18 @@ func (fixtureProvider) Boot(foundation.Application) {}
 // registeredApplication exercises the module and contribution boundary for the
 // compiler fixture. Its neutral route definitions are compiler inputs, not an
 // HTTP application: no router, Gate, UI transport or runtime providers are booted.
-func registeredApplication(app foundation.Application, input ui.Application) (ui.Application, error) {
+func registeredApplication(app foundation.Application, cfg config.Config, input ui.Application) (ui.Application, error) {
 	descriptor := module.New(moduleManifest, fixtureProvider{input: input})
 	// Match generated bootstrap.Modules(): Core is first, followed by installed descriptors.
 	modules := module.NewRegistry(providers.Module(providers.Inputs{}), descriptor)
 	module.Bind(app, modules)
+	// As in generated bootstrap, selection and configuration precede Register.
+	// Only selected providers participate; the compiler does not run Boot.
+	selected := modules.Providers(cfg)
 	if err := modules.Err(); err != nil {
 		return ui.Application{}, err
 	}
-	for _, provider := range descriptor.Providers() {
+	for _, provider := range selected {
 		provider.Register(app)
 	}
 	registered, err := module.Of(app)
@@ -52,13 +56,13 @@ func registeredApplication(app foundation.Application, input ui.Application) (ui
 		return ui.Application{}, err
 	}
 
-	input.Modules = ui.Pages.All(registered)
+	input.Modules = ui.Pages.ByOwner(registered, "fixture")
 	input.Permissions = nil
-	for _, permission := range security.Declarations.All(registered) {
+	for _, permission := range security.Declarations.ByOwner(registered, "fixture") {
 		input.Permissions = append(input.Permissions, ui.PermissionID(permission.Name))
 	}
 	exposed := map[string]bool{}
-	for _, key := range ui.RouteKeys.All(registered) {
+	for _, key := range ui.RouteKeys.ByOwner(registered, "fixture") {
 		exposed[key.Route] = true
 	}
 	input.Routes = append([]ui.RouteDefinition(nil), input.Routes...)

@@ -1,6 +1,8 @@
 package rendererfixture
 
 import (
+	frameworkconfig "github.com/goravel/framework/config"
+	"github.com/goravel/framework/contracts/binding"
 	"github.com/goravel/framework/foundation"
 	"github.com/gorazana/core/ui"
 	kit "github.com/gorazana/ui-react/contract"
@@ -182,7 +184,9 @@ func Compile() (*ui.Registry, error) {
 		return nil, err
 	}
 	app := &foundation.Application{Container: foundation.NewContainer()}
-	input, err := registeredApplication(app, Application(manifest))
+	cfg := frameworkconfig.NewApplication("")
+	app.Instance(binding.Config, cfg)
+	input, err := registeredApplication(app, cfg, Application(manifest))
 	if err != nil {
 		return nil, err
 	}

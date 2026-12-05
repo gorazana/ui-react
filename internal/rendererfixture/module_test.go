@@ -4,10 +4,11 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/goravel/framework/foundation"
 	"github.com/gorazana/core/contracts/security"
 	"github.com/gorazana/core/kernel/errs"
 	"github.com/gorazana/core/module"
+	"github.com/gorazana/core/providers"
+	"github.com/gorazana/core/testing/fakes"
 	"github.com/gorazana/core/ui"
 	kit "github.com/gorazana/ui-react/contract"
 )
@@ -18,15 +19,14 @@ func TestRegisteredFixtureUsesOnlyItsApplicationPoints(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	app := &foundation.Application{Container: foundation.NewContainer()}
-	other := &foundation.Application{Container: foundation.NewContainer()}
-	otherModules := module.NewRegistry()
-	module.Bind(other, otherModules)
-	if err := otherModules.Finalize(); err != nil {
+	app := fakes.App(t)
+	other := fakes.App(t)
+	otherModules, err := module.Of(other)
+	if err != nil {
 		t.Fatal(err)
 	}
 
-	input, err := registeredApplication(app, Application(manifest))
+	input, err := registeredApplication(app, app.MakeConfig(), Application(manifest))
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -42,27 +42,36 @@ func TestRegisteredFixtureUsesOnlyItsApplicationPoints(t *testing.T) {
 	if metadata.Schema != 2 || metadata.Key != "fixture" || metadata.Core != "^0.8.0" || !metadata.UI.Pages {
 		t.Fatalf("fixture descriptor does not declare its described pages: %+v", metadata)
 	}
-	pages := ui.Pages.All(modules)
+	pages := ui.Pages.ByOwner(modules, "fixture")
 	if len(pages) != 1 || pages[0].ID != "fixture" || len(pages[0].Resources) != 1 || len(pages[0].Resources[0].Pages) != 13 {
 		t.Fatalf("registered fixture lost its owned pages: %+v", pages)
 	}
 	var permissions []ui.PermissionID
-	for _, permission := range security.Declarations.All(modules) {
+	for _, permission := range security.Declarations.ByOwner(modules, "fixture") {
 		permissions = append(permissions, ui.PermissionID(permission.Name))
 	}
 	wantPermissions := []ui.PermissionID{"fixture.read", "fixture.write", "fixture.export", "fixture.archive"}
 	if !reflect.DeepEqual(permissions, wantPermissions) || !reflect.DeepEqual(input.Permissions, wantPermissions) {
 		t.Fatalf("permission declarations or compiler inputs changed: %v / %v", permissions, input.Permissions)
 	}
-	if len(ui.RouteKeys.All(modules)) != 19 || len(input.Routes) != 19 {
-		t.Fatalf("exposed fixture routes changed: %d / %d", len(ui.RouteKeys.All(modules)), len(input.Routes))
+	if len(ui.RouteKeys.ByOwner(modules, "fixture")) != 19 || len(input.Routes) != 19 {
+		t.Fatalf("exposed fixture routes changed: %d / %d", len(ui.RouteKeys.ByOwner(modules, "fixture")), len(input.Routes))
 	}
 	for _, point := range []string{ui.Pages.Name(), security.Declarations.Name(), ui.RouteKeys.Name()} {
 		for _, contribution := range modules.Contributions(point) {
-			if contribution.Owner != "fixture" {
+			if contribution.Owner != "fixture" && contribution.Owner != "core" {
 				t.Fatalf("foreign contribution to %s: %s", point, contribution.Owner)
 			}
 		}
+	}
+	coreHome := false
+	for _, permission := range security.Declarations.ByOwner(modules, "core") {
+		if permission.Name == "core.home.view" {
+			coreHome = true
+		}
+	}
+	if !coreHome {
+		t.Fatal("the real Core provider did not register its own permission")
 	}
 	if len(ui.Pages.All(otherModules)) != 0 || len(security.Declarations.All(otherModules)) != 0 || len(ui.RouteKeys.All(otherModules)) != 0 {
 		t.Fatal("fixture contributions escaped into another application")
@@ -80,8 +89,20 @@ func TestRegisteredFixtureRejectsForeignPageOwner(t *testing.T) {
 	t.Parallel()
 	input := Application(ui.Manifest{})
 	input.Modules[0].ID = "foreign"
-	app := &foundation.Application{Container: foundation.NewContainer()}
-	if _, err := registeredApplication(app, input); errs.KindOf(err) != errs.Invalid {
+	app := fakes.App(t)
+	if _, err := registeredApplication(app, app.MakeConfig(), input); errs.KindOf(err) != errs.Invalid {
 		t.Fatalf("foreign page owner did not fail registration: %v", err)
+	}
+}
+
+func TestRegisteredFixtureRequiresProviderSelection(t *testing.T) {
+	t.Parallel()
+	app := fakes.App(t)
+	descriptor := module.New(moduleManifest, fixtureProvider{input: Application(ui.Manifest{})})
+	registry := module.NewRegistry(providers.Module(providers.Inputs{}), descriptor)
+	module.Bind(app, registry)
+	// The generated bootstrap always selects providers before Finalize.
+	if err := registry.Finalize(); !errs.Is(err, "core.module.invalid_provider") {
+		t.Fatalf("unselected providers did not fail finalization: %v", err)
 	}
 }
