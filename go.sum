@@ -1,2 +1,4 @@
+github.com/goravel/framework v1.18.0 h1:TFiLAAYcKGkJG4K9qcSGhzTIAUFvzp/APCumxN55shg=
+github.com/goravel/framework v1.18.0/go.mod h1:7nTfWdu987t+MmB1s+TtqbuJJLngmjCjsMbw3FQLNcA=
 github.com/gorazana/core v0.7.3-0.20261205174721-d14942028ec7 h1:49r2sItOeqS4KY2BU8yXUhn+M502rd2t2NjRvzS6tgg=
 github.com/gorazana/core v0.7.3-0.20261205174721-d14942028ec7/go.mod h1:BfpDtXcPP2mI9TOh6LGnkkH3oUGy4gMlUWaj+k4C0I4=
