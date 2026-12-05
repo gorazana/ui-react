@@ -29,6 +29,18 @@ func verifyGeneratedHost(t *testing.T) {
 	}
 
 	root := t.TempDir()
+	// The generated UI pipeline requires the same pinned contract generator
+	// installed by Core's full generated-application CI (not a mock generator).
+	bin := filepath.Join(root, "bin")
+	if err := os.MkdirAll(bin, 0755); err != nil {
+		t.Fatal(err)
+	}
+	t.Setenv("GOBIN", bin)
+	t.Setenv("PATH", bin+string(os.PathListSeparator)+os.Getenv("PATH"))
+	generatedHostCommand(t, fixture, 4*time.Minute, "go", "install", "github.com/gzuidhof/tygo@v0.2.21")
+	if _, err := os.Stat(filepath.Join(bin, "tygo")); err != nil {
+		t.Fatalf("pinned tygo executable missing: %v", err)
+	}
 	cli := filepath.Join(root, "gorazana-cli")
 	generatedHostCommand(t, fixture, 5*time.Minute, "go", "build", "-o", cli, "github.com/gorazana/core/cmd/gorazana")
 	host := filepath.Join(root, "a4describedhost")
