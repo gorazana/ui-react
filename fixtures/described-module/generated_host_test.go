@@ -48,12 +48,14 @@ func verifyGeneratedHost(t *testing.T) {
 	// and finalized-registry contracts. Skip its initial frontend build, not
 	// framework providers, routing, migrations or module lifecycle.
 	generatedHostCommand(t, root, 12*time.Minute, cli, "-n", "new", host, "--core", core, "--skip-frontend")
-	generatedHostCommand(t, host, 12*time.Minute, cli, "-n", "ui", "use", "react", "--dir", host)
-	// As in Core's real linked-package acceptance: keep the local source in
-	// the application's Go graph, then activate its canonical module reference.
+	// Install the linked package first, following Core's generated-app sequence,
+	// before selecting React. The UI installer records its immutable lock only
+	// after module selection; package acquisition must not invalidate that lock.
 	const fixtureModule = "github.com/gorazana/ui-react/fixtures/described-module"
 	generatedHostCommand(t, host, 2*time.Minute, "go", "mod", "edit", "-replace="+fixtureModule+"="+fixture)
+	generatedHostCommand(t, host, 5*time.Minute, "npm", "ci", "--no-audit", "--no-fund")
 	generatedHostCommand(t, host, 10*time.Minute, cli, "-n", "add", fixtureModule+"@v0.0.0")
+	generatedHostCommand(t, host, 12*time.Minute, cli, "-n", "ui", "use", "react", "--dir", host)
 
 	assertionSource, err := os.ReadFile(filepath.Join(fixture, "testdata", "generated_host_test.go"))
 	if err != nil {
