@@ -6,6 +6,7 @@ import (
 	"github.com/goravel/framework/contracts/foundation"
 	"github.com/gorazana/core/contracts/security"
 	"github.com/gorazana/core/module"
+	"github.com/gorazana/core/providers"
 	"github.com/gorazana/core/ui"
 )
 
@@ -34,7 +35,8 @@ func (fixtureProvider) Boot(foundation.Application) {}
 // HTTP application: no router, Gate, UI transport or runtime providers are booted.
 func registeredApplication(app foundation.Application, input ui.Application) (ui.Application, error) {
 	descriptor := module.New(moduleManifest, fixtureProvider{input: input})
-	modules := module.NewRegistry(descriptor)
+	// Match generated bootstrap.Modules(): Core is first, followed by installed descriptors.
+	modules := module.NewRegistry(providers.Module(providers.Inputs{}), descriptor)
 	module.Bind(app, modules)
 	if err := modules.Err(); err != nil {
 		return ui.Application{}, err
