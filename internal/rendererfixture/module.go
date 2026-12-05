@@ -5,6 +5,8 @@ import (
 
 	"github.com/goravel/framework/contracts/config"
 	"github.com/goravel/framework/contracts/foundation"
+	frameworkdatabase "github.com/goravel/framework/database"
+	frameworkroute "github.com/goravel/framework/route"
 	"github.com/gorazana/core/contracts/security"
 	"github.com/gorazana/core/module"
 	"github.com/gorazana/core/providers"
@@ -45,6 +47,11 @@ func registeredApplication(app foundation.Application, cfg config.Config, input 
 	if err := modules.Err(); err != nil {
 		return ui.Application{}, err
 	}
+	// Generated bootstrap registers framework providers before selected modules.
+	// Real database/route registrations supply Core's declared dependencies;
+	// no database, router, HTTP server, or module provider is booted here.
+	(&frameworkdatabase.ServiceProvider{}).Register(app)
+	(&frameworkroute.ServiceProvider{}).Register(app)
 	for _, provider := range selected {
 		provider.Register(app)
 	}
