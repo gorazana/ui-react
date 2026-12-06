@@ -2,9 +2,11 @@ import { expect, test } from '@playwright/test'
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { build } from 'vite'
 
 // The workspace home: laptops and wider (64rem, 1024px, and up) always show the
-// summary rail beside the launcher; tablets and phones do not display the rail.
+// summary rail beside the launcher; tablets and phones do not display the rail
+// beside it but open the same cards from the header's Overview button.
 const styles = (name: string) => pathToFileURL(fileURLToPath(new URL(`../../src/styles/${name}`, import.meta.url))).href
 const tiles = Array.from({ length: 10 }, (_, index) => `<li><a class="ui-tile" href="#"><span class="ui-tile-art"></span><span class="ui-tile-label">App ${index + 1}</span></a></li>`).join('')
 const page = (columns: string) => `<!doctype html><html data-ui-theme="system"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
@@ -52,4 +54,55 @@ test.describe('workspace home layout', () => {
       }
     })
   }
+
+  // The real HomeRail: bundled from tests/browser/home-rail.fixture.tsx.
+  test('Overview button below 1024px opens the rail in a drawer; none from 1024px', async ({ page: browser }, info) => {
+    const dir = info.outputPath('home-rail')
+    mkdirSync(dir, { recursive: true })
+    await build({
+      configFile: false,
+      logLevel: 'silent',
+      define: { 'process.env.NODE_ENV': '"production"' },
+      build: {
+        outDir: dir, emptyOutDir: false, minify: false, modulePreload: false,
+        lib: { entry: fileURLToPath(new URL('./home-rail.fixture.tsx', import.meta.url)), formats: ['iife'], name: 'homeRail', fileName: () => 'home.js' },
+      },
+    })
+    const file = join(dir, 'home.html')
+    writeFileSync(file, `<!doctype html><html data-ui-theme="system"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="${styles('core.css')}"><link rel="stylesheet" href="${styles('workspace.css')}"><link rel="stylesheet" href="${styles('../components/Drawer/drawer.css')}"></head><body>
+<div class="ui-ws"><main class="ui-ws-main" id="workspace-main"><div class="ui-ws-content-body" id="workspace-home"></div></main></div>
+<script src="home.js"></script></body></html>`)
+    for (const width of [820, 390]) {
+      await browser.setViewportSize({ width, height: width > 500 ? 1180 : 844 })
+      await browser.goto(pathToFileURL(file).href)
+      const button = browser.getByRole('button', { name: 'Overview, 1 unread update' })
+      await expect(button, `Overview button at ${width}px`).toBeVisible()
+      await expect(button).toHaveAttribute('aria-expanded', 'false')
+      expect(await button.evaluate(element => element.closest('.ui-ws-home-actions') !== null)).toBe(true)
+      await expect(browser.getByRole('complementary', { name: 'Workspace summary' })).toHaveCount(0)
+      await button.click()
+      const drawer = browser.getByRole('dialog', { name: 'Workspace summary' })
+      await expect(drawer, `drawer at ${width}px`).toBeVisible()
+      await expect(button).toHaveAttribute('aria-expanded', 'true')
+      expect(await button.getAttribute('aria-controls')).toBe(await drawer.getAttribute('id'))
+      for (const name of ['Overview', 'Updates', 'Recent visits']) await expect(drawer.getByRole('heading', { name })).toBeVisible()
+      await drawer.evaluate(element => Promise.all(element.getAnimations().map(animation => animation.finished)))
+      const box = (await drawer.boundingBox())!
+      expect(box.x + box.width, `drawer inside the viewport at ${width}px`).toBeLessThanOrEqual(width + 1)
+      expect(await browser.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), `no sideways scroll at ${width}px`).toBeLessThanOrEqual(0)
+      await browser.keyboard.press('Escape')
+      await expect(drawer).toHaveCount(0)
+      await expect(button).toBeFocused()
+      await button.click()
+      await browser.getByRole('dialog', { name: 'Workspace summary' }).getByRole('link', { name: 'Close' }).click()
+      await expect(browser.getByRole('dialog')).toHaveCount(0)
+      await expect(button).toBeFocused()
+    }
+    await browser.setViewportSize({ width: 1280, height: 800 })
+    await browser.goto(pathToFileURL(file).href)
+    await expect(browser.getByRole('complementary', { name: 'Workspace summary' })).toBeVisible()
+    await expect(browser.locator('.ui-ws-home-overview')).toHaveCount(0)
+    await expect(browser.getByRole('button', { name: /Overview/ })).toHaveCount(0)
+  })
 })
