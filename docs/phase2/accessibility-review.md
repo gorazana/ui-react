@@ -42,7 +42,7 @@ Numbers below are conservative rectangle minima, to four decimal places for read
 
 ### WorkspaceLayout
 
-The light workspace combines the canonical `--ui-home-wash-1` (`#d6eeec`) and `--ui-home-wash-2` (`#e3e9fb`) radial washes over `--ui-canvas` (`#eceff3`). Its ink is `#0f172a` and muted text is `#475569`. Dark uses transparent washes, ink `#f1f5f9`, and muted text `#cbd5e1`.
+The light workspace combines the canonical `--ui-home-wash-1` (`#c9e9e4`) and `--ui-home-wash-2` (`#d9e0f8`) radial washes over `--ui-canvas` (`#eceff3`). Its ink is `#0f172a` and muted text is `#475569`. Dark uses transparent washes, ink `#f1f5f9`, and muted text `#cbd5e1`.
 
 | Text | Desktop light | Phone light | Desktop dark | Phone dark |
 |---|---:|---:|---:|---:|
