@@ -2,8 +2,8 @@
 version: alpha
 colors:
   primary: "#0b705e"
-  canvas: "#f8fafc"
-  surface: "#ffffff"
+  canvas: "#eceff3"
+  surface: "#f7f8fa"
   ink: "#0f172a"
   darkCanvas: "#0b1120"
   darkSurface: "#111827"
