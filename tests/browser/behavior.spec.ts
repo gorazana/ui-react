@@ -309,3 +309,41 @@ test('reduced motion disables repeating loading animation and overlay transition
   expect(durations.every(value => value <= 0.01), `Reduced-motion overlay durations: ${JSON.stringify(motion)}`).toBe(true)
   await guard.clean()
 })
+
+test('always show focus outline rings pointer-focused fields, selects and buttons', async ({ page, guard }, info) => {
+  const outline = (selector: string) => page.locator(selector).first().evaluate(element => {
+    const style = getComputedStyle(element)
+    return { style: style.outlineStyle, width: parseFloat(style.outlineWidth), focused: element === document.activeElement }
+  })
+  const setPreference = (enabled: boolean) => page.evaluate(on => {
+    if (on) document.body.dataset.uiFocusOutline = 'true'
+    else delete document.body.dataset.uiFocusOutline
+  }, enabled)
+  // Pointer only: a key press would switch Chromium to :focus-visible.
+  const expectRing = async (selector: string) => {
+    await page.locator(selector).first().click()
+    const result = await outline(selector)
+    expect(result.focused, selector).toBe(true)
+    expect(result.style, `${selector} shows the outline`).not.toBe('none')
+    expect(result.width, selector).toBeGreaterThan(0)
+  }
+  const button = 'button:not([disabled])'
+  await openFixture(page, info, 'field')
+  await setPreference(false)
+  await page.locator(button).first().click()
+  expect(await outline(button), 'Without the preference a clicked button keeps :focus-visible behaviour').toMatchObject({ style: 'none', focused: true })
+  await setPreference(true)
+  expect((await outline(button)).style, 'Turning the preference on rings the focused button').not.toBe('none')
+  await expectRing('input.ui-field:not([disabled])')
+  await expectRing(button)
+  await openFixture(page, info, 'select')
+  await setPreference(true)
+  await expectRing('#select-team')
+  // Choice wrappers ring themselves around their native input on pointer focus too.
+  await openFixture(page, info, 'checkbox')
+  await setPreference(true)
+  await page.locator('.ui-check input:not([disabled])').first().click()
+  const wrapper = await page.locator('.ui-check:has(input:focus)').evaluate(element => getComputedStyle(element).outlineStyle)
+  expect(wrapper, 'Focused checkbox wrapper shows the outline').not.toBe('none')
+  await guard.clean()
+})
