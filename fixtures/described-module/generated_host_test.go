@@ -1,7 +1,9 @@
 package describedmodule
 
 import (
+	"bytes"
 	"context"
+	"debug/buildinfo"
 	"encoding/json"
 	"os"
 	"os/exec"
@@ -37,12 +39,27 @@ func verifyGeneratedHost(t *testing.T) {
 	generatedHostCommand(t, linkedFixture, time.Minute, "tar", "-xf", archive)
 	fixtureVersion := generatedHostReactRequirement(t, linkedFixture)
 	t.Logf("committed linked fixture %s requires React Go module %s", revision, fixtureVersion)
-
-	core := generatedHostCommand(t, linkedFixture, 2*time.Minute, "go", "list", "-m", "-f", "{{.Dir}}", "github.com/gorazana/core")
-	core = strings.TrimSpace(core)
-	if core == "" {
-		t.Fatal("exact pinned Core checkout is unavailable")
+	fixtureMetadata := make(map[string][]byte)
+	for _, name := range []string{"go.mod", "go.sum"} {
+		fixtureMetadata[name], err = os.ReadFile(filepath.Join(linkedFixture, name))
+		if err != nil {
+			t.Fatal(err)
+		}
 	}
+
+	const coreModulePath = "github.com/gorazana/core"
+	var selectedCore struct {
+		Path, Version, Dir string
+		Replace            *json.RawMessage
+	}
+	selection := generatedHostCommand(t, linkedFixture, 2*time.Minute, "go", "list", "-mod=readonly", "-m", "-json", coreModulePath)
+	if err := json.Unmarshal([]byte(selection), &selectedCore); err != nil {
+		t.Fatal(err)
+	}
+	if selectedCore.Path != coreModulePath || selectedCore.Version == "" || selectedCore.Dir == "" || selectedCore.Replace != nil {
+		t.Fatalf("exact published Core selection is unavailable: %+v", selectedCore)
+	}
+	core := selectedCore.Dir
 	if _, err := os.Stat(filepath.Join(core, "cmd", "gorazana")); err != nil {
 		t.Fatalf("pinned Core source is not an installable checkout: %v", err)
 	}
@@ -55,12 +72,32 @@ func verifyGeneratedHost(t *testing.T) {
 	}
 	t.Setenv("GOBIN", bin)
 	t.Setenv("PATH", bin+string(os.PathListSeparator)+os.Getenv("PATH"))
-	generatedHostCommand(t, linkedFixture, 4*time.Minute, "go", "install", "github.com/gzuidhof/tygo@v0.2.21")
+	generatedHostCommand(t, root, 4*time.Minute, "go", "install", "github.com/gzuidhof/tygo@v0.2.21")
 	if _, err := os.Stat(filepath.Join(bin, "tygo")); err != nil {
 		t.Fatalf("pinned tygo executable missing: %v", err)
 	}
-	cli := filepath.Join(root, "gorazana-cli")
-	generatedHostCommand(t, linkedFixture, 5*time.Minute, "go", "build", "-o", cli, "github.com/gorazana/core/cmd/gorazana")
+	// Install the exact published CLI with its own dependency graph. Building
+	// it inside the fixture would require CLI-only sums that go mod tidy
+	// correctly removes from this library module.
+	generatedHostCommand(t, root, 5*time.Minute, "go", "install", coreModulePath+"/cmd/gorazana@"+selectedCore.Version)
+	cli := filepath.Join(bin, "gorazana")
+	cliBuild, err := buildinfo.ReadFile(cli)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if cliBuild.Path != coreModulePath+"/cmd/gorazana" || cliBuild.Main.Path != coreModulePath || cliBuild.Main.Version != selectedCore.Version || cliBuild.Main.Replace != nil {
+		t.Fatalf("CLI build identity differs from selected published Core: %+v", cliBuild.Main)
+	}
+	t.Logf("published Core CLI %s@%s", cliBuild.Main.Path, cliBuild.Main.Version)
+	for name, want := range fixtureMetadata {
+		actual, err := os.ReadFile(filepath.Join(linkedFixture, name))
+		if err != nil {
+			t.Fatal(err)
+		}
+		if !bytes.Equal(actual, want) {
+			t.Fatalf("CLI preparation changed committed fixture %s", name)
+		}
+	}
 	host := filepath.Join(root, "a4describedhost")
 	// Only the real generated application can satisfy the module route-capture
 	// and finalized-registry contracts. Skip its initial frontend build, not
