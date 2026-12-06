@@ -142,10 +142,14 @@ jobs:
           go-version: '1.26.11'
       - run: npm ci --no-audit --no-fund
       - name: Verify typed Go catalogue and generated contract drift
+        env:
+          APP_KEY: '0123456789abcdef0123456789abcdef'
         run: |
+          set -euo pipefail
           go test -count=1 ./...
           go vet ./...
-          go run ./cmd/generate-contract --check
+          go run ./cmd/generate-contract --check 2>&1 | tee test-results/install/contract-drift.log
+          grep -Eq '^Verified 13 pages and [1-9][0-9]* renderer types\.$' test-results/install/contract-drift.log
       - name: Verify the described module against this published kit revision
         env:
           GORAZANA_UI_REACT_CLIENT_MANIFEST: ${{ github.workspace }}/dist/renderers/generated/manifest.json

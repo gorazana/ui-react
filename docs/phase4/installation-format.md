@@ -26,11 +26,17 @@ types during startup. C1 should carry forward those exact npm artifact bytes.
 
 ## Module workspace bindings
 
-The existing `module.json` field `"ui": { "react": [] }` is sufficient
-for ordinary described pages. Legacy modules may omit `ui` as before. Where
-`ui` is declared, the selected kit must be present. For a workspace named
-`admin/Board`, set `"ui": { "react": ["admin/Board"] }`, then generate these
-two files relative to the module root.
+Core module metadata uses schema 2. Ordinary described pages declare
+`"ui": { "pages": true }` and need no special files. A module with no UI may
+omit `ui`. For a React workspace named `admin/Board`, declare
+`"ui": { "special": { "react": ["admin/Board"] } }`, then generate these
+two files relative to the module root. `pages` and `special` may coexist.
+Specials for another kit do not select a React workspace. Schema 1 and the
+replaced `ui.react` shape are rejected; there is no alternate reader.
+
+The installer manifest and per-module binding formats retain their independent
+schema 1. The Core schema-2 migration does not change the UI wire schemas,
+plugin identities or binding digests.
 
 - `ui/react/manifest.json` matches `@gorazana/ui-react/module-binding.schema.json`.
   It has schema `1`, kit `react` and a `pages` object with exactly the declared
@@ -84,6 +90,12 @@ module sync. Its resolver deduplicates React, React DOM and Inertia.
 | `ui/generated/application.ts` or `.tsx` | C1-generated Inertia application bootstrap, host adapter and app decoder composition. |
 | `ui/generated/*` and `internal/uiassets/*` contract outputs | C1-generated concrete app wire contracts and lookup used by the host adapter. |
 | Each path in `install.json`'s `assets` | Installed package assets mapped to the existing `/brand/icons/` or `/brand/identity/` Go static routes. |
+
+The generated bootstrap calls `configureUI(app)` after binding that
+application's module registry and before executing its contributed routes.
+The helper calls `uihttp.Configure(app, ...)`; module finalization precedes
+`uihttp.Finalize(app)`. The cohort bootstrap owner supplies these calls and the
+final provider-selection sequence.
 
 The UI lock should be a one-document versioned record with these fields.
 

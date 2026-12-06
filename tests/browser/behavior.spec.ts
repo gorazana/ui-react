@@ -270,7 +270,7 @@ test('palette and Help search expose real fetched results and usable keyboard fo
   await expect(opener).toBeFocused()
   await openFixture(page, info, 'help-search')
   const helpQuery = page.getByRole('searchbox')
-  await helpQuery.fill('workspace')
+  await helpQuery.fill('start')
   await helpQuery.press('Enter')
   await expect(page.getByText('Getting started', { exact: true })).toBeVisible()
   await audit(page, info, 'help-search-results')

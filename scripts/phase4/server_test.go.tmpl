@@ -7,7 +7,7 @@ import (
 	__BOOTSTRAP_IMPORT__
 
 	"github.com/gorazana/core/authz"
-	"github.com/gorazana/core/contracts"
+	"github.com/gorazana/core/contracts/security"
 	"github.com/gorazana/core/http/featuretest"
 	defenderseeders "github.com/gorazana/defender/database/seeders"
 )
@@ -20,20 +20,20 @@ func TestPhase4BrowserServer(t *testing.T) {
 		t.Skip("started only by the Phase 4 browser acceptance runner")
 	}
 	app := featuretest.BrowserFixture(t, bootstrap.Setup)
-	if !featuretest.ModuleInstalled("access") {
+	if !featuretest.ModuleInstalled(app, "access") {
 		t.Fatal("Phase 4 browser acceptance requires an ordinary Defender installation")
 	}
 	switch os.Getenv("GORAZANA_PHASE4_MODE") {
 	case "installed":
-		if !featuretest.ModuleInstalled("described_fixture") {
+		if !featuretest.ModuleInstalled(app, "described_fixture") {
 			t.Fatal("install the published described fixture through gorazana add first")
 		}
 		// The described fixture declares its Gate ability without bootstrapping
 		// identities or grants. Persist that one catalogue entry through Core,
 		// then apply Defender's normal explicit administrator grants.
-		if err := authz.SeedPermissions([]contracts.PermissionDefinition{{
-			Name: "described_fixture.records.view", Module: "described_fixture",
-			Description: "Read the synthetic fixture records.",
+		if err := authz.SeedPermissions("described_fixture", []security.Permission{{
+			Name: "described_fixture.records.view", Label: "described_fixture.permissions.records_view",
+			Available: security.InstallationOnly,
 		}}); err != nil {
 			t.Fatal(err)
 		}
@@ -41,7 +41,7 @@ func TestPhase4BrowserServer(t *testing.T) {
 			t.Fatal(err)
 		}
 	case "removed":
-		if featuretest.ModuleInstalled("described_fixture") {
+		if featuretest.ModuleInstalled(app, "described_fixture") {
 			t.Fatal("remove described_fixture through gorazana remove first")
 		}
 	default:
