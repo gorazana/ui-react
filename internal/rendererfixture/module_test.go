@@ -39,7 +39,7 @@ func TestRegisteredFixtureUsesOnlyItsApplicationPoints(t *testing.T) {
 		t.Fatal("fixture descriptor is not installed")
 	}
 	metadata := installed.Manifest()
-	if metadata.Schema != 2 || metadata.Key != "fixture" || metadata.Core != "^0.8.0" || !metadata.UI.Pages {
+	if metadata.Schema != 2 || metadata.Key != "fixture" || metadata.Core != "^0.9.0" || !metadata.UI.Pages {
 		t.Fatalf("fixture descriptor does not declare its described pages: %+v", metadata)
 	}
 	pages := ui.Pages.ByOwner(modules, "fixture")
@@ -50,7 +50,7 @@ func TestRegisteredFixtureUsesOnlyItsApplicationPoints(t *testing.T) {
 	for _, permission := range security.Declarations.ByOwner(modules, "fixture") {
 		permissions = append(permissions, ui.PermissionID(permission.Name))
 	}
-	wantPermissions := []ui.PermissionID{"fixture.read", "fixture.write", "fixture.export", "fixture.archive"}
+	wantPermissions := []ui.PermissionID{"fixture.records.read", "fixture.records.write", "fixture.records.export", "fixture.records.archive"}
 	if !reflect.DeepEqual(permissions, wantPermissions) || !reflect.DeepEqual(input.Permissions, wantPermissions) {
 		t.Fatalf("permission declarations or compiler inputs changed: %v / %v", permissions, input.Permissions)
 	}

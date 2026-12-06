@@ -4,7 +4,7 @@ go 1.26.11
 
 require (
 	github.com/goravel/framework v1.18.0
-	github.com/gorazana/core v0.8.0
+	github.com/gorazana/core v0.8.2-0.20261206211631-eeb6cbaa2ea7
 )
 
 require (

@@ -3,7 +3,7 @@
   "key": "fixture",
   "package": "github.com/gorazana/ui-react",
   "version": "1.0.0",
-  "core": "^0.8.0",
+  "core": "^0.9.0",
   "title": "Renderer contract fixtures",
   "summary": "Described pages that exercise the React renderer contract.",
   "ui": {

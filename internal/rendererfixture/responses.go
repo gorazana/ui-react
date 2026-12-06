@@ -200,7 +200,7 @@ func snapshot(p *ui.CompiledPage, document ui.SchemaDocument, key string, empty 
 		Named:    []ui.NamedActionControl{},
 	}
 	// This synthetic directory operator has precisely these four fixture permissions.
-	grants := map[ui.PermissionID]bool{"fixture.read": true, "fixture.write": true, "fixture.export": true, "fixture.archive": true}
+	grants := map[ui.PermissionID]bool{"fixture.records.read": true, "fixture.records.write": true, "fixture.records.export": true, "fixture.records.archive": true}
 	if !grants[p.Policy().Permission] {
 		return nil, fmt.Errorf("fixture actor cannot view %s", key)
 	}

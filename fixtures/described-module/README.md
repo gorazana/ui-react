@@ -7,7 +7,7 @@ rows, search and page-number controls using the kit Go contract. The package
 has no page-specific TypeScript or CSS. Its schema-2 manifest declares
 `"ui": { "pages": true }` without kit-specific special pages.
 
-The Step-5 Core compatibility range is `core: "^0.8.0"`, matching the kit
+The Core compatibility range is `core: "^0.9.0"`, matching the kit
 installer. `Module()` embeds these exact manifest bytes in `module.New`.
 The provider contributes pages, permission declarations, routes, route keys
 and the owner catalogue through their typed points with `module.For(app, Key)`.
@@ -33,8 +33,9 @@ gorazana add "github.com/gorazana/ui-react/fixtures/described-module@$KIT_SHA"
 
 The package's `Module()` is the explicit bootstrap descriptor. Use the app's
 approved test identity provider and grant its test actor
-`described_fixture.records.view`. The module registers the permission through
-Core Gate and performs no grant or identity bootstrap.
+`described_fixture.records.view`. The module only declares the permission
+(`security.Declarations`); the host's `security.Permissions` port decides
+access. It registers no Gate ability and performs no grant or identity bootstrap.
 
 Visit `/described_fixture/records` as the test actor. The Inertia page uses
 `kit/DescribedPage` and sends the complete response under `props.ui`. The host
@@ -57,11 +58,11 @@ published Core candidate; a focused source test does not claim that proof.
 `TestInstalledModuleBootCompilesDescribedList` registers the module's provider
 and exact route with the Core registry, finalizes Core startup inputs and
 compiles the installed React client manifest against its Go descriptions.
-The test uses `fakes.App`'s real isolated container with route/Gate registration
+The test uses `fakes.App`'s real isolated container with route registration
 doubles, then the real Core compiler and application-bound `uihttp.Adapter`.
 It checks that pages and permission declarations do not appear in a second
-application. `TestPermissionCheckerUsesOwningApplication` verifies independent
-host grants and fail-closed resolution. The compiler test loads the kit's
+application. `TestHostSecurityPermissionsDecideFixtureAccess` verifies independent
+host grants through Core's security fake (`fakes.Security`). The compiler test loads the kit's
 generated source manifest relative to
 this repository by default. Set `GORAZANA_UI_REACT_CLIENT_MANIFEST` to an
 absolute path to exercise the bytes from an installed npm package.

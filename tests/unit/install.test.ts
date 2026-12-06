@@ -9,7 +9,7 @@ import { createRegistrySource, discoverReactSpecials, workspaceShim } from '../.
 const digest = '6f'.repeat(32)
 const client = {
   kitId: 'gorazana.react',
-  buildId: '0.2.0',
+  buildId: '0.3.0',
   contractDigest: digest,
   schemaVersions: [1, 2],
   types: manifestBase.plugins.map(plugin => ({ ref: plugin.typeRefs[0], family: 'page', optionsContract: digest })),
@@ -57,7 +57,7 @@ describe('React install manifest', () => {
     expect(manifest.schemaVersions).toEqual([1, 2])
     expect(manifest.go.package).toBe('github.com/gorazana/ui-react/contract')
     expect(manifest.inertiaComponent).toBe('kit/DescribedPage')
-    expect(manifest.core).toBe('^0.8.0')
+    expect(manifest.core).toBe('^0.9.0')
   })
 
   it('rejects unknown fields, unsupported majors, changed paths and mismatched contract identities', () => {
