@@ -31,9 +31,9 @@
   },
   "tokens": {
     "repository": "gorazana/core",
-    "commit": "784c7511e1cb3638c576a001c7e727b19a134fb8",
+    "commit": "fe802763ae45cec77f095a6d6a901830160df905",
     "path": "resources/brand/styles/source/tokens.source.json",
-    "sha256": "4273913fc368ed00a84faffb83d235f5160418406a83556761d76b9a98b7c877"
+    "sha256": "1da58a68f26787b456fa4e84bb90b5565665324bd20425a448b615d0a89421c5"
   },
   "assets": [
     {

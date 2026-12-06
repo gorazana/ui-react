@@ -113,7 +113,7 @@ Additional checked source:
 ### Actual visual values to preserve
 
 - **Default palette:** `studio`. Seven named palettes exist: studio, indigo, teal, green, rose, amber, slate.
-- **Light default:** canvas `#f8fafc`, surface `#ffffff`, ink `#0f172a`, muted `#475569`, brand/accent `#0b705e`; shell chrome `#134e4a` with deep top bar `#042f2e`. **Dark:** canvas `#0b1120`, surface `#111827`, ink `#f1f5f9`, muted `#cbd5e1`, accent `#6ee3c5`, brand fill still `#0b705e`; chrome `#162038`/deep `#0b1226`.
+- **Light default:** canvas `#eceff3`, surface `#f7f8fa`, ink `#0f172a`, muted `#475569`, brand/accent `#0b705e`; shell chrome `#134e4a` with deep top bar `#042f2e`. **Dark:** canvas `#0b1120`, surface `#111827`, ink `#f1f5f9`, muted `#cbd5e1`, accent `#6ee3c5`, brand fill still `#0b705e`; chrome `#162038`/deep `#0b1226`.
 - **Typography:** Segoe UI Variable/Segoe UI/system sans stack; body `.875rem`, larger body `1rem`, small `.8125rem`, caption `.75rem`, title `1.125rem`, heading `1.5rem`, display `2.25rem`; mono Cascadia/SFMono/Consolas stack. Preserve the system type direction.
 - **Geometry:** top bar `3.75rem`; sidebar `15rem`, collapsed `4.5rem`; mobile sidebar `19rem` capped `88vw`; content max `80rem`; control radius `.375rem`, panel `.5rem`, card `.875rem`, tile `1.125rem`; touch target `44px`.
 - **Densities:** source provides **compact, standard and comfortable**, despite README mentioning only compact/comfortable. Generated root default is compact; `applyDisplayPreferences` defaults unknown/missing account density to standard. Control heights are 2rem / 2.25rem / 2.75rem respectively, with corresponding padding/gutter scales. Gallery must preserve all three.
