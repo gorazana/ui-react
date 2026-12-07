@@ -1,6 +1,7 @@
 import type { SharedProps } from '../types/page'
 import { currentToken } from './csrf'
 import routes from '../routes.generated'
+import { hasPersonalState } from './personal'
 
 let account = ''
 let sizes: Record<string, number> = {}
@@ -10,7 +11,7 @@ const allowed = new Set([10, 25, 50, 100])
 
 /** Replace the preference scope at every page boundary, including sign-out. */
 export function syncTablePreferences(shell: SharedProps['shell'] | undefined) {
-  account = shell?.actor?.id ? [shell.realm, shell.tenant?.id ?? '', shell.actor.id].join(':') : ''
+  account = shell?.actor && hasPersonalState(shell) ? [shell.realm, shell.tenant?.id ?? '', shell.actor.id].join(':') : ''
   sizes = shell?.settings?.tablePageSizes ?? {}
   columns = shell?.settings?.tableColumns ?? {}
 }

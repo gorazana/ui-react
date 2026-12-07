@@ -19,8 +19,9 @@ acceptance are tracked in [the Step-5 handoff](../../docs/phase4/A4-STEP5.md).
 
 Use [the C1 integration guide](../../docs/phase4/C1-HANDOFF.md) and its pinned
 CLI, Core and kit revisions. The nested fixture requires
-`github.com/gorazana/ui-react v0.0.0-20261130181142-cfce4e09611b`, the published
-contract foundation. The selected kit installer must resolve the root Go module
+`github.com/gorazana/ui-react v0.2.2-0.20261207075022-d45370263ce1`, a published
+kit revision of the Core v0.9 cohort (the older contract foundation pin
+`cfce4e0` fails with "@gorazana/ui-react requires ^0.8.0; selected 0.9.0"). The selected kit installer must resolve the root Go module
 to its newer selected kit commit and record that exact commit alongside the
 JavaScript dependency lock. Verify both resolved revisions are identical; the
 fixture’s minimum dependency does not override the selected kit revision. To install this module from the

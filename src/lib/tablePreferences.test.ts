@@ -49,3 +49,20 @@ it('persists column visibility without crossing account or tenant scope', async 
   syncTablePreferences(shell('1'))
   expect(preferredColumns('/people#directory')).toEqual(['birth_date'])
 })
+
+// ADR-23 R59.9: a support session's shell actor id is "" (or 0): no
+// personal table preference is read from storage or posted.
+it('keeps a support session (empty actor id) on read-only defaults', async () => {
+  const request = vi.fn().mockResolvedValue(new Response('{}', { status: 200, headers: { 'content-type': 'application/json' } }))
+  vi.stubGlobal('fetch', request)
+  for (const id of ['', '0']) {
+    syncTablePreferences(shell(id, 'tenant', 'a', { '/people': 50 }))
+    expect(preferredPageSize('/people')).toBeUndefined()
+    await savePageSize('/people', 100)
+    await saveColumns('/people', ['name'])
+    expect(preferredPageSize('/people')).toBeUndefined()
+    expect(preferredColumns('/people')).toBeUndefined()
+  }
+  expect(request).not.toHaveBeenCalled()
+  expect(localStorage.length).toBe(0)
+})

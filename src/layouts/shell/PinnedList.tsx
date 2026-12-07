@@ -5,6 +5,7 @@ import { Glyph } from '../../components/Glyph'
 import { NavCount } from './NavCount'
 import type { ShellView } from '../../types/generated'
 import { submitWithInertia } from '../../lib/navigation'
+import { hasPersonalState } from '../../lib/personal'
 
 /** Sidebar limit (UX-W1-04); the server sends at most this many too. */
 export const PINNED_LIMIT = 6
@@ -18,6 +19,8 @@ export const PINNED_LIMIT = 6
 export function PinnedList({ shell, csrf }: { shell: ShellView; csrf: string }) {
   const primary = new Set((shell.primary ?? []).map((app) => app.key))
   const pinned = (shell.pinned ?? []).filter((app) => !primary.has(app.key)).slice(0, PINNED_LIMIT)
+  // A support session's shell lists the default pins read-only (ADR-23 R59.9).
+  const personal = hasPersonalState(shell)
   return (
     <section className="ui-ws-pinned" aria-labelledby="pinned-heading">
       <h2 className="ui-ws-nav-heading" id="pinned-heading">
@@ -36,7 +39,7 @@ export function PinnedList({ shell, csrf }: { shell: ShellView; csrf: string }) 
                 <span className="ui-ws-nav-label">{app.name}</span>
                 <NavCount count={app.badge} />
               </Link>
-              <form className="ui-pin-form" method="post" onSubmit={submitWithInertia} action={routes.workspace.pins.store.url()}>
+              {personal && <form className="ui-pin-form" method="post" onSubmit={submitWithInertia} action={routes.workspace.pins.store.url()}>
                 <input type="hidden" name="_token" value={csrf} />
                 <input type="hidden" name="app" value={app.key} />
                 <input type="hidden" name="action" value="unpin" />
@@ -44,7 +47,7 @@ export function PinnedList({ shell, csrf }: { shell: ShellView; csrf: string }) 
                 <button className="ui-pin-button" type="submit" aria-label={t('core.unpin_name', { name: app.name })} data-tip={t('core.unpin_name', { name: app.name })}>
                   <Glyph name="pin-filled" />
                 </button>
-              </form>
+              </form>}
             </li>
           ))}
         </ul>
