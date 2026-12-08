@@ -23,7 +23,9 @@ const app = (key: string, extra: Partial<ShellAppView> = {}): ShellAppView => ({
   ...extra,
 })
 
+// A signed-in account: it has personal state, so pins carry unpin forms.
 const shellWith = (overrides: Partial<ShellView> = {}): ShellView => ({
+  actor: { id: '41', name: 'Ada Lovelace', email: 'ada@example.test', initials: 'AL' },
   realm: 'tenant',
   canSwitch: false,
   canViewHome: true,
@@ -106,6 +108,16 @@ describe('Sidebar', () => {
     expect(form.querySelector('input[name="app"]')).toHaveValue('directory')
     expect(form.querySelector('input[name="action"]')).toHaveValue('unpin')
     expect(form.querySelector('input[name="return"]')).toHaveValue('/dashboard')
+  })
+
+  it('lists the pins of a shell without personal state read-only', () => {
+    for (const actor of [undefined, { id: '', name: 'Operator', email: '', initials: 'O' }]) {
+      const { unmount } = renderSidebar(shellWith({ actor }))
+      const pinned = screen.getByRole('region', { name: 'Pinned' })
+      expect(within(pinned).getByRole('link', { name: 'Directory' })).toHaveAttribute('href', '/directory')
+      expect(within(pinned).queryByRole('button', { name: /^Unpin/ })).toBeNull()
+      unmount()
+    }
   })
 
   it('does not repeat a pinned primary entry under Pinned', () => {

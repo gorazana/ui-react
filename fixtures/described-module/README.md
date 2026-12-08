@@ -56,17 +56,19 @@ identity, and constructs the real registry to validate the selected Core
 compatibility. The full CLI installation proof follows the coordinated
 published Core candidate; a focused source test does not claim that proof.
 
-`TestInstalledModuleBootCompilesDescribedList` registers the module's provider
-and exact route with the Core registry, finalizes Core startup inputs and
-compiles the installed React client manifest against its Go descriptions.
-The test uses `fakes.App`'s real isolated container with route registration
-doubles, then the real Core compiler and application-bound `uihttp.Adapter`.
-It checks that pages and permission declarations do not appear in a second
-application. `TestHostSecurityPermissionsDecideFixtureAccess` verifies independent
-host grants through Core's security fake (`fakes.Security`). The compiler test loads the kit's
-generated source manifest relative to
-this repository by default. Set `GORAZANA_UI_REACT_CLIENT_MANIFEST` to an
-absolute path to exercise the bytes from an installed npm package.
+`TestInstalledModuleBootCompilesDescribedList` creates an application with
+the fixture's published Core CLI, installs the Core-selected React kit, adds
+this fixture from its committed Git archive and runs
+`testdata/generated_host_test.go` inside that application: the real
+providers, router, `Finalize` and `Boot`, then the Core compiler and
+`uihttp.Adapter` on the selected kit's client manifest. That manifest is
+`src/renderers/generated/manifest.json` of the kit Go module at the commit
+recorded in the application's UI lock; the npm package publishes these bytes
+as `client-manifest.json`. Set `GORAZANA_UI_REACT_CLIENT_MANIFEST` to the
+absolute path of an installed package's manifest to require that it is
+byte-identical (CI passes the package it just built).
+`TestHostSecurityPermissionsDecideFixtureAccess` verifies independent
+host grants through Core's security fake (`fakes.Security`).
 
 For source-only development checks, use a disposable Go workspace replacement
 pointing at the same kit candidate source. The generated-app acceptance proof

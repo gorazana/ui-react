@@ -117,6 +117,7 @@ func verifyGeneratedHost(t *testing.T) {
 		t.Fatalf("linked fixture changed immutable UI identity: before %+v, after %+v", before, after)
 	}
 	t.Logf("Core-selected UI after add: Go %s, npm commit %s", after.Go.Version, after.NPM.Commit)
+	clientManifest := generatedHostClientManifest(t, host, after)
 
 	assertionSource, err := os.ReadFile(filepath.Join(linkedFixture, "testdata", "generated_host_test.go"))
 	if err != nil {
@@ -129,8 +130,54 @@ func verifyGeneratedHost(t *testing.T) {
 	if err := os.WriteFile(filepath.Join(directory, "installed_test.go"), assertionSource, 0644); err != nil {
 		t.Fatal(err)
 	}
+	t.Setenv("GORAZANA_UI_REACT_CLIENT_MANIFEST", clientManifest)
 	generatedHostCommand(t, host, 10*time.Minute, "go", "test", "-count=1",
 		"-run", "^TestGeneratedInstalledModuleBootCompilesDescribedList$", "./tests/described")
+}
+
+// generatedHostClientManifest returns the client manifest of the exact kit
+// revision the generated host selected: the Go module source at the UI lock's
+// commit, whose src/renderers/generated/manifest.json the npm package
+// publishes byte for byte as client-manifest.json (scripts/package-assets.mjs).
+// The installed module's kit contract is compiled against these bytes. A
+// manifest supplied through GORAZANA_UI_REACT_CLIENT_MANIFEST (CI passes the
+// package it just built) must be an absolute path to the same bytes.
+func generatedHostClientManifest(t *testing.T, host string, identity generatedHostUIIdentity) string {
+	t.Helper()
+	var selected struct {
+		Path, Version, Dir string
+		Replace            *json.RawMessage
+		Origin             struct{ Hash string }
+	}
+	output := generatedHostCommand(t, host, 2*time.Minute, "go", "list", "-mod=readonly", "-m", "-json", identity.Go.Module)
+	if err := json.Unmarshal([]byte(output), &selected); err != nil {
+		t.Fatal(err)
+	}
+	if selected.Path != identity.Go.Module || selected.Version != identity.Go.Version || selected.Dir == "" || selected.Replace != nil {
+		t.Fatalf("generated host's React Go module differs from its UI lock %+v: %+v", identity.Go, selected)
+	}
+	if selected.Origin.Hash != "" && selected.Origin.Hash != identity.NPM.Commit {
+		t.Fatalf("generated host's React Go module commit %s differs from the npm commit %s", selected.Origin.Hash, identity.NPM.Commit)
+	}
+	published := filepath.Join(selected.Dir, "src", "renderers", "generated", "manifest.json")
+	want, err := os.ReadFile(published)
+	if err != nil {
+		t.Fatalf("selected kit %s has no published client manifest: %v", selected.Version, err)
+	}
+	if supplied := os.Getenv("GORAZANA_UI_REACT_CLIENT_MANIFEST"); supplied != "" {
+		if !filepath.IsAbs(supplied) {
+			t.Fatalf("GORAZANA_UI_REACT_CLIENT_MANIFEST must be an absolute path: %q", supplied)
+		}
+		got, err := os.ReadFile(supplied)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if !bytes.Equal(got, want) {
+			t.Fatalf("supplied client manifest %s differs from the generated host's selected kit %s (commit %s)", supplied, selected.Version, identity.NPM.Commit)
+		}
+	}
+	t.Logf("client manifest of the selected kit %s: %s", selected.Version, published)
+	return published
 }
 
 type generatedHostUIIdentity struct {
