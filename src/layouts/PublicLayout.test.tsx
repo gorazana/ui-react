@@ -49,16 +49,17 @@ it('the branded frame follows the system colour scheme and draws the brand artwo
   delete document.documentElement.dataset.uiTheme
 })
 
-it('on a tenant host the tenant name and logo lead, the product stays in the panel footer', () => {
+it('on a tenant host the tenant name leads beside the product mark, the product stays in the panel footer', () => {
   const v = render(
-    <PublicLayout branding={{ ...branding, tenant: { name: 'Northwind', logoUrl: '/tenant-logo?v=1' } }}>
+    <PublicLayout branding={{ ...branding, tenant: { name: 'Northwind' } }}>
       <p>Form</p>
     </PublicLayout>,
   )
   const panel = v.container.querySelector('.ui-auth-brand') as HTMLElement
   expect(panel).toHaveAttribute('data-tenant')
-  expect(panel.querySelector('.ui-auth-logo img')).toHaveAttribute('src', '/tenant-logo?v=1')
-  expect(panel.querySelector('img.ui-auth-mark')).toBeNull()
+  // host_tenant carries no logo until the shell's brand settings (ADR-23 R60.6).
+  expect(panel.querySelector('.ui-auth-logo')).toBeNull()
+  expect(panel.querySelector('img.ui-auth-mark')).toHaveAttribute('src', '/brand/identity/mark.svg')
   expect(screen.getByRole('link', { name: 'Northwind home' })).toHaveTextContent('Northwind')
   expect(panel.querySelector('.ui-auth-brand-footer')).toHaveTextContent('Product')
   v.unmount()
