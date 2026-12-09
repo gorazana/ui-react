@@ -160,6 +160,17 @@ describe('Dock', () => {
       .toEqual(['Reports', 'Directory'])
   })
 
+  it('lists a support session\'s default pins without unpin forms (empty actor id)', () => {
+    const pinned = [app('reports', 'Reports'), app('directory', 'Directory')]
+    const shell = makeShell({ pinned, dock: pinned, actor: { id: '', name: 'Operator', email: '', initials: 'O' } })
+    const { container } = render(<PinnedList shell={shell} csrf="synthetic-token" />)
+    expect(within(screen.getByRole('region', { name: 'Pinned' })).getAllByRole('link').map(link => link.textContent))
+      .toEqual(['Reports', 'Directory'])
+    expect(container.querySelector('form.ui-pin-form')).toBeNull()
+    expect(screen.queryByRole('button', { name: /^Unpin/ })).toBeNull()
+    renderDock(shell)
+  })
+
   it('draws the grip and bar with one continuous flat-crested outline', () => {
     const { container } = renderDock()
     const surface = container.querySelector('.ui-ws-dock-surface')!

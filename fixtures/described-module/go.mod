@@ -4,8 +4,8 @@ go 1.26.11
 
 require (
 	github.com/goravel/framework v1.18.0
-	github.com/gorazana/core v0.8.0
-	github.com/gorazana/ui-react v0.0.0-20261130181142-cfce4e09611b
+	github.com/gorazana/core v0.8.3-0.20261209022815-f0229267ed61
+	github.com/gorazana/ui-react v0.2.2-0.20261207075022-d45370263ce1
 	golang.org/x/mod v0.41.0
 )
 

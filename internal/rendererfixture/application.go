@@ -174,7 +174,7 @@ func Application(manifest ui.Manifest) ui.Application {
 		Types:          kit.Types(),
 		ClientManifest: manifest,
 		Modules:        []ui.Module{{ID: "fixture", Version: "1.0.0", Resources: []ui.Resource{r}}},
-		Permissions:    []ui.PermissionID{"fixture.read", "fixture.write", "fixture.export", "fixture.archive"},
+		Permissions:    []ui.PermissionID{"fixture.records.read", "fixture.records.write", "fixture.records.export", "fixture.records.archive"},
 		Routes:         routes,
 	}
 }

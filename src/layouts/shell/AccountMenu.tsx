@@ -9,6 +9,7 @@ import { Glyph } from '../../components/Glyph'
 import { LanguageSwitch } from '../../components/LanguageSwitch'
 import { toast } from '../../components/Toaster'
 import type { ShellView } from '../../types/generated'
+import { hasPersonalState } from '../../lib/personal'
 
 export interface AccountMenuProps {
   shell: ShellView
@@ -81,7 +82,8 @@ export function AccountMenu({ shell, csrf }: AccountMenuProps) {
           </div>
         </div>
 
-        <div className="ui-theme-switch" role="group" aria-label={t('core.theme')}>
+        {/* The theme is a personal setting: a support session has none (ADR-23 R59.9). */}
+        {hasPersonalState(shell) && <div className="ui-theme-switch" role="group" aria-label={t('core.theme')}>
           {themes.map((item) => (
             <button
               key={item.value}
@@ -94,7 +96,7 @@ export function AccountMenu({ shell, csrf }: AccountMenuProps) {
               <span>{t(item.label)}</span>
             </button>
           ))}
-        </div>
+        </div>}
 
         <LanguageSwitch className="ui-ws-menu-language" />
         {account && <Link className="ui-menu-item" href={account.url({})} aria-current={shell.active === 'account' ? 'page' : undefined}>

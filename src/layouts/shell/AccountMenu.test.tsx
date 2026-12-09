@@ -26,3 +26,17 @@ it('uses the uploaded image in both account menu sizes with load-failure fallbac
   expect(container.querySelectorAll('.ui-avatar img')).toHaveLength(0)
   expect([...container.querySelectorAll('.ui-avatar')].map((avatar) => avatar.textContent)).toEqual(['AL', 'AL'])
 })
+
+it('renders a support session (empty actor id) without the theme switch or any write', () => {
+  const request = vi.fn()
+  vi.stubGlobal('fetch', request)
+  const shell: ShellView = {
+    actor: { id: '', name: 'Operator', email: '', initials: 'O' }, realm: 'tenant', canSwitch: false, canViewHome: true, active: 'home', sidebarCollapsed: false, returnPath: '/dashboard',
+    settings: { theme: 'light', density: 'comfortable', showDock: true, showPinned: true, reduceMotion: false, dockApps: 3, columns: 4, tileSize: 'comfortable', tileLabels: true, homeApps: 8, arrange: true, showOverview: true, showUpdates: true, showRecent: true },
+  }
+  const { container, getByText } = render(<AccountMenu shell={shell} csrf="test" />)
+  expect(getByText('Operator', { selector: '.ui-ws-user-card-name' })).toBeInTheDocument()
+  expect(container.querySelector('.ui-theme-switch')).toBeNull()
+  expect(request).not.toHaveBeenCalled()
+  vi.unstubAllGlobals()
+})

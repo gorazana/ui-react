@@ -1,14 +1,13 @@
 package describedmodule
 
 import (
-	"context"
 	"os"
 	"reflect"
 	"testing"
 
 	"github.com/goravel/framework/contracts/foundation"
-	"github.com/gorazana/core/contracts"
-	"github.com/gorazana/core/kernel/errs"
+	"github.com/gorazana/core/contracts/security"
+	"github.com/gorazana/core/kernel/scope"
 	"github.com/gorazana/core/module"
 	"github.com/gorazana/core/module/manifest"
 	"github.com/gorazana/core/providers"
@@ -27,7 +26,7 @@ func TestManifestPassesSelectedCorePreflight(t *testing.T) {
 		t.Fatal(err)
 	}
 	descriptor := Module()
-	if spec.Core != "^0.8.0" || !reflect.DeepEqual(descriptor.Manifest(), spec) {
+	if spec.Core != "^0.9.0" || !reflect.DeepEqual(descriptor.Manifest(), spec) {
 		t.Fatalf("embedded schema-2 descriptor differs from the installer manifest: %+v; %+v", descriptor.Manifest(), spec)
 	}
 	goMod, err := os.ReadFile("go.mod")
@@ -61,44 +60,25 @@ func TestInstalledModuleBootCompilesDescribedList(t *testing.T) {
 	verifyGeneratedHost(t)
 }
 
-type hostPermissions bool
-
-func (allowed hostPermissions) Allows(context.Context, uint, string) (bool, error) {
-	return bool(allowed), nil
-}
-
-type pointerHostPermissions struct{ allowed bool }
-
-func (host *pointerHostPermissions) Allows(context.Context, uint, string) (bool, error) {
-	return host.allowed, nil
-}
-
-func TestPermissionCheckerUsesOwningApplication(t *testing.T) {
+// The host's security.Permissions port decides access to the fixture's
+// declared permission; the fixture registers no Gate ability of its own.
+func TestHostSecurityPermissionsDecideFixtureAccess(t *testing.T) {
 	first, second := fakes.App(t), fakes.App(t)
-	first.Instance(contracts.PermissionCheckerBinding, hostPermissions(true))
-	second.Instance(contracts.PermissionCheckerBinding, hostPermissions(false))
+	actor := fakes.Security(first).Account(0, "Operator", "operator@example.test")
+	fakes.Security(first).Grant(0, actor.ID, ViewPermission)
+	fakes.Security(second).Account(0, "Operator", "operator@example.test")
+	ctx := scope.WithActor(t.Context(), actor)
 	for _, test := range []struct {
 		app  foundation.Application
 		want bool
 	}{{first, true}, {second, false}, {first, true}} {
-		allowed, err := (permissionChecker{app: test.app}).Allows(t.Context(), 7, ViewPermission)
+		value, err := test.app.Make(security.PermissionsBinding)
+		if err != nil {
+			t.Fatal(err)
+		}
+		allowed, err := value.(security.Permissions).Allows(ctx, ViewPermission)
 		if err != nil || allowed != test.want {
 			t.Fatalf("application permission decision = %t, %v; want %t", allowed, err, test.want)
 		}
-	}
-	for _, test := range []struct {
-		name    string
-		service any
-	}{
-		{"wrong-type", "invalid"},
-		{"typed-nil", (*pointerHostPermissions)(nil)},
-	} {
-		t.Run(test.name, func(t *testing.T) {
-			second.Instance(contracts.PermissionCheckerBinding, test.service)
-			second.Fresh(contracts.PermissionCheckerBinding)
-			if allowed, err := (permissionChecker{app: second}).Allows(t.Context(), 7, ViewPermission); allowed || !errs.Is(err, Key+".permissions.unavailable") || errs.KindOf(err) != errs.Unavailable {
-				t.Fatalf("invalid host permission service must fail closed: %t, %v", allowed, err)
-			}
-		})
 	}
 }

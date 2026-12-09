@@ -40,22 +40,14 @@ func TestGeneratedInstalledModuleBootCompilesDescribedList(t *testing.T) {
 	if err != nil || named.Path != described.ListPath || named.Owner != described.Key {
 		t.Fatalf("real installed route missing or wrong owner: %+v, %v", named, err)
 	}
-	if app.MakeGate() == nil {
-		t.Fatal("real Gate was not initialized for the fixture's Boot registration")
-	}
-	ability := app.MakeGate().WithContext(t.Context()).Inspect(described.ViewPermission, nil)
-	if ability == nil || ability.Allowed() ||
-		ability.Message() == "ability doesn't exist: "+described.ViewPermission {
-		t.Fatalf("the real Gate failed to register the fixture ability: %v", ability)
-	}
 	registered := security.Declarations.ByOwner(registry, described.Key)
 	wantPermissions := []security.Permission{{
-		Name: described.ViewPermission,
-		Label: described.Key + ".permissions.records_view",
+		Name:      described.ViewPermission,
+		Label:     described.Key + ".permissions.records_view",
 		Available: security.InstallationOnly,
 	}}
 	if !reflect.DeepEqual(registered, wantPermissions) {
-		t.Fatalf("fixture permission catalogue differs from its Gate registration: %+v", registered)
+		t.Fatalf("fixture permission catalogue differs from its declaration: %+v", registered)
 	}
 	if len(registered) != 1 || registered[0].Available != security.InstallationOnly {
 		t.Fatalf("fixture permission must remain grantable only outside a tenant: %+v", registered)

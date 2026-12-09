@@ -16,7 +16,7 @@ func many(model ui.ModelID, slot string) ui.ModelSlot {
 }
 func pageID(name string) ui.PageID { return ui.PageID(string(resourceID) + "." + name) }
 func policy(permission string) ui.Policy {
-	return ui.Policy{Permission: ui.PermissionID("fixture." + permission)}
+	return ui.Policy{Permission: ui.PermissionID("fixture.records." + permission)}
 }
 func page(name, title string, kind ui.PageKind) ui.Page {
 	return ui.Page{ID: pageID(name), Resource: resourceID, Kind: kind, Layout: ui.WorkspaceLayout, Title: msg(title)}
