@@ -13,7 +13,7 @@ assert.ok(['npm', 'pnpm'].includes(values.pm), 'Use --pm npm or --pm pnpm')
 const pm = values.pm
 const kitRoot = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
 const revisions = JSON.parse(readFileSync(join(kitRoot, 'scripts/phase4/revisions.json'), 'utf8'))
-for (const name of ['core', 'kit', 'defender']) assert.match(revisions[name].commit, /^[a-f0-9]{40}$/)
+for (const name of ['core', 'kit', 'defender', 'tenancy']) assert.match(revisions[name].commit, /^[a-f0-9]{40}$/)
 assert.ok(['pre-merge-rehearsal', 'merged-release-acceptance'].includes(revisions.scope))
 if (revisions.scope === 'merged-release-acceptance') assert.match(revisions.core.release, /^v\d+\.\d+\.\d+$/)
 const output = join(kitRoot, 'test-results/phase4', pm)
@@ -147,6 +147,12 @@ try {
   const app = join(proofRoot, 'described')
   run('create-ui-app', cli, ['new', app, '--pm', pm, '--storage', 'sqlite', '--profile', 'bare', '--ui', 'react', '-n'])
   idempotency(cli, app, 'new-app')
+  // The described fixture's page permission is InstallationOnly. Core v0.9.0
+  // enforces a permission's declared realm, and without a tenancy.tenants
+  // provider every host enters tenant 1, so no account can hold it (ADR-23
+  // R59.8.3, R63.1). Tenancy serves the installation realm the operator
+  // signs in to; Defender then seeds that operator (R59.6, R63.1).
+  run('add-tenancy', cli, ['add', `github.com/gorazana/tenancy@${revisions.tenancy.commit}`, '--dir', app, '-n'])
   run('add-defender', cli, ['add', `github.com/gorazana/defender@${revisions.defender.commit}`, '--dir', app, '-n'])
   run('add-described-fixture', cli, ['add', `github.com/gorazana/ui-react/fixtures/described-module@${revisions.kit.commit}`, '--dir', app, '-n'])
   assert.ok(readFileSync(join(app, 'ui/generated/registry.ts'), 'utf8').includes('described_fixture.records.list'))
@@ -154,6 +160,8 @@ try {
   summary.installed = checkIdentity(app, core.Version, 'installed')
   const defender = selectedModule(app, 'github.com/gorazana/defender', 'defender-module')
   summary.installed.defender = moduleOrigin(app, defender, revisions.defender.commit, 'defender-origin')
+  const tenancy = selectedModule(app, 'github.com/gorazana/tenancy', 'tenancy-module')
+  summary.installed.tenancy = moduleOrigin(app, tenancy, revisions.tenancy.commit, 'tenancy-origin')
   const fixture = selectedModule(app, 'github.com/gorazana/ui-react/fixtures/described-module', 'fixture-module')
   summary.installed.fixture = moduleOrigin(app, fixture, revisions.kit.commit, 'fixture-origin')
   run('browser-installed', process.execPath, [join(kitRoot, 'scripts/phase4/browser.mjs'), '--app', app,
@@ -175,6 +183,8 @@ try {
   summary.removed = checkIdentity(app, core.Version, 'removed')
   const remainingDefender = selectedModule(app, 'github.com/gorazana/defender', 'remaining-defender-module')
   summary.removed.defender = moduleOrigin(app, remainingDefender, revisions.defender.commit, 'remaining-defender-origin')
+  const remainingTenancy = selectedModule(app, 'github.com/gorazana/tenancy', 'remaining-tenancy-module')
+  summary.removed.tenancy = moduleOrigin(app, remainingTenancy, revisions.tenancy.commit, 'remaining-tenancy-origin')
   run('browser-removed', process.execPath, [join(kitRoot, 'scripts/phase4/browser.mjs'), '--app', app,
     '--output', join(output, 'removed'), '--port', '4173', '--mode', 'removed'], kitRoot)
   summary.removalBrowser = json(join(output, 'removed/summary.json'))

@@ -1,44 +1,50 @@
-package phase4browser_test
+package browser_test
 
 import (
 	"os"
+	"slices"
 	"testing"
+
+	"github.com/goravel/framework/contracts/foundation"
 
 	__BOOTSTRAP_IMPORT__
 
-	"github.com/gorazana/core/authz"
-	"github.com/gorazana/core/contracts/security"
 	"github.com/gorazana/core/http/featuretest"
 	defenderseeders "github.com/gorazana/defender/database/seeders"
 )
 
 // This app-only fixture uses disposable stores and the application's real
-// bootstrap, session guard, permission checker and HTTP router. Browser clients
-// must sign in through Defender's ordinary login form.
+// bootstrap, session guard, permission checker and HTTP router. Its package
+// directory also holds a copy of the application's generated
+// tests/browser/packages_test.go, so each installed package configures and
+// seeds the run through its own testing/browsertest exactly as the generated
+// TestBrowserServer does (ADR-23 R59.6). Browser clients must sign in through
+// Defender's ordinary login form.
 func TestPhase4BrowserServer(t *testing.T) {
 	if os.Getenv("STARTER_E2E_SERVER") != "1" {
 		t.Skip("started only by the Phase 4 browser acceptance runner")
 	}
-	app := featuretest.BrowserFixture(t, bootstrap.Setup)
-	if !featuretest.ModuleInstalled(app, "access") {
-		t.Fatal("Phase 4 browser acceptance requires an ordinary Defender installation")
+	keys := []string{}
+	configure := []func(foundation.ApplicationBuilder) foundation.ApplicationBuilder{}
+	for _, pkg := range browserPackages {
+		keys = append(keys, pkg.Key)
+		if pkg.Configure != nil {
+			configure = append(configure, pkg.Configure)
+		}
 	}
-	switch os.Getenv("GORAZANA_PHASE4_MODE") {
+	// Tenancy seeds first; the security.identity provider seeds last.
+	if !slices.Equal(keys, []string{"tenancy", "access"}) {
+		t.Fatalf("generated browser packages = %v, want [tenancy access]", keys)
+	}
+	app := featuretest.BrowserFixture(t, bootstrap.Setup, configure...)
+	if !featuretest.ModuleInstalled(app, "access") || !featuretest.ModuleInstalled(app, "tenancy") {
+		t.Fatal("Phase 4 browser acceptance requires ordinary Tenancy and Defender installations")
+	}
+	mode := os.Getenv("GORAZANA_PHASE4_MODE")
+	switch mode {
 	case "installed":
 		if !featuretest.ModuleInstalled(app, "described_fixture") {
 			t.Fatal("install the published described fixture through gorazana add first")
-		}
-		// The described fixture declares its Gate ability without bootstrapping
-		// identities or grants. Persist that one catalogue entry through Core,
-		// then apply Defender's normal explicit administrator grants.
-		if err := authz.SeedPermissions("described_fixture", []security.Permission{{
-			Name: "described_fixture.records.view", Label: "described_fixture.permissions.records_view",
-			Available: security.InstallationOnly,
-		}}); err != nil {
-			t.Fatal(err)
-		}
-		if err := (&defenderseeders.RoleSeeder{}).Run(); err != nil {
-			t.Fatal(err)
 		}
 	case "removed":
 		if featuretest.ModuleInstalled(app, "described_fixture") {
@@ -46,6 +52,19 @@ func TestPhase4BrowserServer(t *testing.T) {
 		}
 	default:
 		t.Fatal("GORAZANA_PHASE4_MODE must be installed or removed")
+	}
+	// Tenancy creates the synthetic tenant; Defender creates the installation
+	// operator through its first-account command and sets its password
+	// through its own reset route (ADR-23 R59.6, R62, R63.1).
+	featuretest.SeedBrowser(t, app, browserPackages)
+	if mode == "installed" {
+		// The described fixture only declares its InstallationOnly
+		// permission; modules:apply synced it into the installation
+		// catalogue. Apply Defender's normal explicit administrator grants
+		// to the catalogue rows present, the operator's role included.
+		if err := (&defenderseeders.RoleSeeder{}).Run(); err != nil {
+			t.Fatal(err)
+		}
 	}
 	featuretest.ServeBrowserFixture(t, app)
 }

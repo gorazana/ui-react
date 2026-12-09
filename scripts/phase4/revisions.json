@@ -1,14 +1,17 @@
 {
   "scope": "merged-release-acceptance",
   "core": {
-    "commit": "c3fd50a3f501c1532a0b109e79135748fc35e06b",
-    "release": "v0.7.2"
+    "commit": "adcfe73a3d1c6815f9475516d3c65401db15ac36",
+    "release": "v0.9.0"
   },
   "kit": {
-    "commit": "b216d7202cede706406aff8d38e17519a9f546e6",
-    "build": "0.2.0"
+    "commit": "acefdff6838c9c26c676699be73ae50d5121ff8e",
+    "build": "0.3.0"
   },
   "defender": {
-    "commit": "ee7fd4801c8220f0bc3a3950e38c9cf1e29f0e8b"
+    "commit": "b68e31f85455986788d1851615aa70ddb8e4ed1c"
+  },
+  "tenancy": {
+    "commit": "323456e800813f5278eaea162d8538b4c44f9e9a"
   }
 }
